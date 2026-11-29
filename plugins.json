@@ -1,6 +1,6 @@
 {
   "$schema": "./plugins.schema.json",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-11-29",
   "plugins": [
     {
       "id": "00080000__dsh-project-memory",
@@ -65040,7 +65040,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-11-28",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/AMindFlow__dsh-search-chain"
+      "dir": "plugins/AMindFlow__dsh-search-chain",
+      "removed": true
     },
     {
       "id": "Ade-hale__dsh-skill-conflicts",
@@ -65228,6 +65229,325 @@
       "auditedAt": "2026-11-28",
       "source": "awesome-dsh-plugin",
       "dir": "plugins/FTShare-Lab__dsh-plugin-fft-bundle"
+    },
+    {
+      "id": "01kalival__dsh-timekeeper",
+      "name": "01kalival/dsh-timekeeper",
+      "url": "https://github.com/01kalival/dsh-timekeeper",
+      "category": "其他",
+      "description": "DeepSeek Harness 使用时长自动统计：今日/本周/本月/累计、年度热力图、24 小时与周内分布、工作区归属、每日目标、番茄钟、12 枚成就徽章，以及可分享的年度总结卡片。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-11-29",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/01kalival__dsh-timekeeper"
+    },
+    {
+      "id": "2923fzyxfkj__dsh-fork-sessions",
+      "name": "2923fzyxfkj/dsh-fork-sessions",
+      "url": "https://github.com/2923fzyxfkj/dsh-fork-sessions",
+      "category": "其他",
+      "description": "在会话头部右上角加一个「分支」动作，把当前对话分叉成继承其上下文的分支会话，并在右侧栏打开而不切换主对话；有分支后头部出现「分支会话」选项卡，列出全部分支，可重新在侧栏打开、作为主对话打开或移除记录。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-11-29",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/2923fzyxfkj__dsh-fork-sessions"
+    },
+    {
+      "id": "54dsb1__dsh-stream-agent",
+      "name": "54dsb1/dsh-stream-agent",
+      "url": "https://github.com/54dsb1/dsh-stream-agent",
+      "category": "其他",
+      "description": "单流 DSH 插件，支持流式工具调用、上下文压缩、token 预算、前缀缓存感知请求和 PTC 兼容代码执行。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-11-29",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/54dsb1__dsh-stream-agent"
+    },
+    {
+      "id": "603619710-creator__dsh-peak-coach",
+      "name": "603619710-creator/dsh-peak-coach",
+      "url": "https://github.com/603619710-creator/dsh-peak-coach",
+      "category": "其他",
+      "description": "DeepSeek 高峰时段（北京时间工作日 9:00–12:00、14:00–18:00）把「动手」关上，只给方案、命令和验收标准；谷时（午休、18:00 之后、周末、法定节假日）照默认模式正常干活。峰时读文件、搜索、查文档照常可用，你明确下令时临时解锁几分钟。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-11-29",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/603619710-creator__dsh-peak-coach"
+    },
+    {
+      "id": "862287884-alt__dsh-month-timer",
+      "name": "862287884-alt/dsh-month-timer",
+      "url": "https://github.com/862287884-alt/dsh-month-timer",
+      "category": "其他",
+      "description": "停在输入框上方的月度进度条：手填「分:秒」与备注记成彩色阶段，节点按当月工作日 × 2 或 × 3 分钟折算，背景可选纸面、毛玻璃或透明。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-11-29",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/862287884-alt__dsh-month-timer"
+    },
+    {
+      "id": "A18953901111__dsh-agentflow",
+      "name": "A18953901111/dsh-agentflow",
+      "url": "https://github.com/A18953901111/dsh-agentflow",
+      "category": "其他",
+      "description": "声明式多智能体工作流引擎：把 YAML 模板编译成编排脚本，带硬性 agent 预算、引用锚点核查、运行产物与侧栏面板。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-11-29",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/A18953901111__dsh-agentflow"
+    },
+    {
+      "id": "ALIZEN37__dsh-aspen-plugin",
+      "name": "ALIZEN37/dsh-aspen-plugin",
+      "url": "https://github.com/ALIZEN37/dsh-aspen-plugin",
+      "category": "其他",
+      "description": "在 DeepSeek Harness 里驱动 Aspen Plus V14：打开 .bkp 案例、运行模拟、读写流程树节点、列出流股与模块、保存结果；通过 ctx.mcpManager.register() 注册 8 个 MCP 工具（aspen_status、aspen_open_case、aspen_run、aspen_get、aspen_set、aspen_list、aspen_save、aspen_close）。仅限 Windows，需要本机安装 Aspen Plus V14 与 Sentinel 许可服务。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-11-29",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/ALIZEN37__dsh-aspen-plugin"
+    },
+    {
+      "id": "AMindFlow__dsh-fleetseek",
+      "name": "AMindFlow/dsh-fleetseek",
+      "url": "https://github.com/AMindFlow/dsh-fleetseek",
+      "category": "其他",
+      "description": "FleetSeek：有序多厂商搜索降级链：按保存顺序逐个尝试、失败或无结果才降级，把各厂商免费额度聚合为一个高额度、始终可用的 web_search；条目级代理出站由 OS 级 PAC 沙箱强制执行。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-11-29",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/AMindFlow__dsh-fleetseek"
+    },
+    {
+      "id": "Ade-hale__dsh-session-eraser",
+      "name": "Ade-hale/dsh-session-eraser",
+      "url": "https://github.com/Ade-hale/dsh-session-eraser",
+      "category": "其他",
+      "description": "在会话右键菜单增加「删除会话」：会话从磁盘移入可恢复的回收目录，同时清掉它的工作区、置顶与归档引用，侧栏立即消失；仍在运行的会话会先被拒绝。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-11-29",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Ade-hale__dsh-session-eraser"
+    },
+    {
+      "id": "AnoneX2__dsh-retry-and-switch",
+      "name": "AnoneX2/dsh-retry-and-switch",
+      "url": "https://github.com/AnoneX2/dsh-retry-and-switch",
+      "category": "其他",
+      "description": "按会话重试临时模型请求失败，并可按顺序轮换提供方、模型和思考强度。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-11-29",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/AnoneX2__dsh-retry-and-switch"
+    },
+    {
+      "id": "Applepinea__dsh-gemini-widget",
+      "name": "Applepinea/dsh-gemini-widget",
+      "url": "https://github.com/Applepinea/dsh-gemini-widget",
+      "category": "其他",
+      "description": "DSH 界面里的 Gemini娘挂件，表情随会话状态切换（待机、思考、等你确认、回合结束），实时显示上下文占用、Token、缓存命中率、每轮花费与 DeepSeek 余额；需要授权或提问时发声冒泡提醒，输入框下方附紧凑统计栏，尺寸、音效与停靠可调。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-11-29",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Applepinea__dsh-gemini-widget"
+    },
+    {
+      "id": "Baimacao__dsh-course-autoplay",
+      "name": "Baimacao/dsh-course-autoplay",
+      "url": "https://github.com/Baimacao/dsh-course-autoplay",
+      "category": "其他",
+      "description": "DSH 网课挂机：用已登录的浏览器自动播完课程并推进到下一节，站点页面结构靠嗅探加复探自适应并沉淀成可复用经验，附带计划文档与逐站进度的可视化面板。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-11-29",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Baimacao__dsh-course-autoplay"
+    },
+    {
+      "id": "Calorios__dsh-auto-approve-lite",
+      "name": "Calorios/dsh-auto-approve-lite",
+      "url": "https://github.com/Calorios/dsh-auto-approve-lite",
+      "category": "其他",
+      "description": "提供会话级三档工具自动审批，支持自定义规则和本地审批记录。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-11-29",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Calorios__dsh-auto-approve-lite"
+    },
+    {
+      "id": "Casual05__dsh-image-reference",
+      "name": "Casual05/dsh-image-reference",
+      "url": "https://github.com/Casual05/dsh-image-reference",
+      "category": "其他",
+      "description": "改写发往模型的历史图片：较早的图片换成只读附件路径、视觉模型生成的描述和可选小缩略图，最近一轮用户消息里的图片原样保留；会话日志不被修改，描述在后台生成，需要核对细节时仍可用 read_image 重看可访问的附件。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-11-29",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Casual05__dsh-image-reference"
+    },
+    {
+      "id": "Charlie-Wang-03__dsh-sightline",
+      "name": "Charlie-Wang-03/dsh-sightline",
+      "url": "https://github.com/Charlie-Wang-03/dsh-sightline",
+      "category": "计算机",
+      "description": "从一个子目录切换到另一个时，查看 DSH 会话里的指令文件，并按加载规则预测 Codex 和 Claude Code 会读哪些文件。0.2.1 安装包适用于 DSH 0.1.1-rc.2 和 0.2.2-rc.5。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-11-29",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Charlie-Wang-03__dsh-sightline"
+    },
+    {
+      "id": "ChongCyrus__agent-team-playbook",
+      "name": "ChongCyrus/agent-team-playbook",
+      "url": "https://github.com/ChongCyrus/agent-team-playbook",
+      "category": "其他",
+      "description": "把多智能体协作工作流（档位分流、六阶段流水线、审计门禁、经验库）以 AGENTS.md 加引用文档的形式装进工作区；配 /atp 命令与网页面板，逐项处理同名文件——覆盖、备份，或整份改名并同步改写文档内引用，全程原子安装、失败自动回滚。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-11-29",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/ChongCyrus__agent-team-playbook"
+    },
+    {
+      "id": "Congxiang1994__dsh-qa-mode",
+      "name": "Congxiang1994/dsh-qa-mode",
+      "url": "https://github.com/Congxiang1994/dsh-qa-mode",
+      "category": "其他",
+      "description": "新增一个「问答模式」预设，只挂检索、网页抓取与只读文件工具：没有终端、写文件、子代理、工作流和技能。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-11-29",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Congxiang1994__dsh-qa-mode"
+    },
+    {
+      "id": "Cyrus0719__dsh-pet-remielle",
+      "name": "Cyrus0719/dsh-pet-remielle",
+      "url": "https://github.com/Cyrus0719/dsh-pet-remielle",
+      "category": "其他",
+      "description": "常驻 Windows 桌面的透明置顶桌宠，754 帧原生分辨率动画，并能在桌面上直接和真实的 DSH 智能体会话对话，支持图片与 emoji。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-11-29",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Cyrus0719__dsh-pet-remielle"
+    },
+    {
+      "id": "Daaaaavid-zhou__dsh-camera",
+      "name": "Daaaaavid-zhou/dsh-camera",
+      "url": "https://github.com/Daaaaavid-zhou/dsh-camera",
+      "category": "其他",
+      "description": "让 DeepSeek 直接访问摄像头，支持一键拍照导入输入框，附带一个 Mac 相机软件。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-11-29",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Daaaaavid-zhou__dsh-camera"
+    },
+    {
+      "id": "DanMo661__DSH-Zui",
+      "name": "DanMo661/DSH-Zui",
+      "url": "https://github.com/DanMo661/DSH-Zui",
+      "category": "其他",
+      "description": "ZCode 风格的 DSH 界面增强包。把输入框的模型选择器换成 ZCode 双栏面板（provider 列 + 视觉徽标模型列），底部是按 ZCode composer-thought-slider 移植的思考强度滑杆——最高档 oklch 蓝→绿渐变淡入、气泡流动、档位圆点、白色滑块，GLM FlashX/Highspeed 走蓝→紫变体 ——面板底部同时提供「智能体团队协作」开关。同时把内置待办面板换成状态胶囊行：待办胶囊 + 智能体活动胶囊（头像堆叠、常驻名册），对话流的子智能体工具卡与回合触发标记也会带上九色 头像脸。纯前端实现，出错时回退内置面板。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-11-29",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/DanMo661__DSH-Zui"
+    },
+    {
+      "id": "Dealport-HQ__dealport",
+      "name": "Dealport-HQ/dealport",
+      "url": "https://github.com/Dealport-HQ/dealport",
+      "category": "其他",
+      "description": "面向 Agent 的美国中小企业知识层：通过 preview_companies 免费（$0.00）测算市场规模，查阅 2800 万家以上美国私营企业与商业楼宇的公开备案溯源 Record，管理 Project 与 Playbook 评分，解析经核验的企业主联系方式，并通过 Avery（始终声明 AI 身份的 Dealport AI 外联专员）发起双重确认引荐。内置 dealport 技能，Streamable HTTP MCP 行在设置 DP_API_KEY 前保持禁用。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-11-29",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Dealport-HQ__dealport"
+    },
+    {
+      "id": "DestinySail__dsh-lot-map",
+      "name": "DestinySail/dsh-lot-map",
+      "url": "https://github.com/DestinySail/dsh-lot-map",
+      "category": "其他",
+      "description": "对话旁的实时环形工作地图：工具调用、模型步骤、记忆、文件、终端、网络、浏览器、代理、技能与钩子随发生而点亮。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-11-29",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/DestinySail__dsh-lot-map"
+    },
+    {
+      "id": "DreamRepair__dsh-go-quota",
+      "name": "DreamRepair/dsh-go-quota",
+      "url": "https://github.com/DreamRepair/dsh-go-quota",
+      "category": "其他",
+      "description": "在 DSH Web 输入框旁加一颗 OpenCode Go 额度胶囊，显示 5 小时 / 本周 / 本月三档已用比例，点击展开各档的重置时间。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-11-29",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/DreamRepair__dsh-go-quota"
+    },
+    {
+      "id": "DrizzleGig__dsh-novel-persona",
+      "name": "DrizzleGig/dsh-novel-persona",
+      "url": "https://github.com/DrizzleGig/dsh-novel-persona",
+      "category": "其他",
+      "description": "长篇写到后期，最怕角色性格走样、行文失真。把人物设定做成全书最高约束，侧边栏随时建主角、配角人物卡。支持性格标签检索、导入本地小说及文件夹，直接提炼“贴合人设的行文写法”，无网也能本地兜底。界面底色随心切，独立存盘，随时供主工作台一键取用快照，让每个角色从头立到尾。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-11-29",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/DrizzleGig__dsh-novel-persona"
+    },
+    {
+      "id": "Earnest-R__dsh-reed-pet",
+      "name": "Earnest-R/dsh-reed-pet",
+      "url": "https://github.com/Earnest-R/dsh-reed-pet",
+      "category": "其他",
+      "description": "挂在 DeepSeek Harness 输入框上边框的桌宠：会自己走动、坐下、打盹，被戳时有动作和台词； 支持逐条台词配语音、整套替换形象、拖动和菜单配色，并在本地显示 DeepSeek 余额、 峰谷时段、今日消耗与每轮花费。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-11-29",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Earnest-R__dsh-reed-pet"
+    },
+    {
+      "id": "Eason-22__dsh-goal-contract",
+      "name": "Eason-22/dsh-goal-contract",
+      "url": "https://github.com/Eason-22/dsh-goal-contract",
+      "category": "其他",
+      "description": "让长任务里的 AI 对自己被派了什么活保持诚实。开工前先把契约记下来——目标是什么、允许动什么、不许动什么、要做到哪几条算完——契约不存在时，任何会改文件、改配置、改状态的动作都直接被拒。标完成某条验收点，必须交给宿主亲自跑一条命令、退出码为 0；只写「做完了」不跑命令会被拒，并把它自己的真实输出退回来。里程碑、欠账、轮次都记进追加式台账，「还剩什么没做」是读出来的，不是记出来的；连续失败、打转或文字重复时它会停手，而不是干一整夜。它自己不调模型：每条判定都是本地确定性检查，同样的输入永远得到同样的结论。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-11-29",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Eason-22__dsh-goal-contract"
+    },
+    {
+      "id": "EastMG__dsh-jianying-mcp",
+      "name": "EastMG/dsh-jianying-mcp",
+      "url": "https://github.com/EastMG/dsh-jianying-mcp",
+      "category": "其他",
+      "description": "通过 npm 上的官方 MCP 连接器把 DeepSeek Harness 接到剪映专业版（Windows / macOS）：列出并打开本地工程、预览与导出，并把字幕、口播删减、包装等剪辑任务交给剪映客户端内置的 Agent。需要剪映 11.9.1 以上与 Node.js 18.17 以上。附带一份 skill，覆盖工程类型判断、Hub 两段式交接与写操作授权，以及针对版本漂移的只读冒烟检查。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-11-29",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/EastMG__dsh-jianying-mcp"
+    },
+    {
+      "id": "EdgarsKalnins__dsh-gemini-notebook-mcp",
+      "name": "EdgarsKalnins/dsh-gemini-notebook-mcp",
+      "url": "https://github.com/EdgarsKalnins/dsh-gemini-notebook-mcp",
+      "category": "其他",
+      "description": "通过第三方 notebooklm-mcp-cli 将 Gemini Notebook（NotebookLM）接入 DSH，支持笔记本与来源管理、带引用问答、研究和 Studio 内容生成；需登录 Google 账号。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-11-29",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/EdgarsKalnins__dsh-gemini-notebook-mcp"
+    },
+    {
+      "id": "EternalSparks__dsh-image-search",
+      "name": "EternalSparks/dsh-image-search",
+      "url": "https://github.com/EternalSparks/dsh-image-search",
+      "category": "其他",
+      "description": "多引擎反向识图聚合：Google Lens、百度、Yandex、TinEye、SauceNAO、IQDB、Ascii2d。修复：上游把 @deepseek-ai/dsh-tools 声明成硬依赖，安装时会覆盖 profile 里的宿主核心包、导致 DSH 无法启动；本分支改为可选 peer 依赖。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-11-29",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/EternalSparks__dsh-image-search"
     }
   ]
 }
