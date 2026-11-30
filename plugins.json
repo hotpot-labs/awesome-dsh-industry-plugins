@@ -1,6 +1,6 @@
 {
   "$schema": "./plugins.schema.json",
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-11-30",
   "plugins": [
     {
       "id": "00080000__dsh-project-memory",
@@ -65548,6 +65548,248 @@
       "auditedAt": "2026-11-29",
       "source": "awesome-dsh-plugin",
       "dir": "plugins/EternalSparks__dsh-image-search"
+    },
+    {
+      "id": "3360474914__dsh-net-doctor",
+      "name": "3360474914/dsh-net-doctor",
+      "url": "https://github.com/3360474914/dsh-net-doctor",
+      "category": "计算机",
+      "description": "DSH 里的分层网络诊断。一次调用判断断在哪一层（DNS、TCP、TLS、HTTP，或中间的代理），并给一条可执行建议，可选逐层明细表。自动识别本机 HTTP 代理（环境变量或常见本地端口）并对照直连与代理两条路径。提供 /netd 命令、net_doctor 工具与逐层输出。只做出站探测，无遥测、不需要凭据。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-11-30",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/3360474914__dsh-net-doctor"
+    },
+    {
+      "id": "3546514206__dsh-qdrant",
+      "name": "3546514206/dsh-qdrant",
+      "url": "https://github.com/3546514206/dsh-qdrant",
+      "category": "其他",
+      "description": "DSH 里的 Qdrant 向量数据库客户端：集合管理、向量搜索，以及流式渲染的 3D 星系星云视图。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-11-30",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/3546514206__dsh-qdrant"
+    },
+    {
+      "id": "7haumazein__dsh-research-workbench",
+      "name": "7haumazein/dsh-research-workbench",
+      "url": "https://github.com/7haumazein/dsh-research-workbench",
+      "category": "其他",
+      "description": "通过 DSH DeepSeek 宿主生成可溯源的 Obsidian 研报知识库，支持观点合并、证据链接和信息贡献展示。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-11-30",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/7haumazein__dsh-research-workbench"
+    },
+    {
+      "id": "Admire-wq__dsh-slim",
+      "name": "Admire-wq/dsh-slim",
+      "url": "https://github.com/Admire-wq/dsh-slim",
+      "category": "其他",
+      "description": "DSH 会话一键瘦身，删掉废话轮次、安全重编事件流、落盘前自检并自动备份、剪完自动重启，带剪枝后自检与一键回滚。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-11-30",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Admire-wq__dsh-slim"
+    },
+    {
+      "id": "AeolusJack__d01-suite",
+      "name": "AeolusJack/d01-suite",
+      "url": "https://github.com/AeolusJack/d01-suite",
+      "category": "其他",
+      "description": "给 DSH 的双屏驾驶舱：一边行情看板（A 股涨跌分布、涨停梯队、全球指数与币市），一边本机量化台（纸面撮合、开跑前先写纪律、AI 复盘只许否决不许加仓、策略库、笔记与档案）。密钥、账本与笔记都留在你自己机器上。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-11-30",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/AeolusJack__d01-suite"
+    },
+    {
+      "id": "ArmedHelicopter__dsh-timelessNascence-pet",
+      "name": "ArmedHelicopter/dsh-timelessNascence-pet",
+      "url": "https://github.com/ArmedHelicopter/dsh-timelessNascence-pet",
+      "category": "其他",
+      "description": "DSH 客户端桌宠：18 段透明 WebM 片段由 idle / think / sad 状态机驱动（含进入与退出转场），对话池可编辑并自带 61 条中文语音；按 usage 逐条结算星尘花费并使用北京时间峰谷价，另可挂 CPU / 内存 / GPU 状态牌。代码为 MIT；角色美术为同人二创，不在该许可范围内。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-11-30",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/ArmedHelicopter__dsh-timelessNascence-pet"
+    },
+    {
+      "id": "ArmedHelicopter__dsh-timelessNascence-skin",
+      "name": "ArmedHelicopter/dsh-timelessNascence-skin",
+      "url": "https://github.com/ArmedHelicopter/dsh-timelessNascence-skin",
+      "category": "其他",
+      "description": "DSH 客户端主题，藏青 / 黑 / 白：同一套令牌驱动深色与浅色两套配色，唯一的装饰是一道 1px 横向光痕，启动时播放一段 3.9 秒动画并在结尾淡入字标。设置项包括字体方案（无衬线 / 等宽 / 像素）、中文字体、极淡星野与启动动画声音。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-11-30",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/ArmedHelicopter__dsh-timelessNascence-skin"
+    },
+    {
+      "id": "Awaker-OTE__readingspace-dsh",
+      "name": "Awaker-OTE/readingspace-dsh",
+      "url": "https://github.com/Awaker-OTE/readingspace-dsh",
+      "category": "其他",
+      "description": "DeepSeek Harness 的本地阅读插件，支持阅读 PDF、EPUB 和网页、批注回跳，并在对话中查藏书、整理摘录和设置阅读提醒。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-11-30",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Awaker-OTE__readingspace-dsh"
+    },
+    {
+      "id": "Butcher-hub__dsh-im-wecom",
+      "name": "Butcher-hub/dsh-im-wecom",
+      "url": "https://github.com/Butcher-hub/dsh-im-wecom",
+      "category": "其他",
+      "description": "将企业微信智能机器人接入 DSH 会话，支持文本、图片、文件、实时进度、自动回复与附件回传。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-11-30",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Butcher-hub__dsh-im-wecom"
+    },
+    {
+      "id": "Chuckmeal666__dsh-theme-neon-black",
+      "name": "Chuckmeal666/dsh-theme-neon-black",
+      "url": "https://github.com/Chuckmeal666/dsh-theme-neon-black",
+      "category": "其他",
+      "description": "黑底荧光绿主题：荧光绿选中框、输入框上常驻并追逐跑动的电光边框、微信绿自发消息气泡，以及比原生高 30% 的输入框。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-11-30",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Chuckmeal666__dsh-theme-neon-black"
+    },
+    {
+      "id": "CollinsLiu615__mc-harness-ui",
+      "name": "CollinsLiu615/mc-harness-ui",
+      "url": "https://github.com/CollinsLiu615/mc-harness-ui",
+      "category": "其他",
+      "description": "把 DeepSeek Harness 换成方块世界的皮肤：洞穴与平原两套色板、2px 硬边、内联像素字体，工作区是箱子、运行中的任务是会挥动的工具，状态条按权限亮出游戏模式，推理强度用矿物表示。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-11-30",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/CollinsLiu615__mc-harness-ui"
+    },
+    {
+      "id": "Cxquang__dsh-incognito",
+      "name": "Cxquang/dsh-incognito",
+      "url": "https://github.com/Cxquang/dsh-incognito",
+      "category": "其他",
+      "description": "无痕会话插件的社区分支：独立临时子 Agent（独立 preset 不继承父会话、全量工具集），思考过程与答案均按 token 流式输出、可折叠，浮窗可拖动，关闭即焚毁、磁盘零痕迹。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-11-30",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Cxquang__dsh-incognito"
+    },
+    {
+      "id": "DrizzleGig__dsh-novel-adult",
+      "name": "DrizzleGig/dsh-novel-adult",
+      "url": "https://github.com/DrizzleGig/dsh-novel-adult",
+      "category": "其他",
+      "description": "面向成熟主题文学创作的成人向长篇小说写作模式。右栏面板按会话开关写作模式、选择四档叙事强度、记录只由作者本人在面板里给出的成人向使用确认，把自备文本样本提炼成一份确定性的写法简报，并预览究竟注入了哪些提示词段落。涉及成人内容的角色必须明确为 18 岁以上成年人；仅限虚构创作；不提供任何绕过模型或平台审核的能力。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-11-30",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/DrizzleGig__dsh-novel-adult"
+    },
+    {
+      "id": "DrizzleGig__dsh-novel-character",
+      "name": "DrizzleGig/dsh-novel-character",
+      "url": "https://github.com/DrizzleGig/dsh-novel-character",
+      "category": "其他",
+      "description": "导入你喜欢的小说，选择其中的人物，让熟悉的角色与你展开对话。它从原文中提取角色信息、语言样本、人物关系和心理状态，建立有原文依据的角色档案。聊天过程中，角色会根据对话积累记忆、调整对你的信任与态度，并在不同会话之间延续关系。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-11-30",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/DrizzleGig__dsh-novel-character"
+    },
+    {
+      "id": "DrizzleGig__dsh-novel-comment",
+      "name": "DrizzleGig/dsh-novel-comment",
+      "url": "https://github.com/DrizzleGig/dsh-novel-comment",
+      "category": "其他",
+      "description": "AI 读者支持多口味人设独立隔离，结合标签库找书、公开评论区观点归纳、峰谷与日配额控制，以及 1–5 星级与章评/段评反馈，既能呈现不同读者的真实分歧，也能将评价沉淀为写作规则、偏好样本与可导出的训练数据，帮助作者在可控成本下持续打磨长篇作品。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-11-30",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/DrizzleGig__dsh-novel-comment"
+    },
+    {
+      "id": "DrizzleGig__dsh-novel-free",
+      "name": "DrizzleGig/dsh-novel-free",
+      "url": "https://github.com/DrizzleGig/dsh-novel-free",
+      "category": "其他",
+      "description": "输入书名、作者或主角搜索公开网页链接，按最终平台去重，过滤死链与动漫/漫画/视频/百科噪声；只整理链接，不抓正文。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-11-30",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/DrizzleGig__dsh-novel-free"
+    },
+    {
+      "id": "DrizzleGig__dsh-novel-game",
+      "name": "DrizzleGig/dsh-novel-game",
+      "url": "https://github.com/DrizzleGig/dsh-novel-game",
+      "category": "其他",
+      "description": "把你合法拥有的游戏变成能读、能查、能写的同人资料。「游戏剧情」读取玩家能看到的剧情、文本和设定——支持 RPG Maker MV/MZ、Ren'Py、KiriKiri、NScripter、Godot、Unity 文本表、Wolf RPG 与通用文本文件——整理成可通读的剧本（带选项与路线）、人物卡、词条和台词摘录篮。一键导出按章剧情稿、canon JSON 与写前简报；游戏目录只读、全程本地、每条引用都带出处。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-11-30",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/DrizzleGig__dsh-novel-game"
+    },
+    {
+      "id": "DrizzleGig__dsh-novel-idole",
+      "name": "DrizzleGig/dsh-novel-idole",
+      "url": "https://github.com/DrizzleGig/dsh-novel-idole",
+      "category": "其他",
+      "description": "追星时收藏的帖子找不到，嗑 CP 时的互动素材散落各处，写同人还要反复翻微博、B 站和 AO3？把喜欢的人、喜欢的 CP 和积累的灵感，整理成自己的二创资料库。收集有出处的素材，梳理时间线、相关说法和 CP 档案，发现同人线索，生成写前简报，还能导出给其他创作工具使用。六页右栏工作台，20 种底色可选。人工在环、单次采集，不绕验证码和付费墙。真人只用于虚构二创，CP 关系永远是 fanon。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-11-30",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/DrizzleGig__dsh-novel-idole"
+    },
+    {
+      "id": "DrizzleGig__dsh-novel-image",
+      "name": "DrizzleGig/dsh-novel-image",
+      "url": "https://github.com/DrizzleGig/dsh-novel-image",
+      "category": "其他",
+      "description": "脑海里的角色和场景，终于可以变成看得见的画面。从小说正文提取角色与场景设定，保留原文依据；用多种格式编写生图提示词，导入图片后还能让 AI 帮你分析、修改和完善。管理角色设定图、角色变体与参考素材，学习自己喜欢的视觉风格，还能设计小说封面、排版书名。支持连接 ComfyUI 和 OpenAI 兼容服务。设定由你掌控，画面由你决定。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-11-30",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/DrizzleGig__dsh-novel-image"
+    },
+    {
+      "id": "DrizzleGig__dsh-novel-punctuation",
+      "name": "DrizzleGig/dsh-novel-punctuation",
+      "url": "https://github.com/DrizzleGig/dsh-novel-punctuation",
+      "category": "其他",
+      "description": "从你喜欢的小说和你的作品中，学习独特的标点习惯。写前生成标点简报，写后检查全文，支持按章批量体检、指纹对比和规则调整。无论是分号、破折号、对话提示语，还是省略号、引号和括号，都可以按照你的标点指纹进行调整。只改标点，不改字词，每条修改都能单独撤销。全程本地运行，不联网、不调用模型，语料不保存整本原文。规范硬错误始终保留，不会因为个人偏好而被忽略。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-11-30",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/DrizzleGig__dsh-novel-punctuation"
+    },
+    {
+      "id": "EpocheRan__ModelManager",
+      "name": "EpocheRan/ModelManager",
+      "url": "https://github.com/EpocheRan/ModelManager",
+      "category": "其他",
+      "description": "在一个设置页里管理模型供应商、API 密钥、供应商级代理与推理档位。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-11-30",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/EpocheRan__ModelManager"
+    },
+    {
+      "id": "FEITENG-0828__dsh-standing-rules",
+      "name": "FEITENG-0828/dsh-standing-rules",
+      "url": "https://github.com/FEITENG-0828/dsh-standing-rules",
+      "category": "其他",
+      "description": "把 AGENTS.md 的规则附加到用户消息上作为提醒，可配置规则文件和插话提醒开关。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-11-30",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/FEITENG-0828__dsh-standing-rules"
     }
   ]
 }
