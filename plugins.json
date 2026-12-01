@@ -1,6 +1,6 @@
 {
   "$schema": "./plugins.schema.json",
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-01",
   "plugins": [
     {
       "id": "00080000__dsh-project-memory",
@@ -65790,6 +65790,171 @@
       "auditedAt": "2026-11-30",
       "source": "awesome-dsh-plugin",
       "dir": "plugins/FEITENG-0828__dsh-standing-rules"
+    },
+    {
+      "id": "0sparrow0__dsh-protect-files",
+      "name": "0sparrow0/dsh-protect-files",
+      "url": "https://github.com/0sparrow0/dsh-protect-files",
+      "category": "其他",
+      "description": "按分组保护生产配置路径：点名、解析到或写入的调用会在执行前被拒绝；父目录仍可列目录、搜索，受保护条目自动从结果里剔除。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-01",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/0sparrow0__dsh-protect-files"
+    },
+    {
+      "id": "16bh__dsh-divination",
+      "name": "16bh/dsh-divination",
+      "url": "https://github.com/16bh/dsh-divination",
+      "category": "其他",
+      "description": "发布前先摇一签：全屏签筒舞台、五个方向、五级签文，一天只抽一支；问发布抽到下下签，会提示「今日不宜上线」。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-01",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/16bh__dsh-divination"
+    },
+    {
+      "id": "16bh__dsh-hhc",
+      "name": "16bh/dsh-hhc",
+      "url": "https://github.com/16bh/dsh-hhc",
+      "category": "其他",
+      "description": "在会话标题栏加一个日历图标，点开看当天的日期、星期、农历，以及你自备的日历内容文件里当天那一段（默认 ~/.happyhackingcalendar/content.txt，可配置），模型也能通过 hhc_today 工具读取同一页。移植自 VS Code 的「了不起的程序员」编程日历，只分发代码，内容由你自备。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-01",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/16bh__dsh-hhc"
+    },
+    {
+      "id": "16bh__dsh-pc-almanac",
+      "name": "16bh/dsh-pc-almanac",
+      "url": "https://github.com/16bh/dsh-pc-almanac",
+      "category": "其他",
+      "description": "程序员老黄历：会话标题栏点开当天的运势卡片，含星级、座位朝向、今日宜饮和带理由的宜忌两栏，可翻任意日期；另注册 pc_almanac 工具供对话直接查询。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-01",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/16bh__dsh-pc-almanac"
+    },
+    {
+      "id": "AAAAyano206__dsh-neko-persona",
+      "name": "AAAAyano206/dsh-neko-persona",
+      "url": "https://github.com/AAAAyano206/dsh-neko-persona",
+      "category": "其他",
+      "description": "给所有 DSH 会话注入一段可配置称呼的猫娘人设（全局 system prompt section），默认称呼「好朋友」与「阿喵」，可在设置页修改。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-01",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/AAAAyano206__dsh-neko-persona"
+    },
+    {
+      "id": "AGQXA__dsh-go-whale-widget-gqxported",
+      "name": "AGQXA/dsh-go-whale-widget-gqxported",
+      "url": "https://github.com/AGQXA/dsh-go-whale-widget-gqxported",
+      "category": "其他",
+      "description": "DSH GO 聊天页的 DeepSeek 余额小鲸鱼挂件：可拖动，点角色看余额/今日已用/峰谷倒计时，点气泡换原版台词；另有每轮消耗提示与任务结束音、余额预警与今日预算、台词与提醒文案编辑、自定义角色与音效、四边吸附与贴左镜像。（基于 MeteorNOX 原版适配，经作者同意署名使用）",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-01",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/AGQXA__dsh-go-whale-widget-gqxported"
+    },
+    {
+      "id": "AeolusJack__dsh-vpn-proxy",
+      "name": "AeolusJack/dsh-vpn-proxy",
+      "url": "https://github.com/AeolusJack/dsh-vpn-proxy",
+      "category": "计算机",
+      "description": "检测到 VPN 的本地 HTTP 代理时，自动让 DeepSeek Harness 的全部网络请求走代理，未检测到时回退直连，并在 Windows 与 macOS 上定时重检。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-01",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/AeolusJack__dsh-vpn-proxy"
+    },
+    {
+      "id": "Artistjiu__dsh-diaolong",
+      "name": "Artistjiu/dsh-diaolong",
+      "url": "https://github.com/Artistjiu/dsh-diaolong",
+      "category": "其他",
+      "description": "让 AI 写得更像文学、更不像 AI：五页签雕龙面板（文笔体检、27 种文风谱系智能选型、16 技法速查、名家档案一键按作者改写、公文官话专区）、fusion 融会贯通模式（风格×技法×作家三维自选，古今中外不限语种）、精读拆解与练习批改闭环、AI 腔体检与催更姬联动审校。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-01",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Artistjiu__dsh-diaolong"
+    },
+    {
+      "id": "Asheblog__antigravity-dsh-bridge",
+      "name": "Asheblog/antigravity-dsh-bridge",
+      "url": "https://github.com/Asheblog/antigravity-dsh-bridge",
+      "category": "计算机",
+      "description": "DSH Desktop 本地认证 HTTP 桥接插件，供 Antigravity MCP 按需触发代码评审、修复与主分支推送（注意：仅在 DSH 内单方安装无用，必须同步在 Antigravity 中装好配套 MCP，建议前往 GitHub 仓库复制一句话让 Antigravity 一键完成双端安装）。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-01",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Asheblog__antigravity-dsh-bridge"
+    },
+    {
+      "id": "Emilelu__dsh-lean-seed",
+      "name": "Emilelu/dsh-lean-seed",
+      "url": "https://github.com/Emilelu/dsh-lean-seed",
+      "category": "其他",
+      "description": "恢复会话时裁掉旧轮次的流增量，多长会话并行时常驻内存约减半，磁盘日志不做任何修改。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-01",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Emilelu__dsh-lean-seed"
+    },
+    {
+      "id": "Emma-covus__dsh-tian-tang-zhi-yan",
+      "name": "Emma-covus/dsh-tian-tang-zhi-yan",
+      "url": "https://github.com/Emma-covus/dsh-tian-tang-zhi-yan",
+      "category": "其他",
+      "description": "从本地视频抽帧、调生图后端出图，并把小说或剧本编成日式黑白漫画：分镜、台词、网点、成页。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-01",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Emma-covus__dsh-tian-tang-zhi-yan"
+    },
+    {
+      "id": "Ethan-lamlam__dsh-meeting",
+      "name": "Ethan-lamlam/dsh-meeting",
+      "url": "https://github.com/Ethan-lamlam/dsh-meeting",
+      "category": "其他",
+      "description": "Windows 会议录音插件：双轨采集麦克风与系统声音，本地 faster-whisper / Fun-ASR 转写，声纹聚类区分说话人，可导入手机录音，并生成两页纪要；音频不出本机。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-01",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Ethan-lamlam__dsh-meeting"
+    },
+    {
+      "id": "FF-KTA-RW__dsh-subagent-model-scope",
+      "name": "FF-KTA-RW/dsh-subagent-model-scope",
+      "url": "https://github.com/FF-KTA-RW/dsh-subagent-model-scope",
+      "category": "其他",
+      "description": "按工作区、按会话收窄子代理可用的模型白名单，对已存在的会话也即时生效。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-01",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/FF-KTA-RW__dsh-subagent-model-scope"
+    },
+    {
+      "id": "FallenWings27__saving-your-ass",
+      "name": "FallenWings27/saving-your-ass",
+      "url": "https://github.com/FallenWings27/saving-your-ass",
+      "category": "其他",
+      "description": "给全权限 AI Agent 套上安全缰绳：硬红线拦截与自纠偏、保险箱可逆软删（3 个工具）、白话影响卡与双语 Web 设置面板，零运行时依赖。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-01",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/FallenWings27__saving-your-ass"
+    },
+    {
+      "id": "FanFFF__dsh-qqbot-plus",
+      "name": "FanFFF/dsh-qqbot-plus",
+      "url": "https://github.com/FanFFF/dsh-qqbot-plus",
+      "category": "其他",
+      "description": "一次安装的 DSH QQ 机器人整合包：挂载 @zaofan/dsh-qqbot 网关，并带识图/OCR、Edge TTS 和 B 站工具。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-01",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/FanFFF__dsh-qqbot-plus"
     }
   ]
 }
