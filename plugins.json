@@ -1,6 +1,6 @@
 {
   "$schema": "./plugins.schema.json",
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-04",
   "plugins": [
     {
       "id": "00080000__dsh-project-memory",
@@ -66375,6 +66375,215 @@
       "auditedAt": "2026-12-02",
       "source": "awesome-dsh-plugin",
       "dir": "plugins/Demerier__dsh-image-forge"
+    },
+    {
+      "id": "0825bingo-glitch__dsh-hello-pcr",
+      "name": "0825bingo-glitch/dsh-hello-pcr",
+      "url": "https://github.com/0825bingo-glitch/dsh-hello-pcr",
+      "category": "其他",
+      "description": "为 DSH 加入公主连结Re!Dive的角色设定、图鉴主题背景与会记账的看板娘。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-04",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/0825bingo-glitch__dsh-hello-pcr"
+    },
+    {
+      "id": "16bh__dsh-autoloop-agent-gui",
+      "name": "16bh/dsh-autoloop-agent-gui",
+      "url": "https://github.com/16bh/dsh-autoloop-agent-gui",
+      "category": "其他",
+      "description": "把本机 Agent AutoLoop Hub 画成一间能点的像素办公室：每个 Agent 的排队、执行中回合与待确认卡片落在座位上，另有状态列表、执行记录、单轮事件时间线与停止请求。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-04",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/16bh__dsh-autoloop-agent-gui"
+    },
+    {
+      "id": "16bh__dsh-prompt-history-lite",
+      "name": "16bh/dsh-prompt-history-lite",
+      "url": "https://github.com/16bh/dsh-prompt-history-lite",
+      "category": "其他",
+      "description": "DSH 输入框轻量助手：空输入按 ↑ 召回上一条发送过的消息，✨ 用当前会话模型把草稿改写成结构化提示词，📋 面板按光标插入常用模板——不发送，也不覆盖已写内容。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-04",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/16bh__dsh-prompt-history-lite"
+    },
+    {
+      "id": "16bh__dsh-workbench",
+      "name": "16bh/dsh-workbench",
+      "url": "https://github.com/16bh/dsh-workbench",
+      "category": "其他",
+      "description": "工作台面板：在 DSH 左侧栏按平台分标签，汇总你负责的 TAPD 需求与分配给你的缺陷、你创建的 GitLab MR 与待你审查的 MR、你创建的 GitHub PR，带概览、搜索与状态筛选，并支持 GitLab MR 的草稿、关闭与批准操作。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-04",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/16bh__dsh-workbench"
+    },
+    {
+      "id": "1736castle__dsh-workspace-decor",
+      "name": "1736castle/dsh-workspace-decor",
+      "url": "https://github.com/1736castle/dsh-workspace-decor",
+      "category": "其他",
+      "description": "DSH 侧栏配色与输入框项目切换器：每个工作区一个 emoji 图标和颜色，项目行与会话区块整块着色，工作区选择器、输入框标签和会话标签同步同色；点输入框里的项目标签会弹出项目列表，每一行都铺满该项目自己的颜色，当前项目更深并打勾，点整行进入它的最新会话，每行右侧 ＋ 直接在该项目下新建会话，切换后侧栏自动跳到该项目。未设置的项目自动分配颜色。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-04",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/1736castle__dsh-workspace-decor"
+    },
+    {
+      "id": "54786569358__dsh-screen-sense",
+      "name": "54786569358/dsh-screen-sense",
+      "url": "https://github.com/54786569358/dsh-screen-sense",
+      "category": "其他",
+      "description": "让 Agent 真的能看见屏幕。screen_capture 把整屏、x,y,width,height 矩形或已命名区域的截图作为图片交给模型，支持降采样、JPEG 与延迟截取；screen_regions 保存、列出、删除命名区域，让同一块区域可以跨轮次持续观察。坐标为逻辑像素，多次截图之间保持稳定，单次截图约 0.4 秒，纯宿主插件、零运行时依赖。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-04",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/54786569358__dsh-screen-sense"
+    },
+    {
+      "id": "ATimoDo__dsh-taskbar-badge",
+      "name": "ATimoDo/dsh-taskbar-badge",
+      "url": "https://github.com/ATimoDo/dsh-taskbar-badge",
+      "category": "其他",
+      "description": "在 Windows 任务栏图标上显示后台完成会话的未读数，打开或点击窗口后清除。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-04",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/ATimoDo__dsh-taskbar-badge"
+    },
+    {
+      "id": "Aizgeme__dsh-market-ru",
+      "name": "Aizgeme/dsh-market-ru",
+      "url": "https://github.com/Aizgeme/dsh-market-ru",
+      "category": "其他",
+      "description": "为 dsh-market 提供俄语描述、分类名与已安装插件文本：把市场路由接到 DSH 的翻译服务并落地磁盘缓存，随后原地重载市场，刷新页面即可生效。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-04",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Aizgeme__dsh-market-ru"
+    },
+    {
+      "id": "Applepinea__dsh-wechat-access",
+      "name": "Applepinea/dsh-wechat-access",
+      "url": "https://github.com/Applepinea/dsh-wechat-access",
+      "category": "其他",
+      "description": "把 dsh 接到个人微信：通过 HTTP 连接本机 agent-wechat 守护进程（不自带客户端），用 SSE 事件流收消息并按游标续传，异步发送带幂等键；支持本地消息归档、私聊/群聊 AI 回复（含图片理解与分条节流）、群内 @ 与撤回自己刚发的消息，并提供 28 个 wx_* 工具，覆盖记忆、情感、内分泌、虚拟人生、表情包、Steam、天气与联网搜索。主人专属工具仍只对主人生效。首次配置面板会给出 agent-wechat 下载链接与 wx tokens create 命令。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-04",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Applepinea__dsh-wechat-access"
+    },
+    {
+      "id": "Applepinea__dsh-wechat-assistant",
+      "name": "Applepinea/dsh-wechat-assistant",
+      "url": "https://github.com/Applepinea/dsh-wechat-assistant",
+      "category": "其他",
+      "description": "个人微信的数字分身：按主人自己的语气起草回复，涉及钱、合同与时间承诺的问题转到文件传输助手等主人决定，主人亲自接手时立刻停手；每个会话可单独设置关系、语气与是否自动回复。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-04",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Applepinea__dsh-wechat-assistant"
+    },
+    {
+      "id": "Billy-22__dsh-patch-guard",
+      "name": "Billy-22/dsh-patch-guard",
+      "url": "https://github.com/Billy-22/dsh-patch-guard",
+      "category": "计算机",
+      "description": "按你自己写的清单守住打在第三方插件上的本地补丁：插件重挂载和定时扫描时逐文件核对标记，缺了就从备份整份还原；插件版本已经变了则只列出需要人工移植的地方，不盲贴旧构建的代码。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-04",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Billy-22__dsh-patch-guard"
+    },
+    {
+      "id": "Billy-22__dsh-session-doctor",
+      "name": "Billy-22/dsh-session-doctor",
+      "url": "https://github.com/Billy-22/dsh-session-doctor",
+      "category": "其他",
+      "description": "找出已经打不开的 DSH 会话并把日志改回可加载：重试 id 被跨策略链复用、尾部轮次未闭合、Zstandard 尾部损坏；改写前先备份，改写后交给 Harness 自己的严格加载器验收。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-04",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Billy-22__dsh-session-doctor"
+    },
+    {
+      "id": "BukSeong__dsh-weather",
+      "name": "BukSeong/dsh-weather",
+      "url": "https://github.com/BukSeong/dsh-weather",
+      "category": "其他",
+      "description": "侧边栏批量城市天气面板，支持八种界面语言和 UTC 时区选择，并提供供 DSH 自动化查询天气的原生工具。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-04",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/BukSeong__dsh-weather"
+    },
+    {
+      "id": "ChaoT1de__dsh-code-explain",
+      "name": "ChaoT1de/dsh-code-explain",
+      "url": "https://github.com/ChaoT1de/dsh-code-explain",
+      "category": "其他",
+      "description": "右侧栏讲解器：选中代码行、代码块、符号、术语或句子，讲清它是什么、在这里指什么、为什么这么写，另有独立规则的翻译模式。单行代码会在会话工作区定位源文件，让回答看得到上下文；全程只读，不向对话追加任何内容。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-04",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/ChaoT1de__dsh-code-explain"
+    },
+    {
+      "id": "DawnFz__dsh-antigravity-preset",
+      "name": "DawnFz/dsh-antigravity-preset",
+      "url": "https://github.com/DawnFz/dsh-antigravity-preset",
+      "category": "其他",
+      "description": "面向 DSH 的 Antigravity 智能体模式预设：提供 10 个工具（read_file、write_file、edit_file、run_command、update_steps、update_focus、编排交接/重规划与 swarm/swarm_post）、带只读规划护栏与摩擦自动重规划的双模型 Orchestrator（/orchestrator）、基于原生子代理的 Swarm 协作（/swarm，支持可选 Git worktree 隔离与侧栏消息板/成员/关系图面板）、9 段式续写压缩与 workflow-orchestration 技能。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-04",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/DawnFz__dsh-antigravity-preset"
+    },
+    {
+      "id": "Doya16__dsh-aemeath",
+      "name": "Doya16/dsh-aemeath",
+      "url": "https://github.com/Doya16/dsh-aemeath",
+      "category": "其他",
+      "description": "《鸣潮》爱弥斯 Windows 桌宠，表情和语音跟随 DeepSeek Harness 任务状态（进行中、需要你、出错、暂停）；插件负责下载、启动并连接桌面程序，仅支持 Windows 10/11 x64。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-04",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Doya16__dsh-aemeath"
+    },
+    {
+      "id": "Doya16__dsh-selena",
+      "name": "Doya16/dsh-selena",
+      "url": "https://github.com/Doya16/dsh-selena",
+      "category": "其他",
+      "description": "《战双帕弥什》赛琳娜 Windows 桌宠，表情和语音跟随 DeepSeek Harness 任务状态（进行中、需要你、出错、暂停）；插件负责下载、启动并连接桌面程序，仅支持 Windows 10/11 x64。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-04",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Doya16__dsh-selena"
+    },
+    {
+      "id": "Doya16__dsh-shorekeeper",
+      "name": "Doya16/dsh-shorekeeper",
+      "url": "https://github.com/Doya16/dsh-shorekeeper",
+      "category": "其他",
+      "description": "《鸣潮》守岸人 Windows 桌宠，表情和语音跟随 DeepSeek Harness 任务状态（进行中、需要你、出错、暂停）；插件负责下载、启动并连接桌面程序，仅支持 Windows 10/11 x64。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-04",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Doya16__dsh-shorekeeper"
+    },
+    {
+      "id": "DreamMoonCai__DSH-Transparent-UI-Plugin",
+      "name": "DreamMoonCai/DSH-Transparent-UI-Plugin",
+      "url": "https://github.com/DreamMoonCai/DSH-Transparent-UI-Plugin",
+      "category": "其他",
+      "description": "深海玻璃质感主题：悬浮卡片布局，流体或壁纸背景，模糊与磨砂可调；面板、弹层、终端、代码块、停靠区统一成玻璃材质，一键关闭即还原原生界面。基于 realhenrylan 的 1.5.0 分叉，适配 DSH 0.2.3，并补上原版没有覆盖的表面。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-04",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/DreamMoonCai__DSH-Transparent-UI-Plugin"
     }
   ]
 }
