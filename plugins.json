@@ -1,6 +1,6 @@
 {
   "$schema": "./plugins.schema.json",
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-05",
   "plugins": [
     {
       "id": "00080000__dsh-project-memory",
@@ -66583,7 +66583,206 @@
       "verdict": "blacklist",
       "auditedAt": "2026-12-04",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/DreamMoonCai__DSH-Transparent-UI-Plugin"
+      "dir": "plugins/DreamMoonCai__DSH-Transparent-UI-Plugin",
+      "removed": true
+    },
+    {
+      "id": "550AW__dsh-chat-preset",
+      "name": "550AW/dsh-chat-preset",
+      "url": "https://github.com/550AW/dsh-chat-preset",
+      "category": "其他",
+      "description": "为 DeepSeek Harness 增加「聊天模式」Agent preset：只带 web_search 与 web_fetch 的对话助手，默认 50000 token 有效上下文并自动压缩。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-05",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/550AW__dsh-chat-preset"
+    },
+    {
+      "id": "550AW__dsh-compute-lock",
+      "name": "550AW/dsh-compute-lock",
+      "url": "https://github.com/550AW/dsh-compute-lock",
+      "category": "其他",
+      "description": "全屏运算负载画面：真实拦截鼠标与键盘输入，可用 Ctrl+Alt+B、输入 letmeout 或刷新页面解除。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-05",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/550AW__dsh-compute-lock"
+    },
+    {
+      "id": "550AW__dsh-kicad-sch",
+      "name": "550AW/dsh-kicad-sch",
+      "url": "https://github.com/550AW/dsh-kicad-sch",
+      "category": "其他",
+      "description": "读取 KiCad 原理图并渲染为 SVG、导出网表与 BOM CSV，另含一个调用 altium2kicad Perl 脚本的 Altium 转 KiCad 工具。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-05",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/550AW__dsh-kicad-sch"
+    },
+    {
+      "id": "550AW__dsh-pdf-to-image",
+      "name": "550AW/dsh-pdf-to-image",
+      "url": "https://github.com/550AW/dsh-pdf-to-image",
+      "category": "其他",
+      "description": "用一个 pdf_to_image 工具把 PDF 页面渲染成 PNG，支持页码范围、24-600 DPI、输出目录和可选的内联预览。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-05",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/550AW__dsh-pdf-to-image"
+    },
+    {
+      "id": "550AW__dsh-token-furnace",
+      "name": "550AW/dsh-token-furnace",
+      "url": "https://github.com/550AW/dsh-token-furnace",
+      "category": "其他",
+      "description": "一个故意无用的 DeepSeek Harness 插件：提供一个空转的 token_furnace 工具和 /token 斜杠命令，专门烧 token 且什么也不产出。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-05",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/550AW__dsh-token-furnace"
+    },
+    {
+      "id": "AXTUT__dsh-latex-input",
+      "name": "AXTUT/dsh-latex-input",
+      "url": "https://github.com/AXTUT/dsh-latex-input",
+      "category": "其他",
+      "description": "公式输入助手在 DSH 输入框里识别并原位预览键入的分数、根号等公式，有歧义时可选定写法再转成 LaTeX，也可从符号库插入数学符号。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-05",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/AXTUT__dsh-latex-input"
+    },
+    {
+      "id": "AXTUT__dsh-study-tools",
+      "name": "AXTUT/dsh-study-tools",
+      "url": "https://github.com/AXTUT/dsh-study-tools",
+      "category": "其他",
+      "description": "学习工作台新增学习模式，把 Agent 回复中的 `ds_tools` 块显示为选择题、填空题、交互函数图和表格，并可在输入区用代码编辑器完成编程练习。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-05",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/AXTUT__dsh-study-tools"
+    },
+    {
+      "id": "AlanJava__dsh-windows-taskbar-attention",
+      "name": "AlanJava/dsh-windows-taskbar-attention",
+      "url": "https://github.com/AlanJava/dsh-windows-taskbar-attention",
+      "category": "其他",
+      "description": "为 Windows 版 DSH Desktop 的审批、提问和任务结束提供任务栏闪烁、持续托盘提醒和四秒分类摘要。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-05",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/AlanJava__dsh-windows-taskbar-attention"
+    },
+    {
+      "id": "AnJiaqi0926__dsh-style-mirror",
+      "name": "AnJiaqi0926/dsh-style-mirror",
+      "url": "https://github.com/AnJiaqi0926/dsh-style-mirror",
+      "category": "其他",
+      "description": "读入 PDF/Word/文本参考库，按消息自动选择场景（论文、公文、小说、对话），用该素材的文风作答并压掉常见 AI 腔。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-05",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/AnJiaqi0926__dsh-style-mirror"
+    },
+    {
+      "id": "Ariazy__bazi-personal-report",
+      "name": "Ariazy/bazi-personal-report",
+      "url": "https://github.com/Ariazy/bazi-personal-report",
+      "category": "其他",
+      "description": "八字命盘报告插件：排盘、生成白话报告、导出 PDF，并可凭编号逐年追问。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-05",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Ariazy__bazi-personal-report"
+    },
+    {
+      "id": "AwenJackson__dsh-ssh-remote",
+      "name": "AwenJackson/dsh-ssh-remote",
+      "url": "https://github.com/AwenJackson/dsh-ssh-remote",
+      "category": "其他",
+      "description": "DeepSeek Harness 的 SSH 远程连接插件：设置页管理多台服务器，在会话里显式授权，断线自动重连。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-05",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/AwenJackson__dsh-ssh-remote"
+    },
+    {
+      "id": "Azetus__dsh-theme-elwire",
+      "name": "Azetus/dsh-theme-elwire",
+      "url": "https://github.com/Azetus/dsh-theme-elwire",
+      "category": "其他",
+      "description": "DSH Web UI 的电致发光（EL）复古主题：暖黑面板、琥珀或金黄灯丝字形、外溢辉光，固定深色。字体与布局保持原样；可选的 CRT 风格「屏幕痕迹」层提供三档扫描线与扫过光带。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-05",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Azetus__dsh-theme-elwire"
+    },
+    {
+      "id": "BeetMan__dsh-kimi-coding-models",
+      "name": "BeetMan/dsh-kimi-coding-models",
+      "url": "https://github.com/BeetMan/dsh-kimi-coding-models",
+      "category": "其他",
+      "description": "把 kimi-coding 路由与 Kimi Coding 线上模型目录保持同步（手动、启动时或按间隔），逐模型编辑上下文窗口与输出上限，可锁定自建模型避免被同步移除，并在设置页和聊天输入框旁显示带趋势迷你图的 5 小时与 7 天订阅额度。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-05",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/BeetMan__dsh-kimi-coding-models"
+    },
+    {
+      "id": "ChrisGanbare__dsh-tobottom-pulse",
+      "name": "ChrisGanbare/dsh-tobottom-pulse",
+      "url": "https://github.com/ChrisGanbare/dsh-tobottom-pulse",
+      "category": "其他",
+      "description": "会话运行中把回到底部按钮换成三点跳动，鼠标悬停时恢复箭头。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-05",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/ChrisGanbare__dsh-tobottom-pulse"
+    },
+    {
+      "id": "CilaWaller__opencodego-buddy",
+      "name": "CilaWaller/opencodego-buddy",
+      "url": "https://github.com/CilaWaller/opencodego-buddy",
+      "category": "其他",
+      "description": "用探活让 llm-pi-ai 路由的模型清单保持诚实：给每个订阅模型发一次最小对话请求，把能应答的写回路由，已在目录里的模型遇到暂时失败也会保留。覆盖 opencode-go 与 nvidia。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-05",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/CilaWaller__opencodego-buddy"
+    },
+    {
+      "id": "Cyberbolt__dsh-iphone-mirroring",
+      "name": "Cyberbolt/dsh-iphone-mirroring",
+      "url": "https://github.com/Cyberbolt/dsh-iphone-mirroring",
+      "category": "其他",
+      "description": "通过 macOS 的 iPhone 镜像让 DeepSeek Harness 操作真机 iPhone：24 个 iphone_* 工具把屏幕读成文字、按文字点击、输入、滑动、启动应用并回放多步流程；敏感操作先征求批准，截图以附件返回，健康面板引导授予两项 macOS 权限。仅支持 Apple Silicon Mac。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-05",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Cyberbolt__dsh-iphone-mirroring"
+    },
+    {
+      "id": "DataLakeAI__dsh-cache-monitor",
+      "name": "DataLakeAI/dsh-cache-monitor",
+      "url": "https://github.com/DataLakeAI/dsh-cache-monitor",
+      "category": "其他",
+      "description": "对话空闲过久、提示缓存可能已过期时在输入框上方提醒，并提供压缩或新开对话的按钮。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-05",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/DataLakeAI__dsh-cache-monitor"
+    },
+    {
+      "id": "DreamMoonCai__dsh-driftglass",
+      "name": "DreamMoonCai/dsh-driftglass",
+      "url": "https://github.com/DreamMoonCai/dsh-driftglass",
+      "category": "其他",
+      "description": "深海玻璃质感主题：悬浮卡片布局，流体或壁纸背景，模糊与磨砂可调；面板、弹层、终端、代码块、停靠区统一成玻璃材质，一键关闭即还原原生界面。基于 realhenrylan 的 1.5.0 分叉，适配 DSH 0.2.3，并补上原版没有覆盖的表面。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-05",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/DreamMoonCai__dsh-driftglass"
     }
   ]
 }
