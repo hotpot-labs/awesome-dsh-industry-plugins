@@ -1,6 +1,6 @@
 {
   "$schema": "./plugins.schema.json",
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "plugins": [
     {
       "id": "00080000__dsh-project-memory",
@@ -66783,6 +66783,72 @@
       "auditedAt": "2026-12-05",
       "source": "awesome-dsh-plugin",
       "dir": "plugins/DreamMoonCai__dsh-driftglass"
+    },
+    {
+      "id": "Earmo__dsh-cursor-connect",
+      "name": "Earmo/dsh-cursor-connect",
+      "url": "https://github.com/Earmo/dsh-cursor-connect",
+      "category": "其他",
+      "description": "通过官方 Cursor SDK 将模型接入 DeepSeek Harness，支持账号登录或 API Key、流式响应，以及交由 DSH 审批和执行的工具调用。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-06",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Earmo__dsh-cursor-connect"
+    },
+    {
+      "id": "Elgwia-dsh__dsh-download-router",
+      "name": "Elgwia-dsh/dsh-download-router",
+      "url": "https://github.com/Elgwia-dsh/dsh-download-router",
+      "category": "其他",
+      "description": "为每次下载在七套传输栈（node、python、curl、wget、aria2c、PowerShell、BITS）与镜像变体中择优，按部署时测得的基准判断快慢；对外提供 download、download_status、download_baseline 三个工具。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-06",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Elgwia-dsh__dsh-download-router"
+    },
+    {
+      "id": "Ethereal-Space-one__code2kb-agent-toolkit",
+      "name": "Ethereal-Space-one/code2kb-agent-toolkit",
+      "url": "https://github.com/Ethereal-Space-one/code2kb-agent-toolkit",
+      "category": "其他",
+      "description": "引导智能体从指定的代码提交中提取业务规则与研发笔记，并在发布前检查源码引用。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-06",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Ethereal-Space-one__code2kb-agent-toolkit"
+    },
+    {
+      "id": "F-Sheng__dsh-asr",
+      "name": "F-Sheng/dsh-asr",
+      "url": "https://github.com/F-Sheng/dsh-asr",
+      "category": "其他",
+      "description": "把本地视频或音频转成纯文本文稿和 SRT 字幕，用本机 sherpa-onnx 引擎离线识别；长文件自动切块且时间轴不漂移。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-06",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/F-Sheng__dsh-asr"
+    },
+    {
+      "id": "FUTURE-LGM__dsh-plain-plugin-desc",
+      "name": "FUTURE-LGM/dsh-plain-plugin-desc",
+      "url": "https://github.com/FUTURE-LGM/dsh-plain-plugin-desc",
+      "category": "其他",
+      "description": "把已安装插件的介绍换成一句中文大白话，新装插件几秒内自动补翻；可随时开关。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-06",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/FUTURE-LGM__dsh-plain-plugin-desc"
+    },
+    {
+      "id": "Fansal__dsh-find-project",
+      "name": "Fansal/dsh-find-project",
+      "url": "https://github.com/Fansal/dsh-find-project",
+      "category": "其他",
+      "description": "一句话让 agent 为当前项目找 GitHub 同类项目：识别项目目录、梯度检索、反垃圾排序，返回候选对比材料（README 摘要与高频 issue）并按四节模板给出改进报告。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-06",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Fansal__dsh-find-project"
     }
   ]
 }
