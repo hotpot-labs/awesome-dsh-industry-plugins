@@ -1,6 +1,6 @@
 {
   "$schema": "./plugins.schema.json",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "plugins": [
     {
       "id": "00080000__dsh-project-memory",
@@ -66849,6 +66849,17 @@
       "auditedAt": "2026-12-06",
       "source": "awesome-dsh-plugin",
       "dir": "plugins/Fansal__dsh-find-project"
+    },
+    {
+      "id": "FeiGenb__dsh-shared-browser",
+      "name": "FeiGenb/dsh-shared-browser",
+      "url": "https://github.com/FeiGenb/dsh-shared-browser",
+      "category": "其他",
+      "description": "在 DSH 桌面版的右侧栏里驱动共享的浏览器页签，提供 29 个 bb_ 工具（导航、快照、点击、输入、截图、元素评论、控制台与网络抓取），只读操作日志按会话与类别展示每次调用，并支持经 CDP 接管本机 Edge/Chrome 的外部通道。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-07",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/FeiGenb__dsh-shared-browser"
     }
   ]
 }
