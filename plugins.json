@@ -1,6 +1,6 @@
 {
   "$schema": "./plugins.schema.json",
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "plugins": [
     {
       "id": "00080000__dsh-project-memory",
@@ -9659,7 +9659,8 @@
       "verdict": "whitelist",
       "auditedAt": "2026-08-24",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/akslcw__dsh-negative-ledger"
+      "dir": "plugins/akslcw__dsh-negative-ledger",
+      "removed": true
     },
     {
       "id": "alex04130__dsh-forge",
@@ -48497,7 +48498,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-10-18",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/EvoMap__evolver-dsh-plugin"
+      "dir": "plugins/EvoMap__evolver-dsh-plugin",
+      "removed": true
     },
     {
       "id": "FYZB2020__dsh-voice-doubao",
@@ -49898,7 +49900,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-10-20",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/MaxHou-infinity__cli-doctor"
+      "dir": "plugins/MaxHou-infinity__cli-doctor",
+      "removed": true
     },
     {
       "id": "MaybeMeibeMaybi__dsh-harmonyos-hiboard",
@@ -64931,7 +64934,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-11-27",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/Arrosam__dsh-fishball-bundle"
+      "dir": "plugins/Arrosam__dsh-fishball-bundle",
+      "removed": true
     },
     {
       "id": "Bacon-01__desktop-pilot",
@@ -66860,6 +66864,369 @@
       "auditedAt": "2026-12-07",
       "source": "awesome-dsh-plugin",
       "dir": "plugins/FeiGenb__dsh-shared-browser"
+    },
+    {
+      "id": "1194868144__dsh-learning-coach",
+      "name": "1194868144/dsh-learning-coach",
+      "url": "https://github.com/1194868144/dsh-learning-coach",
+      "category": "其他",
+      "description": "仅支持 Windows 的 DSH 学习教练：按科目制定计划，以知识地图和验收证据记录进度，提供可播放的 AI 发声讲义。DSH Host 必须运行于 Windows。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-08",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/1194868144__dsh-learning-coach"
+    },
+    {
+      "id": "121212165__dsh-plugin-market",
+      "name": "121212165/dsh-plugin-market",
+      "url": "https://github.com/121212165/dsh-plugin-market",
+      "category": "其他",
+      "description": "DeepSeek Harness 的市集插件：四层读兜底的只读浏览，一条命令按组安装并做冲突预检，卸载按成员逆序回滚，另附发布门禁与会话卡片面板。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-08",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/121212165__dsh-plugin-market"
+    },
+    {
+      "id": "1shenhan__dsh-mmd-pet",
+      "name": "1shenhan/dsh-mmd-pet",
+      "url": "https://github.com/1shenhan/dsh-mmd-pet",
+      "category": "其他",
+      "description": "把 MMD（PMX）人物停进 DSH 右侧栏当陪伴角色：弹簧骨头发裙摆、按模型解析的表情、VMD 舞蹈，并能在内置制作台里无损编辑和保存模型。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-08",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/1shenhan__dsh-mmd-pet"
+    },
+    {
+      "id": "2426770445__dsh-thinking-translation",
+      "name": "2426770445/dsh-thinking-translation",
+      "url": "https://github.com/2426770445/dsh-thinking-translation",
+      "category": "其他",
+      "description": "翻译插件：把 DeepSeek Harness 展开的思考过程（reasoning / thinking / 思维链）正文就地翻译成中文或其他目标语言，一键切回原文。用免费的 Bing 或 Google 接口，不需要 API Key、不产生计费，按段落缓存译文；支持思维链中英对照阅读。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-08",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/2426770445__dsh-thinking-translation"
+    },
+    {
+      "id": "5alex52__dsh-quota-strip",
+      "name": "5alex52/dsh-quota-strip",
+      "url": "https://github.com/5alex52/dsh-quota-strip",
+      "category": "其他",
+      "description": "DeepSeek Harness 窗口底部的额度条：显示 Alibaba Token Plan、OpenCode Go 和 OpenRouter 每个窗口的已用比例、进度条与剩余时间。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-08",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/5alex52__dsh-quota-strip"
+    },
+    {
+      "id": "5alex52__dsh-session-timer",
+      "name": "5alex52/dsh-session-timer",
+      "url": "https://github.com/5alex52/dsh-session-timer",
+      "category": "其他",
+      "description": "Session 头部芯片：显示整棵 Session 树（含子代理）的活跃时间与 token 总量。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-08",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/5alex52__dsh-session-timer"
+    },
+    {
+      "id": "5alex52__dsh-telegram-plus",
+      "name": "5alex52/dsh-telegram-plus",
+      "url": "https://github.com/5alex52/dsh-telegram-plus",
+      "category": "其他",
+      "description": "发送 Telegram 原生格式的通知，并可在聊天里回答待处理的问题与工具审批。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-08",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/5alex52__dsh-telegram-plus"
+    },
+    {
+      "id": "5alex52__dsh-ui-runlist",
+      "name": "5alex52/dsh-ui-runlist",
+      "url": "https://github.com/5alex52/dsh-ui-runlist",
+      "category": "其他",
+      "description": "侧边栏底部的运行中 Session 列表：用一个触发行汇总正在进行或等待人工回答的 Session。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-08",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/5alex52__dsh-ui-runlist"
+    },
+    {
+      "id": "9host-bot__dsh-qianfan",
+      "name": "9host-bot/dsh-qianfan",
+      "url": "https://github.com/9host-bot/dsh-qianfan",
+      "category": "其他",
+      "description": "百度千帆 Token Plan 的 DSH 供应商：兼容 OpenAI 路由，内置精选模型目录与多账号设置，支持思考强度控制。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-08",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/9host-bot__dsh-qianfan"
+    },
+    {
+      "id": "ASD-2233996__dsh-auto-context",
+      "name": "ASD-2233996/dsh-auto-context",
+      "url": "https://github.com/ASD-2233996/dsh-auto-context",
+      "category": "其他",
+      "description": "完全自动、交给 AI 的上下文精简（无界面）：每轮结束自动评估，按 AI 重要度精简、旧轮次自动归档并提炼为结构化信息库。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-08",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/ASD-2233996__dsh-auto-context"
+    },
+    {
+      "id": "Administrator-Y__dsh-workbench-plus",
+      "name": "Administrator-Y/dsh-workbench-plus",
+      "url": "https://github.com/Administrator-Y/dsh-workbench-plus",
+      "category": "其他",
+      "description": "DSH Desktop 工作台增强：侧栏底部跨折叠工作区汇总待确认、未读与运行中的会话；本地文件链接优先在侧栏预览、其余交给系统默认程序；新建终端菜单补上本机已装的 Shell；右侧栏可停靠到对话区底部。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-08",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Administrator-Y__dsh-workbench-plus"
+    },
+    {
+      "id": "Ahjol-XDN__dsh-tts-baidu",
+      "name": "Ahjol-XDN/dsh-tts-baidu",
+      "url": "https://github.com/Ahjol-XDN/dsh-tts-baidu",
+      "category": "其他",
+      "description": "用百度语音合成朗读 DSH 的助手回复，每条回复下面有朗读和停止按钮，并可在每轮结束后自动朗读。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-08",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Ahjol-XDN__dsh-tts-baidu"
+    },
+    {
+      "id": "Ambulr__dsh-soda-authoring",
+      "name": "Ambulr/dsh-soda-authoring",
+      "url": "https://github.com/Ambulr/dsh-soda-authoring",
+      "category": "其他",
+      "description": "DSH 插件与 skill 制作手册：bundle 结构、装进 profile 的步骤、十二个实测坑。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-08",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Ambulr__dsh-soda-authoring"
+    },
+    {
+      "id": "Ambulr__dsh-soda-download-radar",
+      "name": "Ambulr/dsh-soda-download-radar",
+      "url": "https://github.com/Ambulr/dsh-soda-download-radar",
+      "category": "其他",
+      "description": "DSH 下载雷达：跟着会话里的 curl / wget / aria2c / git clone 报进度（百分比 · MB/MB · 速度），多任务合并，慢速报警并按域名建议换镜像；顶部进度条 + 会话提醒两个开关，设置页可改阈值。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-08",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Ambulr__dsh-soda-download-radar"
+    },
+    {
+      "id": "Ambulr__dsh-soda-github-upload",
+      "name": "Ambulr/dsh-soda-github-upload",
+      "url": "https://github.com/Ambulr/dsh-soda-github-upload",
+      "category": "其他",
+      "description": "GitHub 上传 skill：凭据管理器里的 PAT 认证、用 API 建仓、推前查密钥 / 隐私 / 大文件。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-08",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Ambulr__dsh-soda-github-upload"
+    },
+    {
+      "id": "Ambulr__dsh-soda-price-radar",
+      "name": "Ambulr/dsh-soda-price-radar",
+      "url": "https://github.com/Ambulr/dsh-soda-price-radar",
+      "category": "其他",
+      "description": "多平台购物比价：进京东 / 淘宝 / 慢慢买详情页选对规格读真实成交价（列表页只是默认型号的展示价），查历史最低价与到手价，抓好评差评并标注刷量可疑信号；默认只认自营与官方旗舰店。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-08",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Ambulr__dsh-soda-price-radar"
+    },
+    {
+      "id": "Ambulr__dsh-soda-restore",
+      "name": "Ambulr/dsh-soda-restore",
+      "url": "https://github.com/Ambulr/dsh-soda-restore",
+      "category": "计算机",
+      "description": "给 agent 工作区的维护脚本：记忆体检、会话归档与总结命名、硬编码路径扫描、版本对账、市场 PR 跟进，一条 selfcheck 跑全套。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-08",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Ambulr__dsh-soda-restore"
+    },
+    {
+      "id": "Ambulr__dsh-soda-todo-nag",
+      "name": "Ambulr/dsh-soda-todo-nag",
+      "url": "https://github.com/Ambulr/dsh-soda-todo-nag",
+      "category": "其他",
+      "description": "提醒模型建 todo 列表、持续更新、收尾前关表；列表停着不动时，提醒注入在工具结果之后。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-08",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Ambulr__dsh-soda-todo-nag"
+    },
+    {
+      "id": "AnthonyMura__dsh-system-monitor",
+      "name": "AnthonyMura/dsh-system-monitor",
+      "url": "https://github.com/AnthonyMura/dsh-system-monitor",
+      "category": "其他",
+      "description": "仅限 Windows 的系统资源监控：侧边栏统计条、System Monitor 标签页、输入框状态胶囊，以及 system_stats 代理工具，显示内存、CPU 负载和每块 GPU 的显存、温度、利用率与功耗（基于 NVIDIA 驱动）。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-08",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/AnthonyMura__dsh-system-monitor"
+    },
+    {
+      "id": "Archmonger__dsh-video-input",
+      "name": "Archmonger/dsh-video-input",
+      "url": "https://github.com/Archmonger/dsh-video-input",
+      "category": "其他",
+      "description": "watch_video 工具：把整段视频以原生视频分片发送给支持视频的模型路由，或抽取关键帧作为图像分块交给视觉模型，并在本地转写音轨。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-08",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Archmonger__dsh-video-input"
+    },
+    {
+      "id": "Arrosam__dsh-fishball",
+      "name": "Arrosam/dsh-fishball",
+      "url": "https://github.com/Arrosam/dsh-fishball",
+      "category": "其他",
+      "description": "Fishball 一体化嵌入版：一次安装加入由本 DSH 托管的 Fishball 子 DSH、供其他 agent 驱动本 DSH 会话的 MCP 2026-07-28 + OAuth 2.1 端点、跨 DSH 连接适配器与会话看护，并提供合并的 Fishball / 连接器设置页。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-08",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Arrosam__dsh-fishball"
+    },
+    {
+      "id": "ArstraOBY__dsh-cyberpunk-style",
+      "name": "ArstraOBY/dsh-cyberpunk-style",
+      "url": "https://github.com/ArstraOBY/dsh-cyberpunk-style",
+      "category": "其他",
+      "description": "把 DeepSeek Harness 的 Web 界面搬进夜之城的主题，带 CRT 扫描线、合成音效、逐面板缩放和 35 个开关的设置控制台。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-08",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/ArstraOBY__dsh-cyberpunk-style"
+    },
+    {
+      "id": "Aurora-5735__dsh-prompt-refine",
+      "name": "Aurora-5735/dsh-prompt-refine",
+      "url": "https://github.com/Aurora-5735/dsh-prompt-refine",
+      "category": "其他",
+      "description": "给 DeepSeek Harness 输入框加一个 ✨ 按钮，把未发送的草稿改写成清晰、有结构的提示词。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-08",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Aurora-5735__dsh-prompt-refine"
+    },
+    {
+      "id": "AwenJackson__dsh-image-gen",
+      "name": "AwenJackson/dsh-image-gen",
+      "url": "https://github.com/AwenJackson/dsh-image-gen",
+      "category": "其他",
+      "description": "在对话里直接出图：点亮输入框下方的「生图」开关，图片落在工作区并内联显示在回复里，每张图记一笔用量与费用；设置页可配任意 OpenAI Images 兼容接口。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-08",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/AwenJackson__dsh-image-gen"
+    },
+    {
+      "id": "Aymer1K__dsh-safe-restart",
+      "name": "Aymer1K/dsh-safe-restart",
+      "url": "https://github.com/Aymer1K/dsh-safe-restart",
+      "category": "计算机",
+      "description": "面向 Windows 桌面端与网页端的标题栏重启按钮与恢复菜单，附带可逆 Electron 托盘补丁（单托盘原生退出无残留图标）、安全模式确认与一键恢复、启动防崩溃隔离及脱机救援 CLI。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-08",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Aymer1K__dsh-safe-restart"
+    },
+    {
+      "id": "BIOSmode__dsh-performance-monitor",
+      "name": "BIOSmode/dsh-performance-monitor",
+      "url": "https://github.com/BIOSmode/dsh-performance-monitor",
+      "category": "其他",
+      "description": "在输入框停靠区加一个耗时胶囊：把每轮拆成首字、模型、工具与其它四段，列出最慢的工具调用，把事件监听耗时归到注册它的插件或宿主组件，跨轮对比模型，并附带生成本地 Markdown 每日报告的脚本；只记录耗时元数据，不发任何网络请求。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-08",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/BIOSmode__dsh-performance-monitor"
+    },
+    {
+      "id": "CY-W-2000__dsh-phonebox",
+      "name": "CY-W-2000/dsh-phonebox",
+      "url": "https://github.com/CY-W-2000/dsh-phonebox",
+      "category": "其他",
+      "description": "DSH 的 PhoneBox 平板面板：余额、今日花费、token 用量、会话状态与同步选项弹窗。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-08",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/CY-W-2000__dsh-phonebox"
+    },
+    {
+      "id": "Camus2001__dsh-pet-blivechat",
+      "name": "Camus2001/dsh-pet-blivechat",
+      "url": "https://github.com/Camus2001/dsh-pet-blivechat",
+      "category": "其他",
+      "description": "用主播身份码经 blivechat 公共中继读取自己 B站直播间的弹幕，按触发词与四层回避过滤后攒批交给 dsh-pet 用气泡和语音点评。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-08",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Camus2001__dsh-pet-blivechat"
+    },
+    {
+      "id": "Carvyo__dsh-group-mode",
+      "name": "Carvyo/dsh-group-mode",
+      "url": "https://github.com/Carvyo/dsh-group-mode",
+      "category": "其他",
+      "description": "在 DSH 里开一个多会话协作频道，让组长把需求拆成任务、分派给成员，再汇总结果。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-08",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Carvyo__dsh-group-mode"
+    },
+    {
+      "id": "ChongYuGit__dsh-glossary-toolbox",
+      "name": "ChongYuGit/dsh-glossary-toolbox",
+      "url": "https://github.com/ChongYuGit/dsh-glossary-toolbox",
+      "category": "其他",
+      "description": "在 DSH 输入框旁提供 612 条可检索术语卡片，覆盖前端、AI、后端、产品、工程、游戏开发、Git 与设计；支持全拼与首字母拼音检索、命中高亮、收藏与隐藏、分类开关，并可导入自己的术语。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-08",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/ChongYuGit__dsh-glossary-toolbox"
+    },
+    {
+      "id": "CilaWaller__dsh-workspace-archive-age",
+      "name": "CilaWaller/dsh-workspace-archive-age",
+      "url": "https://github.com/CilaWaller/dsh-workspace-archive-age",
+      "category": "其他",
+      "description": "设置页分区，设定一个闲置归档阈值，一键归档或恢复所选工作区的对话，并列出每个候选及其闲置时长；仍在运行的对话由宿主继续拒绝。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-08",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/CilaWaller__dsh-workspace-archive-age"
+    },
+    {
+      "id": "Coldwings__dsh-quire",
+      "name": "Coldwings/dsh-quire",
+      "url": "https://github.com/Coldwings/dsh-quire",
+      "category": "其他",
+      "description": "把 DeepSeek Harness 会话结果变成可交互页面的工作台，支持工作区请求与 Host 中介的追问。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-08",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Coldwings__dsh-quire"
+    },
+    {
+      "id": "Dclef__dsh-cursor-acp",
+      "name": "Dclef/dsh-cursor-acp",
+      "url": "https://github.com/Dclef/dsh-cursor-acp",
+      "category": "其他",
+      "description": "Cursor CLI ACP 原生模型提供方：Cursor 模型按 family 进入 DSH 模型选择器并带真实推理档位，工具调用经私有 loopback MCP 桥回到 DSH 审批与沙箱，按模型隔离配置目录支持多模型并发，另有多账号登录、周期额度与自带设置面板。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-08",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Dclef__dsh-cursor-acp"
     }
   ]
 }
