@@ -1,6 +1,6 @@
 {
   "$schema": "./plugins.schema.json",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-09",
   "plugins": [
     {
       "id": "00080000__dsh-project-memory",
@@ -67227,6 +67227,138 @@
       "auditedAt": "2026-12-08",
       "source": "awesome-dsh-plugin",
       "dir": "plugins/Dclef__dsh-cursor-acp"
+    },
+    {
+      "id": "0-OsealO-0__dsh-deck-studio",
+      "name": "0-OsealO-0/dsh-deck-studio",
+      "url": "https://github.com/0-OsealO-0/dsh-deck-studio",
+      "category": "其他",
+      "description": "页面契约驱动的演示文稿流水线：把 page_plan.json 按原型与主题 scaffold 成 SVG 页（10 个原型、7 套主题），用单文件浏览器编辑器改字并写回契约，再导出原生文本框、带中文字体修复的可编辑 PPTX。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-09",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/0-OsealO-0__dsh-deck-studio"
+    },
+    {
+      "id": "1dgdgdgtr__dafeiyu",
+      "name": "1dgdgdgtr/dafeiyu",
+      "url": "https://github.com/1dgdgdgtr/dafeiyu",
+      "category": "其他",
+      "description": "一条住在电脑里的鱼：会看你的屏幕、有自己的等距房间、写日记、在 QQ 上用文字和语音聊天，按自己的作息生活，自己决定什么时候睡。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-09",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/1dgdgdgtr__dafeiyu"
+    },
+    {
+      "id": "439436269-ctrl__dsh-baton",
+      "name": "439436269-ctrl/dsh-baton",
+      "url": "https://github.com/439436269-ctrl/dsh-baton",
+      "category": "其他",
+      "description": "在输入框上方给出三条不同走法的下一步候选，并记住你采纳过的口吻。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-09",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/439436269-ctrl__dsh-baton"
+    },
+    {
+      "id": "Ambulr__dsh-soda-auto-wake",
+      "name": "Ambulr/dsh-soda-auto-wake",
+      "url": "https://github.com/Ambulr/dsh-soda-auto-wake",
+      "category": "其他",
+      "description": "自动唤醒：开着的会话空闲够久时，用 agent.followup() 唤醒一次，由模型自行判断要不要发言或做事；工具行按钮按会话开关、会话栏行尾挂小圆点、设置页管参数与会话列表；新会话默认关闭。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-09",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Ambulr__dsh-soda-auto-wake"
+    },
+    {
+      "id": "Ambulr__dsh-soda-market-radar",
+      "name": "Ambulr/dsh-soda-market-radar",
+      "url": "https://github.com/Ambulr/dsh-soda-market-radar",
+      "category": "其他",
+      "description": "市场雷达：盯 GitHub 上你在意的 PR 和仓库（PR 状态 / CI / 评论 / review / 行内批注 / 标签 / 新提交 / star / issue / 新 PR），只有真的变了才唤醒空闲会话；采集可全放 Cloudflare Worker，本地只管搬运状态文件；插件带设置页管监控列表和通知类型。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-09",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Ambulr__dsh-soda-market-radar"
+    },
+    {
+      "id": "Arata08__dsh-vibe-study",
+      "name": "Arata08/dsh-vibe-study",
+      "url": "https://github.com/Arata08/dsh-vibe-study",
+      "category": "其他",
+      "description": "DSH 的氛围学习：把课件变成自含的讲学、小测与复习工件，再在分栏视图里学——左侧纲目树、右侧笔记栏，选中课件原文即可引用进对话，复习由 FSRS 排期并以到期卡片召回。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-09",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Arata08__dsh-vibe-study"
+    },
+    {
+      "id": "Archmonger__dsh-mcp-and-tools-manager",
+      "name": "Archmonger/dsh-mcp-and-tools-manager",
+      "url": "https://github.com/Archmonger/dsh-mcp-and-tools-manager",
+      "category": "其他",
+      "description": "面向 DeepSeek Harness 的 MCP 服务器管理设置页：在浏览器中查看、启用、配置、绑定并新增 MCP 服务器，改动持久化到配置补丁层。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-09",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Archmonger__dsh-mcp-and-tools-manager"
+    },
+    {
+      "id": "ArstraOBY__dsh-claude-preset-turbo",
+      "name": "ArstraOBY/dsh-claude-preset-turbo",
+      "url": "https://github.com/ArstraOBY/dsh-claude-preset-turbo",
+      "category": "其他",
+      "description": "dsh-claude-preset 的叠加层：逐句开关其提示词中倾向拒答的句子，追加路由段以加载 claude-turbo-rigor 技能，并提供 Claude Turbo 设置页。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-09",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/ArstraOBY__dsh-claude-preset-turbo"
+    },
+    {
+      "id": "AsahiMoon__dsh-hakimi-theme",
+      "name": "AsahiMoon/dsh-hakimi-theme",
+      "url": "https://github.com/AsahiMoon/dsh-hakimi-theme",
+      "category": "其他",
+      "description": "给 DSH Web GUI 换上暗黑丝绒星轨皮肤：HiDPI 星空舞台（银河星尘、菱格纹、猫猫星座、弯月）、缓慢自转的星图与占星表、悬浮沙漏、轻摆挂坠、暖光提灯睡猫，以及右下角立绘光环；侧栏会话列表也用同一套配色重绘。皮肤默认开启并记住选择，开关与动效档位都在设置页「星轨皮肤」里：动效默认全动效（原版观感），可切到均衡或关闭以降低 GPU 占用。皮肤按暗色设计，浅色主题下也会把主要表面压成深色；关闭后界面逐条还原。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-09",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/AsahiMoon__dsh-hakimi-theme"
+    },
+    {
+      "id": "DinyDiny__dsh-excalidraw",
+      "name": "DinyDiny/dsh-excalidraw",
+      "url": "https://github.com/DinyDiny/dsh-excalidraw",
+      "category": "其他",
+      "description": "在 DSH 右侧边栏里提供真正的 Excalidraw 编辑器，场景以工作区文件保存，智能体读到的就是你画的图。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-09",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/DinyDiny__dsh-excalidraw"
+    },
+    {
+      "id": "DrMaks22__dsh-tinyasr",
+      "name": "DrMaks22/dsh-tinyasr",
+      "url": "https://github.com/DrMaks22/dsh-tinyasr",
+      "category": "其他",
+      "description": "通过本地 tinyasr 识别器为 DeepSeek Harness 输入框提供离线俄语和英语语音听写，并支持可选的模型文本润色。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-09",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/DrMaks22__dsh-tinyasr"
+    },
+    {
+      "id": "Dvva__dsh-stash",
+      "name": "Dvva/dsh-stash",
+      "url": "https://github.com/Dvva/dsh-stash",
+      "category": "其他",
+      "description": "输入框旁一键把零散文本压进积压篮，按会话分别积攒，之后合并发送；攒的时候不调模型、不花 token。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-09",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Dvva__dsh-stash"
     }
   ]
 }
