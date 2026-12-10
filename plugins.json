@@ -1,6 +1,6 @@
 {
   "$schema": "./plugins.schema.json",
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-10",
   "plugins": [
     {
       "id": "00080000__dsh-project-memory",
@@ -45517,7 +45517,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-10-14",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/Mvyvn__dsh-desktop-notify"
+      "dir": "plugins/Mvyvn__dsh-desktop-notify",
+      "removed": true
     },
     {
       "id": "MyRemme__dsh-computer-use-guard",
@@ -67359,6 +67360,105 @@
       "auditedAt": "2026-12-09",
       "source": "awesome-dsh-plugin",
       "dir": "plugins/Dvva__dsh-stash"
+    },
+    {
+      "id": "3n-after__dsh-plugin-option-wheel-sidebar",
+      "name": "3n-after/dsh-plugin-option-wheel-sidebar",
+      "url": "https://github.com/3n-after/dsh-plugin-option-wheel-sidebar",
+      "category": "其他",
+      "description": "用两级选项轮盘浏览和管理 DSH 工作区与会话的侧边栏插件。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-10",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/3n-after__dsh-plugin-option-wheel-sidebar"
+    },
+    {
+      "id": "7icence1Z__dsh-context-classification",
+      "name": "7icence1Z/dsh-context-classification",
+      "url": "https://github.com/7icence1Z/dsh-context-classification",
+      "category": "其他",
+      "description": "按内容类型存储上下文窗口中的内容，并支持按需调回上下文。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-10",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/7icence1Z__dsh-context-classification"
+    },
+    {
+      "id": "939733580__dsh-skill-library",
+      "name": "939733580/dsh-skill-library",
+      "url": "https://github.com/939733580/dsh-skill-library",
+      "category": "其他",
+      "description": "DSH 工作台里的技能库管理页——分组与搜索技能、编辑技能内的任意文本文件、分别开关模型/用户调用权限、从文件/ZIP/Git/本地目录导入（导入前预览冲突）、回收站恢复已删除技能；同时在输入框 @ 菜单里增加技能分组。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-10",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/939733580__dsh-skill-library"
+    },
+    {
+      "id": "A-0lie9-Z__dsh-skill-hub",
+      "name": "A-0lie9-Z/dsh-skill-hub",
+      "url": "https://github.com/A-0lie9-Z/dsh-skill-hub",
+      "category": "其他",
+      "description": "在 DSH 侧边栏汇总本机各来源的 Agent Skill，标注当前会话可调用性，并支持安装、共享与可恢复卸载。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-10",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/A-0lie9-Z__dsh-skill-hub"
+    },
+    {
+      "id": "CuillaUI__dsh-download-progress",
+      "name": "CuillaUI/dsh-download-progress",
+      "url": "https://github.com/CuillaUI/dsh-download-progress",
+      "category": "其他",
+      "description": "在 DeepSeek Harness 里为下载与加载任务显示实时进度、速度和百分比的毛玻璃浮层。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-10",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/CuillaUI__dsh-download-progress"
+    },
+    {
+      "id": "CuillaUI__dsh-workspace-change",
+      "name": "CuillaUI/dsh-workspace-change",
+      "url": "https://github.com/CuillaUI/dsh-workspace-change",
+      "category": "其他",
+      "description": "按活跃度排列 DSH 工作区与会话，提供每工作区会话默认设置与右键设置入口。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-10",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/CuillaUI__dsh-workspace-change"
+    },
+    {
+      "id": "CyberHunter775__dsh-plugin-file-download",
+      "name": "CyberHunter775/dsh-plugin-file-download",
+      "url": "https://github.com/CyberHunter775/dsh-plugin-file-download",
+      "category": "其他",
+      "description": "在 Web 对话的文件卡片（deliverables 与 review 文件）上添加下载按钮。Host 路由通过会话日志把所呈现的文件解析为工作区路径，校验当前会话 Cookie 后以 1 MiB 分块流式返回；非 ASCII 文件名完整保留；界面文案跟随 DSH 语言设置（中/英）。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-10",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/CyberHunter775__dsh-plugin-file-download"
+    },
+    {
+      "id": "Dongyeeming__dsh-peak-pause",
+      "name": "Dongyeeming/dsh-peak-pause",
+      "url": "https://github.com/Dongyeeming/dsh-peak-pause",
+      "category": "其他",
+      "description": "峰时价格期间自动暂停对话的下一步、转入平价时段自动续跑，输入框上方带一个可点击的峰谷状态徽标。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-10",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Dongyeeming__dsh-peak-pause"
+    },
+    {
+      "id": "Eason-22__dsh-tool-visibility",
+      "name": "Eason-22/dsh-tool-visibility",
+      "url": "https://github.com/Eason-22/dsh-tool-visibility",
+      "category": "其他",
+      "description": "装了几十个插件之后，模型每轮要读几十上百个工具定义，而你常用的可能只有 10% 或者 20%。这个插件可以帮你把工具调用次数统计出来，你勾选常用的或你觉得重要的作为常驻，其余收起来——收起来的照样能调用，用完自动回到收起状态，不占用后续上下文。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-10",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Eason-22__dsh-tool-visibility"
     }
   ]
 }
