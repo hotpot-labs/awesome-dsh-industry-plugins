@@ -1,6 +1,6 @@
 {
   "$schema": "./plugins.schema.json",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "plugins": [
     {
       "id": "00080000__dsh-project-memory",
@@ -66445,7 +66445,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-12-04",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/54786569358__dsh-screen-sense"
+      "dir": "plugins/54786569358__dsh-screen-sense",
+      "removed": true
     },
     {
       "id": "ATimoDo__dsh-taskbar-badge",
@@ -67459,6 +67460,116 @@
       "auditedAt": "2026-12-10",
       "source": "awesome-dsh-plugin",
       "dir": "plugins/Eason-22__dsh-tool-visibility"
+    },
+    {
+      "id": "AGE-1000__dsh-visualstudio-using",
+      "name": "AGE-1000/dsh-visualstudio-using",
+      "url": "https://github.com/AGE-1000/dsh-visualstudio-using",
+      "category": "计算机",
+      "description": "通过 EnvDTE 控制 Visual Studio 调试器，支持断点、单步、局部变量、调用栈、输出、CPU 与内存采样以及自动调试。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-11",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/AGE-1000__dsh-visualstudio-using"
+    },
+    {
+      "id": "Allisam-c__dsh-connect-qoder-continued",
+      "name": "Allisam-c/dsh-connect-qoder-continued",
+      "url": "https://github.com/Allisam-c/dsh-connect-qoder-continued",
+      "category": "其他",
+      "description": "dingminhua/dsh-connect-qoder（MIT）的社区续维护分支，在上游停更后为 Qoder 付费用户继续维护。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-11",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Allisam-c__dsh-connect-qoder-continued"
+    },
+    {
+      "id": "Andyzqy__dsh-editor-opener",
+      "name": "Andyzqy/dsh-editor-opener",
+      "url": "https://github.com/Andyzqy/dsh-editor-opener",
+      "category": "其他",
+      "description": "按文件名或扩展名在 Windows 应用中打开 DSH 聊天文件引用，支持自动检测应用和自定义可执行文件路径。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-11",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Andyzqy__dsh-editor-opener"
+    },
+    {
+      "id": "Archmonger__dsh-simple-chat-edit",
+      "name": "Archmonger/dsh-simple-chat-edit",
+      "url": "https://github.com/Archmonger/dsh-simple-chat-edit",
+      "category": "其他",
+      "description": "就地编辑任意聊天消息（铅笔图标 + 版本环），删除消息，编辑回复——写入安全的会话内版本控制，保持记录一致的同时让模型看到干净的上下文。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-11",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Archmonger__dsh-simple-chat-edit"
+    },
+    {
+      "id": "Archmonger__dsh-user-input-markdown",
+      "name": "Archmonger/dsh-user-input-markdown",
+      "url": "https://github.com/Archmonger/dsh-user-input-markdown",
+      "category": "其他",
+      "description": "使用 DSH 渲染 LLM 回复的同款原生 MarkdownText 组件渲染用户发送的聊天消息气泡，让你消息中的粗体、列表、表格、代码围栏与公式按与助手回复完全一致的 Markdown 排版显示。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-11",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Archmonger__dsh-user-input-markdown"
+    },
+    {
+      "id": "AzlmZ-del__Octopus",
+      "name": "AzlmZ-del/Octopus",
+      "url": "https://github.com/AzlmZ-del/Octopus",
+      "category": "其他",
+      "description": "把多个 LLM 供应商聚合成一份 DSH 模型列表，并在上游之间自动故障转移。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-11",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/AzlmZ-del__Octopus"
+    },
+    {
+      "id": "Bobnemimimmi__dsh-content-width-ruler",
+      "name": "Bobnemimimmi/dsh-content-width-ruler",
+      "url": "https://github.com/Bobnemimimmi/dsh-content-width-ruler",
+      "category": "其他",
+      "description": "拖动 DSH 原生拖拽条时，实时显示会话正文与左右侧边栏宽度相对各自默认值的偏移，正文支持可选的位置吸附步长。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-11",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Bobnemimimmi__dsh-content-width-ruler"
+    },
+    {
+      "id": "Criss-777__dsh-deepseek-cost-monitor",
+      "name": "Criss-777/dsh-deepseek-cost-monitor",
+      "url": "https://github.com/Criss-777/dsh-deepseek-cost-monitor",
+      "category": "其他",
+      "description": "在输入框下方实时显示 DeepSeek 计费时段与倒计时、两个时段下各模型的 token 价格，以及开放平台账号余额。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-11",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Criss-777__dsh-deepseek-cost-monitor"
+    },
+    {
+      "id": "Dataojitori__horon",
+      "name": "Dataojitori/horon",
+      "url": "https://github.com/Dataojitori/horon",
+      "category": "其他",
+      "description": "给智能体的长期记忆：本地知识图谱，通过 horon 工具读写；钩子在记录过的情境出现时注入提醒或拦下工具调用。首次加载用 uv 自动配好 Python 环境，并带设置页，可选填云端 key。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-11",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Dataojitori__horon"
+    },
+    {
+      "id": "Dawn-zZ__dsh-proactive-chat",
+      "name": "Dawn-zZ/dsh-proactive-chat",
+      "url": "https://github.com/Dawn-zZ/dsh-proactive-chat",
+      "category": "其他",
+      "description": "定时唤醒会话并注入带情绪、会追问前文的开场引导，让 AI 主动找你聊天；把每轮回复按语义拆成短消息逐条投递，模拟打字节奏，经宿主出站桥推送到微信。生效范围分全局、工作区与显式登记的会话；每次主动唤醒消耗一次模型额度。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-11",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Dawn-zZ__dsh-proactive-chat"
     }
   ]
 }
