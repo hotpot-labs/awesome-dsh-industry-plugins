@@ -1,6 +1,6 @@
 {
   "$schema": "./plugins.schema.json",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-12",
   "plugins": [
     {
       "id": "00080000__dsh-project-memory",
@@ -67570,6 +67570,72 @@
       "auditedAt": "2026-12-11",
       "source": "awesome-dsh-plugin",
       "dir": "plugins/Dawn-zZ__dsh-proactive-chat"
+    },
+    {
+      "id": "694185819__dsh-translate-tool",
+      "name": "694185819/dsh-translate-tool",
+      "url": "https://github.com/694185819/dsh-translate-tool",
+      "category": "其他",
+      "description": "在 Web 界面里翻译文本并显示源语言罗马音，原文和译文都能用 Google 翻译的语音朗读。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-12",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/694185819__dsh-translate-tool"
+    },
+    {
+      "id": "Apple-TWININGS__DEEPSEEK-HARNESS-Boot-Animation-Male-Version",
+      "name": "Apple-TWININGS/DEEPSEEK-HARNESS-Boot-Animation-Male-Version",
+      "url": "https://github.com/Apple-TWININGS/DEEPSEEK-HARNESS-Boot-Animation-Male-Version",
+      "category": "其他",
+      "description": "打开 Web 界面时播放可跳过的 8.6 秒开机动画，并提供三张同主题壁纸作为页面背景。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-12",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Apple-TWININGS__DEEPSEEK-HARNESS-Boot-Animation-Male-Version"
+    },
+    {
+      "id": "Apple-TWININGS__DSH-Remote-Desktop",
+      "name": "Apple-TWININGS/DSH-Remote-Desktop",
+      "url": "https://github.com/Apple-TWININGS/DSH-Remote-Desktop",
+      "category": "其他",
+      "description": "把运行 DeepSeek Harness 的这台 Windows 电脑的桌面推流到 Web 界面，并通过同一个浏览器会话回传鼠标、键盘和文字输入。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-12",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Apple-TWININGS__DSH-Remote-Desktop"
+    },
+    {
+      "id": "BensonWan958__Labthink-DSharnessStyle",
+      "name": "BensonWan958/Labthink-DSharnessStyle",
+      "url": "https://github.com/BensonWan958/Labthink-DSharnessStyle",
+      "category": "其他",
+      "description": "DeepSeek Harness Web 界面视觉主题，提供主题切换器、六套配色预置，以及带八种状态的像素鲸鱼吉祥物。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-12",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/BensonWan958__Labthink-DSharnessStyle"
+    },
+    {
+      "id": "CyberHunter775__dsh-prompt-manager",
+      "name": "CyberHunter775/dsh-prompt-manager",
+      "url": "https://github.com/CyberHunter775/dsh-prompt-manager",
+      "category": "其他",
+      "description": "在输入框工具行添加提示词库 chip：两栏面板（左分类、右提示词）支持搜索与新建/编辑/删除；启用某条提示词后注入 system prompt，之后的每条输入按该提示词处理，输入框草稿不受影响；附 /prompt list|on|off 会话命令，数据持久化在 <DSH_HOME>/dsh-prompt-manager.json，跨会话共享。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-12",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/CyberHunter775__dsh-prompt-manager"
+    },
+    {
+      "id": "D2336074275__dsh-screen-pet",
+      "name": "D2336074275/dsh-screen-pet",
+      "url": "https://github.com/D2336074275/dsh-screen-pet",
+      "category": "其他",
+      "description": "截图、后台帧缓冲、可选 OCR、脚本化鼠标键盘控制，以及可漫游的桌宠（带隐私等级、克隆语音、自主记忆）。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-12",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/D2336074275__dsh-screen-pet"
     }
   ]
 }
