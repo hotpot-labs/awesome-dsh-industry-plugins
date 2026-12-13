@@ -1,6 +1,6 @@
 {
   "$schema": "./plugins.schema.json",
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-13",
   "plugins": [
     {
       "id": "00080000__dsh-project-memory",
@@ -54220,7 +54220,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-10-28",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/379385796-sys__dsh-chat-comfort"
+      "dir": "plugins/379385796-sys__dsh-chat-comfort",
+      "removed": true
     },
     {
       "id": "379385796-sys__dsh-environment-packer",
@@ -67636,6 +67637,61 @@
       "auditedAt": "2026-12-12",
       "source": "awesome-dsh-plugin",
       "dir": "plugins/D2336074275__dsh-screen-pet"
+    },
+    {
+      "id": "2768651338__dsh-api-limit",
+      "name": "2768651338/dsh-api-limit",
+      "url": "https://github.com/2768651338/dsh-api-limit",
+      "category": "其他",
+      "description": "按模型服务商查询 API 余额与 Token Plan 额度，在输入框下方以一行显示，内置预设并支持沙箱自定义脚本。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-13",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/2768651338__dsh-api-limit"
+    },
+    {
+      "id": "ARustamA__dsh-basalt-media",
+      "name": "ARustamA/dsh-basalt-media",
+      "url": "https://github.com/ARustamA/dsh-basalt-media",
+      "category": "其他",
+      "description": "新增 basalt_media_ask 工具，把视频或图片文件发给本地 OpenAI 兼容的视觉服务器并返回文本回答。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-13",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/ARustamA__dsh-basalt-media"
+    },
+    {
+      "id": "Aeroflot2021__dsh-market-ru",
+      "name": "Aeroflot2021/dsh-market-ru",
+      "url": "https://github.com/Aeroflot2021/dsh-market-ru",
+      "category": "其他",
+      "description": "DSH 插件市场的俄语本地化 - 把插件描述与分类翻译成俄语，内置 15400 条离线词典，词典中缺失的卡片可在线补译。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-13",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Aeroflot2021__dsh-market-ru"
+    },
+    {
+      "id": "Artchen520__dsh-owned-skills",
+      "name": "Artchen520/dsh-owned-skills",
+      "url": "https://github.com/Artchen520/dsh-owned-skills",
+      "category": "其他",
+      "description": "只管 DeepSeek Harness 自己发现的那两类技能根目录：用户级 $DSH_HOME/skills，以及每个已登记工作区里的 .dsh/skills。逐条列出技能的级别、路径、大小与模型可调用性；禁用是把该技能目录里的 SKILL.md 原地改名为 SKILL.md.disabled，删除是移入回收目录、宿主重启前均可恢复。junction 与符号链接型技能的两项操作一律拒绝。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-13",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Artchen520__dsh-owned-skills"
+    },
+    {
+      "id": "Criss-777__dsh-approval-notes",
+      "name": "Criss-777/dsh-approval-notes",
+      "url": "https://github.com/Criss-777/dsh-approval-notes",
+      "category": "其他",
+      "description": "把 DSH 对话里的 approval 围栏渲染成可折叠卡片，对齐要做什么、为什么需要批准、影响到哪、怎么撤回。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-13",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Criss-777__dsh-approval-notes"
     }
   ]
 }
