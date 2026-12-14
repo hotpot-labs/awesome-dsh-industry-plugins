@@ -1,6 +1,6 @@
 {
   "$schema": "./plugins.schema.json",
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-14",
   "plugins": [
     {
       "id": "00080000__dsh-project-memory",
@@ -121,7 +121,8 @@
       "verdict": "whitelist",
       "auditedAt": "2026-08-24",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/1052326311__dsh-plan-lattice"
+      "dir": "plugins/1052326311__dsh-plan-lattice",
+      "removed": true
     },
     {
       "id": "1070296335-create__dph-taskboard",
@@ -10599,7 +10600,8 @@
       "verdict": "whitelist",
       "auditedAt": "2026-08-24",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/bx33661__dsh-omv"
+      "dir": "plugins/bx33661__dsh-omv",
+      "removed": true
     },
     {
       "id": "caisiyang123__dsh-tick-rail",
@@ -19700,7 +19702,8 @@
       "verdict": "whitelist",
       "auditedAt": "2026-08-24",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/wenzetan__dsh-llm-newapi"
+      "dir": "plugins/wenzetan__dsh-llm-newapi",
+      "removed": true
     },
     {
       "id": "wenzetan__dsh-quota-panel",
@@ -24554,7 +24557,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-08-27",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/heiheiha798__dsh-plugin-response-window"
+      "dir": "plugins/heiheiha798__dsh-plugin-response-window",
+      "removed": true
     },
     {
       "id": "hoyyang__dsh-mall",
@@ -32679,7 +32683,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-09-05",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/Waldsatte__dsh-theme-taojian"
+      "dir": "plugins/Waldsatte__dsh-theme-taojian",
+      "removed": true
     },
     {
       "id": "WongYuYe__dsh-appshots",
@@ -36428,7 +36433,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-09-12",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/JeffreySuen-x__dsh-skill-dossier"
+      "dir": "plugins/JeffreySuen-x__dsh-skill-dossier",
+      "removed": true
     },
     {
       "id": "LAYZR114__dsh-project-memory",
@@ -36505,7 +36511,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-09-12",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/Missher12__dsh-missher-evolution"
+      "dir": "plugins/Missher12__dsh-missher-evolution",
+      "removed": true
     },
     {
       "id": "Missher12__dsh-missher-memory",
@@ -36516,7 +36523,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-09-12",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/Missher12__dsh-missher-memory"
+      "dir": "plugins/Missher12__dsh-missher-memory",
+      "removed": true
     },
     {
       "id": "Mlte0907__dsh-remote-x",
@@ -37805,7 +37813,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-09-14",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/ruisenbai__dsh-turn-fold"
+      "dir": "plugins/ruisenbai__dsh-turn-fold",
+      "removed": true
     },
     {
       "id": "shengyvself__dsh-reading-pad",
@@ -39143,7 +39152,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-09-18",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/MAOLEIJIN__dsh-mattpocock-skills"
+      "dir": "plugins/MAOLEIJIN__dsh-mattpocock-skills",
+      "removed": true
     },
     {
       "id": "Mekansm1__DSH-WebGIS",
@@ -39818,7 +39828,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-09-19",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/Missher12__dsh-missher-brain"
+      "dir": "plugins/Missher12__dsh-missher-brain",
+      "removed": true
     },
     {
       "id": "Missher12__dsh-missher-enhance",
@@ -39829,7 +39840,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-09-19",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/Missher12__dsh-missher-enhance"
+      "dir": "plugins/Missher12__dsh-missher-enhance",
+      "removed": true
     },
     {
       "id": "NoodleStormno__dsh-plugin-tic80",
@@ -41225,7 +41237,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-09-22",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/Bay-Zeddie__dsh-agent-instructions"
+      "dir": "plugins/Bay-Zeddie__dsh-agent-instructions",
+      "removed": true
     },
     {
       "id": "DDDMUC__dsh-delete-turn",
@@ -42503,7 +42516,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-09-24",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/MyPanda-Hash__CHENGXIAO"
+      "dir": "plugins/MyPanda-Hash__CHENGXIAO",
+      "removed": true
     },
     {
       "id": "NEINC1__muche-dsh-plugin",
@@ -43355,7 +43369,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-09-27",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/Archaofan__dsh-notify-relay"
+      "dir": "plugins/Archaofan__dsh-notify-relay",
+      "removed": true
     },
     {
       "id": "Henta111__dsh-more-models-thinking-level",
@@ -44195,7 +44210,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-10-06",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/ZiYuan258__dsh-prompt-enhance"
+      "dir": "plugins/ZiYuan258__dsh-prompt-enhance",
+      "removed": true
     },
     {
       "id": "ardesp0630__dsh-work-progress",
@@ -47899,7 +47915,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-10-18",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/AhYi8__dsh-agent-recycle-guard"
+      "dir": "plugins/AhYi8__dsh-agent-recycle-guard",
+      "removed": true
     },
     {
       "id": "AhYi8__dsh-gotify-notify",
@@ -50254,7 +50271,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-10-20",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/NingYuanLee__dsh-grok-byapi"
+      "dir": "plugins/NingYuanLee__dsh-grok-byapi",
+      "removed": true
     },
     {
       "id": "NingYuanLee__dsh-gui-auth-url",
@@ -50265,7 +50283,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-10-20",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/NingYuanLee__dsh-gui-auth-url"
+      "dir": "plugins/NingYuanLee__dsh-gui-auth-url",
+      "removed": true
     },
     {
       "id": "NingYuanLee__dsh-image-viewer-pro",
@@ -51168,7 +51187,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-10-22",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/Chlyz621__dsh-unstuck"
+      "dir": "plugins/Chlyz621__dsh-unstuck",
+      "removed": true
     },
     {
       "id": "EmptyVessel-000__dsh-file-history",
@@ -51719,7 +51739,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-10-23",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/Adingo001__dsh-notification-desktop"
+      "dir": "plugins/Adingo001__dsh-notification-desktop",
+      "removed": true
     },
     {
       "id": "AhaCrazy__dsh-stock-quotes",
@@ -54837,7 +54858,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-10-29",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/2239058652__dsh-loomy-connect"
+      "dir": "plugins/2239058652__dsh-loomy-connect",
+      "removed": true
     },
     {
       "id": "3082838272n-max__dsh-mailbox",
@@ -56459,7 +56481,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-11-01",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/Akashyc__dsh-moss-image"
+      "dir": "plugins/Akashyc__dsh-moss-image",
+      "removed": true
     },
     {
       "id": "Aperops__dsh-rfiles",
@@ -56768,7 +56791,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-11-01",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/LyaQanYi__dsh-ccswitch-usage"
+      "dir": "plugins/LyaQanYi__dsh-ccswitch-usage",
+      "removed": true
     },
     {
       "id": "Lysander-9__dsh-intermi",
@@ -57349,7 +57373,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-11-03",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/2239058652__dsh-codearts-connect"
+      "dir": "plugins/2239058652__dsh-codearts-connect",
+      "removed": true
     },
     {
       "id": "2310770803__dsh-session-rewind",
@@ -57637,7 +57662,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-11-03",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/EviMing__dsh-qq-shell-commands"
+      "dir": "plugins/EviMing__dsh-qq-shell-commands",
+      "removed": true
     },
     {
       "id": "ForsakenDelusion__dsh-branchnest",
@@ -60579,7 +60605,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-11-11",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/349840432m-dev__dsh-session-dashboard"
+      "dir": "plugins/349840432m-dev__dsh-session-dashboard",
+      "removed": true
     },
     {
       "id": "423324324__dsh-complete-chime",
@@ -60778,7 +60805,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-11-11",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/CQin04__dsh-playwright-mcp"
+      "dir": "plugins/CQin04__dsh-playwright-mcp",
+      "removed": true
     },
     {
       "id": "CQin04__dsh-usage-timer",
@@ -60789,7 +60817,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-11-11",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/CQin04__dsh-usage-timer"
+      "dir": "plugins/CQin04__dsh-usage-timer",
+      "removed": true
     },
     {
       "id": "Calliope-Nicles__technical-terms-en-zh-plugin",
@@ -60856,7 +60885,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-11-11",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/ColdRainLab__dsh-feature-check"
+      "dir": "plugins/ColdRainLab__dsh-feature-check",
+      "removed": true
     },
     {
       "id": "ColdRainLab__dsh-session-delete",
@@ -60867,7 +60897,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-11-11",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/ColdRainLab__dsh-session-delete"
+      "dir": "plugins/ColdRainLab__dsh-session-delete",
+      "removed": true
     },
     {
       "id": "ColdRainLab__dsh-workspace-plus",
@@ -60878,7 +60909,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-11-11",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/ColdRainLab__dsh-workspace-plus"
+      "dir": "plugins/ColdRainLab__dsh-workspace-plus",
+      "removed": true
     },
     {
       "id": "ColdRainLab__dsh-workspace-sync",
@@ -60889,7 +60921,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-11-11",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/ColdRainLab__dsh-workspace-sync"
+      "dir": "plugins/ColdRainLab__dsh-workspace-sync",
+      "removed": true
     },
     {
       "id": "ColdRainLab__dsh-workspace-vault",
@@ -60900,7 +60933,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-11-11",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/ColdRainLab__dsh-workspace-vault"
+      "dir": "plugins/ColdRainLab__dsh-workspace-vault",
+      "removed": true
     },
     {
       "id": "CresBigB__dsh-session-namer",
@@ -62023,7 +62057,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-11-15",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/1334104926__dsh-row-multiselect"
+      "dir": "plugins/1334104926__dsh-row-multiselect",
+      "removed": true
     },
     {
       "id": "439436269-ctrl__dsh-superagent",
@@ -64183,7 +64218,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-11-23",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/DuncanLii__dsh-context-kernel"
+      "dir": "plugins/DuncanLii__dsh-context-kernel",
+      "removed": true
     },
     {
       "id": "DynasturnStudio__dsh-date-model",
@@ -67669,7 +67705,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-12-13",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/Aeroflot2021__dsh-market-ru"
+      "dir": "plugins/Aeroflot2021__dsh-market-ru",
+      "removed": true
     },
     {
       "id": "Artchen520__dsh-owned-skills",
@@ -67692,6 +67729,160 @@
       "auditedAt": "2026-12-13",
       "source": "awesome-dsh-plugin",
       "dir": "plugins/Criss-777__dsh-approval-notes"
+    },
+    {
+      "id": "0disoft__dsh-chatgpt-connect",
+      "name": "0disoft/dsh-chatgpt-connect",
+      "url": "https://github.com/0disoft/dsh-chatgpt-connect",
+      "category": "其他",
+      "description": "为每个 Harness 配置档案选择 ChatGPT 账号，通过独立的 chatgpt-connect 提供商同步可用模型并在本地统计用量。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-14",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/0disoft__dsh-chatgpt-connect"
+    },
+    {
+      "id": "58ossbar__dsh-edu-three-podium",
+      "name": "58ossbar/dsh-edu-three-podium",
+      "url": "https://github.com/58ossbar/dsh-edu-three-podium",
+      "category": "其他",
+      "description": "教师备课工作台：课程骨架、教材正文、节点资料、作业库、试卷库（AI 组卷与安排考试）、版本历史与备份迁移。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-14",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/58ossbar__dsh-edu-three-podium"
+    },
+    {
+      "id": "666su__dsh-multi-balance",
+      "name": "666su/dsh-multi-balance",
+      "url": "https://github.com/666su/dsh-multi-balance",
+      "category": "其他",
+      "description": "输入框下方一条余额，跟随当前对话所用厂商，并显示该对话的 token 花费。DeepSeek 走账号登录免 Key；火山方舟、阿里云、腾讯云、百度智能云、Kimi、智谱分别走各自只读计费接口，凭证保存在本地 0600 文件。所有 HTTP 路由先经宿主准入层校验（Host/Origin 围栏 + 已认证 Peer）。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-14",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/666su__dsh-multi-balance"
+    },
+    {
+      "id": "AXTUT__dsh-action-progress",
+      "name": "AXTUT/dsh-action-progress",
+      "url": "https://github.com/AXTUT/dsh-action-progress",
+      "category": "其他",
+      "description": "动作进度在 DSH 输入框上方显示待办状态、实测项目进度和后台作业，Windows x64 桌面版另带进度浮窗。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-14",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/AXTUT__dsh-action-progress"
+    },
+    {
+      "id": "AdekSisn215__dsh-openrouter-quota",
+      "name": "AdekSisn215/dsh-openrouter-quota",
+      "url": "https://github.com/AdekSisn215/dsh-openrouter-quota",
+      "category": "其他",
+      "description": "在模型选择器旁显示 OpenRouter 每日免费请求配额的剩余量，切换到其他提供商时自动隐藏。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-14",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/AdekSisn215__dsh-openrouter-quota"
+    },
+    {
+      "id": "Azhu9701__dsh-caileme",
+      "name": "Azhu9701/dsh-caileme",
+      "url": "https://github.com/Azhu9701/dsh-caileme",
+      "category": "其他",
+      "description": "采了么汇总公开的 AI 免费额度，可开启每日监测。引导用户到硅基流动官网手动领券、核对到账，在本机记录券面并检查 Magpie 模型目录。面板含自愿打赏和作者自营付费中转站的外链，使用插件无需付费。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-14",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Azhu9701__dsh-caileme"
+    },
+    {
+      "id": "Azhu9701__dsh-stack-compass",
+      "name": "Azhu9701/dsh-stack-compass",
+      "url": "https://github.com/Azhu9701/dsh-stack-compass",
+      "category": "计算机",
+      "description": "阅读 GitHub 热门项目的完整简介，按锁文件核对版本差距，校验并确认依赖、插件和 Skill 的更新。注：注册了未接入 DSH 路由准入的 HTTP 路由。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-14",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Azhu9701__dsh-stack-compass"
+    },
+    {
+      "id": "BDES23__dsh-claude-widget",
+      "name": "BDES23/dsh-claude-widget",
+      "url": "https://github.com/BDES23/dsh-claude-widget",
+      "category": "其他",
+      "description": "基于 MeteorNOX/DeepSeek-Balance-Whale-Widget 改编的 Claude 娘挂件，点击角色查看 DSH 账户余额，点击气泡显示 30 条短语录中的一条，再点收起。可与原版小鲸鱼同时使用，设置和用量记录独立保存。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-14",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/BDES23__dsh-claude-widget"
+    },
+    {
+      "id": "BiliBiliACEGE__dsh-onebox",
+      "name": "BiliBiliACEGE/dsh-onebox",
+      "url": "https://github.com/BiliBiliACEGE/dsh-onebox",
+      "category": "其他",
+      "description": "把五样本地工具合成一个插件，每样各带一个开关——在会话标题栏切换任务的工作目录、给文件右键菜单加「打开方式」与「发送到」、删除的对话先入可恢复的回收站、在输入框下方显示已用时间与 token 消耗、在设置页管理外部 MCP 服务器。关掉的功能不会被挂载，面板跟随当前主题与语言。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-14",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/BiliBiliACEGE__dsh-onebox"
+    },
+    {
+      "id": "CN751__dsh-dafeiyu-pet",
+      "name": "CN751/dsh-dafeiyu-pet",
+      "url": "https://github.com/CN751/dsh-dafeiyu-pet",
+      "category": "其他",
+      "description": "把 Live2D 桌宠接进 DSH：拉起和停止桌宠、让她说话、播表情姿势手势与待机动作，并把会话状态（思考、干活、等待、完成）同步给她。不打包模型、音频和 Electron 运行时，自备桌宠 exe 后在插件配置里填 appExe。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-14",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/CN751__dsh-dafeiyu-pet"
+    },
+    {
+      "id": "CN751__dsh-dafeiyu-voice",
+      "name": "CN751/dsh-dafeiyu-voice",
+      "url": "https://github.com/CN751/dsh-dafeiyu-voice",
+      "category": "其他",
+      "description": "让 DSH 的 Agent 用本机日语语音开口。四个工具：说话、探活、列出声线、拉起服务；字幕中文、声音日语，走本机 127.0.0.1 服务。不打包模型、音频或权重，自备语音服务（GPT-SoVITS 克隆音色，或 edge-tts 兜底声线）。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-14",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/CN751__dsh-dafeiyu-voice"
+    },
+    {
+      "id": "CYQ2007__dsh-prompt-scheduler",
+      "name": "CYQ2007/dsh-prompt-scheduler",
+      "url": "https://github.com/CYQ2007/dsh-prompt-scheduler",
+      "category": "其他",
+      "description": "定时按下发送键本身：到谷价时段或自定义时间再发送，发出去的是那一刻输入框里的内容。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-14",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/CYQ2007__dsh-prompt-scheduler"
+    },
+    {
+      "id": "CangMing-sudo__dsh-suggestion-notes",
+      "name": "CangMing-sudo/dsh-suggestion-notes",
+      "url": "https://github.com/CangMing-sudo/dsh-suggestion-notes",
+      "category": "其他",
+      "description": "把 AI 给出的建议、方法存成便签，从侧边栏面板一键把任意便签作为指令发给任意会话；在聊天里选中文字也能一键入库。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-14",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/CangMing-sudo__dsh-suggestion-notes"
+    },
+    {
+      "id": "Dylanslin__dsh-session-dashboard",
+      "name": "Dylanslin/dsh-session-dashboard",
+      "url": "https://github.com/Dylanslin/dsh-session-dashboard",
+      "category": "其他",
+      "description": "会话仪表盘，只读本机 ~/.dsh：侧栏总览全部会话（Token、估算成本、轮次、工具调用、模型构成、每日活动、可搜索可排序的会话表），并在会话内提供「仪表盘」视图，逐轮展示当前对话的 Token、成本、耗时与工具。零依赖、不联网。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-14",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Dylanslin__dsh-session-dashboard"
     }
   ]
 }
