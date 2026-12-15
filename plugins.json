@@ -1,6 +1,6 @@
 {
   "$schema": "./plugins.schema.json",
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-15",
   "plugins": [
     {
       "id": "00080000__dsh-project-memory",
@@ -67883,6 +67883,270 @@
       "auditedAt": "2026-12-14",
       "source": "awesome-dsh-plugin",
       "dir": "plugins/Dylanslin__dsh-session-dashboard"
+    },
+    {
+      "id": "0nlyLetter__dsh-whale-dialog",
+      "name": "0nlyLetter/dsh-whale-dialog",
+      "url": "https://github.com/0nlyLetter/dsh-whale-dialog",
+      "category": "其他",
+      "description": "蓝色视觉小说式对话界面：从侧栏入口按会话开启；包含 15 种表情与关键词自动情绪、角色库与角色包、绘卷/经典背景切换、人设、完整历史、画面内输入栏、IndexedDB 存储、JSON 备份与诊断报告。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-15",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/0nlyLetter__dsh-whale-dialog"
+    },
+    {
+      "id": "1010231693__dsh-font-color",
+      "name": "1010231693/dsh-font-color",
+      "url": "https://github.com/1010231693/dsh-font-color",
+      "category": "其他",
+      "description": "自定义 DSH 会话界面颜色：会话背景色（可调透明度）、工具调用标签、工具详情文字、标题、链接、加粗共 6 项，每项浅/深两套值；内置 7 套预设，支持保存和删除自定义预设，改动实时预览。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-15",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/1010231693__dsh-font-color"
+    },
+    {
+      "id": "1010231693__dsh-tool-set",
+      "name": "1010231693/dsh-tool-set",
+      "url": "https://github.com/1010231693/dsh-tool-set",
+      "category": "其他",
+      "description": "一个可以完全控制DSH所有工具的插件，支持按预设设置各工具的启用、按需调用、禁用状态。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-15",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/1010231693__dsh-tool-set"
+    },
+    {
+      "id": "1234ab484__dsh-question",
+      "name": "1234ab484/dsh-question",
+      "url": "https://github.com/1234ab484/dsh-question",
+      "category": "其他",
+      "description": "提问卡片插件：选项只保留重点，支持悬停或长按查看详情、自由输入、键盘快捷键、多题导航，以及中文/英文/日语/韩语界面。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-15",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/1234ab484__dsh-question"
+    },
+    {
+      "id": "16bh__dsh-plugin-release-console",
+      "name": "16bh/dsh-plugin-release-console",
+      "url": "https://github.com/16bh/dsh-plugin-release-console",
+      "category": "计算机",
+      "description": "插件发布台：DSH 左侧栏独立面板，巡检本地目录下的个人插件仓库，展示每个仓库的工作区、上游、最新发布版本、发布之后新增的提交以及是否为 Latest Release，校验各仓库是否设置了与 GitHub owner 及 noreply 邮箱匹配的仓库级 Git 身份，解释改了什么以及为何建议本次发版或留到下版，并把每个插件交给绑定会话，由 Agent 重新读取实际状态后再提交、推送或发版。注：注册了未接入 DSH 路由准入的 HTTP 路由。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-15",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/16bh__dsh-plugin-release-console"
+    },
+    {
+      "id": "2602091143__daymark",
+      "name": "2602091143/daymark",
+      "url": "https://github.com/2602091143/daymark",
+      "category": "其他",
+      "description": "Daymark 分别统计手动与模型调用技能的情况，支持预览技能上游变更、跟踪 GitHub 收藏仓库的新版本和阅读每日技术资讯。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-15",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/2602091143__daymark"
+    },
+    {
+      "id": "3shisan3__dsh-plugin-model-deck",
+      "name": "3shisan3/dsh-plugin-model-deck",
+      "url": "https://github.com/3shisan3/dsh-plugin-model-deck",
+      "category": "其他",
+      "description": "在 DSH 中管理 OpenAI 兼容接口及 Codex、Claude、Grok、GitHub Copilot 和 Google AI Ultra 订阅，查看各账号额度。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-15",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/3shisan3__dsh-plugin-model-deck"
+    },
+    {
+      "id": "42586152__dsh-task-sweep",
+      "name": "42586152/dsh-task-sweep",
+      "url": "https://github.com/42586152/dsh-task-sweep",
+      "category": "其他",
+      "description": "在步骤之间压缩上下文：把已完成步骤的工具结果与代码各折成一行，原文落盘可回取。默认 observe 只统计、不改请求。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-15",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/42586152__dsh-task-sweep"
+    },
+    {
+      "id": "AH-NAN__dsh-duo",
+      "name": "AH-NAN/dsh-duo",
+      "url": "https://github.com/AH-NAN/dsh-duo",
+      "category": "其他",
+      "description": "会话级双线编排：主线 Agent 持续对话、后台子 Agent 并行执行，规划—派发—汇报不互相阻塞。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-15",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/AH-NAN__dsh-duo"
+    },
+    {
+      "id": "Administrator-Y__dsh-agent-arena",
+      "name": "Administrator-Y/dsh-agent-arena",
+      "url": "https://github.com/Administrator-Y/dsh-agent-arena",
+      "category": "其他",
+      "description": "象棋竞技场：每个 AI 座位都是一个真实会话，在你自己的工作区里对弈。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-15",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Administrator-Y__dsh-agent-arena"
+    },
+    {
+      "id": "AiNaer__dsh-aihong-skin",
+      "name": "AiNaer/dsh-aihong-skin",
+      "url": "https://github.com/AiNaer/dsh-aihong-skin",
+      "category": "其他",
+      "description": "在 DeepSeek Harness 桌面端和 WebUI 的设置中切换三套国风昼夜皮肤，分别保存个性化选项。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-15",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/AiNaer__dsh-aihong-skin"
+    },
+    {
+      "id": "Ambulr__dsh-soda-ps1-guard",
+      "name": "Ambulr/dsh-soda-ps1-guard",
+      "url": "https://github.com/Ambulr/dsh-soda-ps1-guard",
+      "category": "计算机",
+      "description": "执行 .ps1 前给不带 BOM 的 UTF-8 脚本补 BOM，防止 Windows PowerShell 5.1 按 GBK 解码把中文路径变成乱码。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-15",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Ambulr__dsh-soda-ps1-guard"
+    },
+    {
+      "id": "Ambulr__dsh-soda-session-caretaker",
+      "name": "Ambulr/dsh-soda-session-caretaker",
+      "url": "https://github.com/Ambulr/dsh-soda-session-caretaker",
+      "category": "其他",
+      "description": "已归档——功能并入 dsh-soda-session-keeper。原为长会话看护：记忆变更提醒、开局自查、超时催总结；仅留档，请安装 session-keeper。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-15",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Ambulr__dsh-soda-session-caretaker"
+    },
+    {
+      "id": "Ambulr__dsh-soda-session-keeper",
+      "name": "Ambulr/dsh-soda-session-keeper",
+      "url": "https://github.com/Ambulr/dsh-soda-session-keeper",
+      "category": "其他",
+      "description": "会话看护：按会话开关的空闲自动唤醒 + 看护（回合开头注入记忆变更提醒、开局报告超期的体检与市场跟进、超时催写总结）。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-15",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Ambulr__dsh-soda-session-keeper"
+    },
+    {
+      "id": "AndrewGPU__dsh-codex-cli-native",
+      "name": "AndrewGPU/dsh-codex-cli-native",
+      "url": "https://github.com/AndrewGPU/dsh-codex-cli-native",
+      "category": "其他",
+      "description": "采用 MIT 许可的 DSH 适配器，通过另行安装的官方 Codex CLI 提供对话、DSH 工具及图片输入。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-15",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/AndrewGPU__dsh-codex-cli-native"
+    },
+    {
+      "id": "AngelCloudflare__dsh-global-proxy-router",
+      "name": "AngelCloudflare/dsh-global-proxy-router",
+      "url": "https://github.com/AngelCloudflare/dsh-global-proxy-router",
+      "category": "计算机",
+      "description": "在网络层按域名、IP、网段或正则规则，把请求分流到 SOCKS5/HTTP/HTTPS 代理或直连。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-15",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/AngelCloudflare__dsh-global-proxy-router"
+    },
+    {
+      "id": "ApatheticMioz__clawguard",
+      "name": "ApatheticMioz/clawguard",
+      "url": "https://github.com/ApatheticMioz/clawguard",
+      "category": "其他",
+      "description": "零依赖安全扫描器，依据映射到 2026 年安全事件的 26 条规则审计 AI Agent 基础设施（Harness 配置、MCP 服务器定义与 SKILL.md 技能）。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-15",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/ApatheticMioz__clawguard"
+    },
+    {
+      "id": "Aslamak-lank__dsh-stall-monitor",
+      "name": "Aslamak-lank/dsh-stall-monitor",
+      "url": "https://github.com/Aslamak-lank/dsh-stall-monitor",
+      "category": "其他",
+      "description": "监控 DSH 后台作业的进展：长时间有进展时只告警，连续静默时生成诊断快照，只有持续静默且进程遥测相互印证时才终止作业。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-15",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Aslamak-lank__dsh-stall-monitor"
+    },
+    {
+      "id": "CN751__dsh-repo-memory",
+      "name": "CN751/dsh-repo-memory",
+      "url": "https://github.com/CN751/dsh-repo-memory",
+      "category": "计算机",
+      "description": "DeepSeek Harness 的代码库记忆：浏览文件与符号大纲、按名称检索、读取函数体、追踪引用、梳理导入依赖、标记循环依赖与分层越界、挑选改动影响的测试、查看 git 变更，并导出带标记、可安全合并的 AGENTS.md 摘要。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-15",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/CN751__dsh-repo-memory"
+    },
+    {
+      "id": "ChenMuDX__dsh-subagent-model-policy",
+      "name": "ChenMuDX/dsh-subagent-model-policy",
+      "url": "https://github.com/ChenMuDX/dsh-subagent-model-policy",
+      "category": "其他",
+      "description": "管理子智能体的模型选择：同一工作区共享一套策略库与候选模型池，会话与项目各自选一条策略（固定模型或 Agent 自选），执行洞察记录创建时捕获的策略及实际响应的模型。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-15",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/ChenMuDX__dsh-subagent-model-policy"
+    },
+    {
+      "id": "ChreeTina__dsh-disconnect-relay",
+      "name": "ChreeTina/dsh-disconnect-relay",
+      "url": "https://github.com/ChreeTina/dsh-disconnect-relay",
+      "category": "其他",
+      "description": "在 DSH 原会话换模型时交接进度和提示词，也可自定义自动重试次数和间隔。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-15",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/ChreeTina__dsh-disconnect-relay"
+    },
+    {
+      "id": "CodeLab629__dsh-diff-workbench",
+      "name": "CodeLab629/dsh-diff-workbench",
+      "url": "https://github.com/CodeLab629/dsh-diff-workbench",
+      "category": "其他",
+      "description": "在右侧栏按对话轮次回看改过的代码，每个文件都能打开成真实整文件的 git 风格差异，带双列旧/新行号、红绿行底色和 C/C++/Qt、Python 语法着色。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-15",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/CodeLab629__dsh-diff-workbench"
+    },
+    {
+      "id": "Cyberbolt__dsh-chat-code-interpreter",
+      "name": "Cyberbolt/dsh-chat-code-interpreter",
+      "url": "https://github.com/Cyberbolt/dsh-chat-code-interpreter",
+      "category": "其他",
+      "description": "为 DeepSeek Harness 聊天模式打造的 Python 沙箱：一个 run_python 工具在 Monty 上执行 Python，变量、函数与导入在整个会话内保留，返回最后一个表达式的值或 print 输出；不联网、不读写宿主文件、没有 shell、环境变量与第三方包。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-15",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Cyberbolt__dsh-chat-code-interpreter"
+    },
+    {
+      "id": "DSH-USER-GTB__dsh-answer-top",
+      "name": "DSH-USER-GTB/dsh-answer-top",
+      "url": "https://github.com/DSH-USER-GTB/dsh-answer-top",
+      "category": "其他",
+      "description": "回答结束后自动滚到回答开头。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-15",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/DSH-USER-GTB__dsh-answer-top"
     }
   ]
 }
