@@ -1,6 +1,6 @@
 {
   "$schema": "./plugins.schema.json",
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-16",
   "plugins": [
     {
       "id": "00080000__dsh-project-memory",
@@ -68147,6 +68147,28 @@
       "auditedAt": "2026-12-15",
       "source": "awesome-dsh-plugin",
       "dir": "plugins/DSH-USER-GTB__dsh-answer-top"
+    },
+    {
+      "id": "12lai12__dsh-plugin-doc-work",
+      "name": "12lai12/dsh-plugin-doc-work",
+      "url": "https://github.com/12lai12/dsh-plugin-doc-work",
+      "category": "其他",
+      "description": "面向 Word/PPT/Excel/PDF 的办公文档作业技能：套模板排版、格式转换、批量修改与交付件核验，把静默假绿变成会退红的断言。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-16",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/12lai12__dsh-plugin-doc-work"
+    },
+    {
+      "id": "ClO3-Lab__awesome-btw",
+      "name": "ClO3-Lab/awesome-btw",
+      "url": "https://github.com/ClO3-Lab/awesome-btw",
+      "category": "其他",
+      "description": "新增 /btw 旁问命令：问题在以主会话上下文为种子的 fork 子会话中运行，回答显示在 composer 上方的临时卡片中，可复制或带进下一轮；侧会话在宿主级工具 guard 下只读，模型与思维等级继承主会话。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-16",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/ClO3-Lab__awesome-btw"
     }
   ]
 }
