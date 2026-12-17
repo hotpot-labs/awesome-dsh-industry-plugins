@@ -1,6 +1,6 @@
 {
   "$schema": "./plugins.schema.json",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "plugins": [
     {
       "id": "00080000__dsh-project-memory",
@@ -68169,6 +68169,182 @@
       "auditedAt": "2026-12-16",
       "source": "awesome-dsh-plugin",
       "dir": "plugins/ClO3-Lab__awesome-btw"
+    },
+    {
+      "id": "16bh__dsh-ginkgo-theme",
+      "name": "16bh/dsh-ginkgo-theme",
+      "url": "https://github.com/16bh/dsh-ginkgo-theme",
+      "category": "其他",
+      "description": "沉浸式银杏主题：银杏林横跨侧栏与会话区，正文覆盖暖金阅读遮罩，深色外观换成深琥珀遮罩，并可选缓慢飘落的银杏叶。注：注册了未接入 DSH 路由准入的 HTTP 路由。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-17",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/16bh__dsh-ginkgo-theme"
+    },
+    {
+      "id": "18477514055__dsh-isolated-workspaces",
+      "name": "18477514055/dsh-isolated-workspaces",
+      "url": "https://github.com/18477514055/dsh-isolated-workspaces",
+      "category": "其他",
+      "description": "DeepSeek Harness 多工作空间插件：普通模式复用主界面插件与共享 MCP 池，隔离模式使用独立插件副本、凭据与端口；提供 20 个主界面编排工具、跨空间智能体团队看板与远程委托、空间体检医生、全维度模板与 Fluent 2 界面。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-17",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/18477514055__dsh-isolated-workspaces"
+    },
+    {
+      "id": "18477514055__dsh-opencode-pool",
+      "name": "18477514055/dsh-opencode-pool",
+      "url": "https://github.com/18477514055/dsh-opencode-pool",
+      "category": "其他",
+      "description": "把多个 opencode Go 账号聚合成一个 DSH provider。不是账号池：号序里第一个还有额度的账号承担全部请求，耗尽后才轮到下一个，该窗口额度恢复后自动切回（包括正在进行的对话）。带额度探测（读官方用量接口，三窗口百分比与重置时间）、逐请求记账（每个请求一行，费额按官方单价乘峰谷倍率、按该请求自己的发生时刻取倍率）、一个用量面板（按钮显示正在服务的那个账号的三窗口数据，点开是弹窗：左侧账号卡、右侧趋势图，可看今日每小时、本周、本月或任意一天，并按账号、按模型或账号×模型分组），以及按对话钉号。因为 pi-ai 的协议是路由级的，插件提供两条路由：opencode-chat（openai-completions）与 opencode-responses（openai-responses），共用一个只绑 127.0.0.1 的本地代理。注：注册了未接入 DSH 路由准入的 HTTP 路由。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-17",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/18477514055__dsh-opencode-pool"
+    },
+    {
+      "id": "3209290369__dsh-flow",
+      "name": "3209290369/dsh-flow",
+      "url": "https://github.com/3209290369/dsh-flow",
+      "category": "其他",
+      "description": "并行预读相关文件，减少重复读取，并在同一会话中恢复任务进度。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-17",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/3209290369__dsh-flow"
+    },
+    {
+      "id": "3410708040__dsh-thinking-dial",
+      "name": "3410708040/dsh-thinking-dial",
+      "url": "https://github.com/3410708040/dsh-thinking-dial",
+      "category": "其他",
+      "description": "在输入框右侧显示鲸鱼娘立绘，随会话推理等级在四种姿态与循环动效之间切换。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-17",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/3410708040__dsh-thinking-dial"
+    },
+    {
+      "id": "439436269-ctrl__dsh-makerworld",
+      "name": "439436269-ctrl/dsh-makerworld",
+      "url": "https://github.com/439436269-ctrl/dsh-makerworld",
+      "category": "其他",
+      "description": "把 MakerWorld 上架流水线内置为 DSH 技能包：设计校核、模型文案、渲染、发布模型与添加打印配置。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-17",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/439436269-ctrl__dsh-makerworld"
+    },
+    {
+      "id": "439436269-ctrl__dsh-media-preview",
+      "name": "439436269-ctrl/dsh-media-preview",
+      "url": "https://github.com/439436269-ctrl/dsh-media-preview",
+      "category": "其他",
+      "description": "右侧栏文档预览中的视频与音频播放（HTTP Range 流式读取）；dsh-preview-media 的旧包名。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-17",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/439436269-ctrl__dsh-media-preview"
+    },
+    {
+      "id": "439436269-ctrl__dsh-preview-snip",
+      "name": "439436269-ctrl/dsh-preview-snip",
+      "url": "https://github.com/439436269-ctrl/dsh-preview-snip",
+      "category": "其他",
+      "description": "在图片/PDF 预览中圈选区域或引用选中文字，并插入到 DSH 输入框。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-17",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/439436269-ctrl__dsh-preview-snip"
+    },
+    {
+      "id": "54moudai__dsh-more-motion-details",
+      "name": "54moudai/dsh-more-motion-details",
+      "url": "https://github.com/54moudai/dsh-more-motion-details",
+      "category": "其他",
+      "description": "给 DSH 界面加上过渡动画：流式回复淡入与逐行平滑滚动、卡片进场、会话切换淡入、标签下划线动效、悬停渐变与后台任务数字翻转。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-17",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/54moudai__dsh-more-motion-details"
+    },
+    {
+      "id": "777676773__dsh-clipboard-history-ukui",
+      "name": "777676773/dsh-clipboard-history-ukui",
+      "url": "https://github.com/777676773/dsh-clipboard-history-ukui",
+      "category": "其他",
+      "description": "面向 UKUI 桌面（Wayland/XWayland）的系统级剪贴板历史：按 Win+V 打开可搜索列表，选中文本即可粘贴。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-17",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/777676773__dsh-clipboard-history-ukui"
+    },
+    {
+      "id": "AAAAaron__dsh-client-ui-session-panel",
+      "name": "AAAAaron/dsh-client-ui-session-panel",
+      "url": "https://github.com/AAAAaron/dsh-client-ui-session-panel",
+      "category": "其他",
+      "description": "给 DSH Web GUI 的会话总览面板：工作区泳道看板、右侧栏卡片与可拖动浮窗，支持状态筛选、超 3 天自动收起和已归档会话浏览恢复。注：注册了未接入 DSH 路由准入的 HTTP 路由。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-17",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/AAAAaron__dsh-client-ui-session-panel"
+    },
+    {
+      "id": "AllenSun0911__dsh-kunpeng-bg",
+      "name": "AllenSun0911/dsh-kunpeng-bg",
+      "url": "https://github.com/AllenSun0911/dsh-kunpeng-bg",
+      "category": "其他",
+      "description": "把 24 秒循环的北冥鲲鹏粒子动效设为整个对话主区域的背景，侧栏与下半部换成随主色变化的磨砂玻璃，底部随鲲/鹏相位呈现海浪或山峰。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-17",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/AllenSun0911__dsh-kunpeng-bg"
+    },
+    {
+      "id": "Ann5t__dsh-bili-recap",
+      "name": "Ann5t/dsh-bili-recap",
+      "url": "https://github.com/Ann5t/dsh-bili-recap",
+      "category": "其他",
+      "description": "把 B 站视频链接整理成带时间戳的图文笔记，支持按章展开、引用和离线 HTML 导出。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-17",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Ann5t__dsh-bili-recap"
+    },
+    {
+      "id": "AskSqlAI__dsh-SQL-debug",
+      "name": "AskSqlAI/dsh-SQL-debug",
+      "url": "https://github.com/AskSqlAI/dsh-SQL-debug",
+      "category": "其他",
+      "description": "面向 DeepSeek Harness 的分步 SQL 调试插件：拆分 CTE 与集合运算分支、预览实际执行的 SQL，并以只读方式运行单个 CTE、分支、整条查询或选中片段。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-17",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/AskSqlAI__dsh-SQL-debug"
+    },
+    {
+      "id": "Chan-I__dsh-formation-skill",
+      "name": "Chan-I/dsh-formation-skill",
+      "url": "https://github.com/Chan-I/dsh-formation-skill",
+      "category": "其他",
+      "description": "注册全局“编队skill”，指导主 agent 把复杂任务拆成一主多从的编队、保护上下文，将大段读取与批量操作交给 Flash 档子 agent，将逻辑推理与问题排查交给 Pro 档子 agent。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-17",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Chan-I__dsh-formation-skill"
+    },
+    {
+      "id": "DFLyan__dsh-gpu-lab",
+      "name": "DFLyan/dsh-gpu-lab",
+      "url": "https://github.com/DFLyan/dsh-gpu-lab",
+      "category": "其他",
+      "description": "监控本机和 SSH 节点的 NVIDIA GPU，跟踪训练进度，跨会话协调 GPU 预留。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-17",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/DFLyan__dsh-gpu-lab"
     }
   ]
 }
