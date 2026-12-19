@@ -1,6 +1,6 @@
 {
   "$schema": "./plugins.schema.json",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "plugins": [
     {
       "id": "00080000__dsh-project-memory",
@@ -44156,7 +44156,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-10-06",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/G57651__dsh-dual-checkin"
+      "dir": "plugins/G57651__dsh-dual-checkin",
+      "removed": true
     },
     {
       "id": "G57651__dsh-one-click-restart",
@@ -44167,7 +44168,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-10-06",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/G57651__dsh-one-click-restart"
+      "dir": "plugins/G57651__dsh-one-click-restart",
+      "removed": true
     },
     {
       "id": "G57651__dsh-session-manager",
@@ -46860,7 +46862,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-10-17",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/G57651__dsh-diy-layout"
+      "dir": "plugins/G57651__dsh-diy-layout",
+      "removed": true
     },
     {
       "id": "GaoHu1997__dsh-git-branch",
@@ -68490,6 +68493,193 @@
       "auditedAt": "2026-12-18",
       "source": "awesome-dsh-plugin",
       "dir": "plugins/DamonYanglong__dsh-dream-skin"
+    },
+    {
+      "id": "0disoft__dsh-natural-korean",
+      "name": "0disoft/dsh-natural-korean",
+      "url": "https://github.com/0disoft/dsh-natural-korean",
+      "category": "其他",
+      "description": "按项目或会话设置韩语回复的语气、文风和术语，并在支持六种语言的设置面板中预览加入系统提示的指令。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-19",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/0disoft__dsh-natural-korean"
+    },
+    {
+      "id": "1194868144__dsh-aurora-theme",
+      "name": "1194868144/dsh-aurora-theme",
+      "url": "https://github.com/1194868144/dsh-aurora-theme",
+      "category": "其他",
+      "description": "浅色（极光冰晶）与深色（极光夜幕）双模式磨砂玻璃主题，覆盖宿主 dsw 与 dsh-market 吸顶令牌，带后台暂停的棱镜流星星空、黑线条 Claude 大小姐品牌图标、自动避让任务栏与排队栏的像素鲸鱼娘，以及免重启热切换清理。注：注册了未接入 DSH 路由准入的 HTTP 路由。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-19",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/1194868144__dsh-aurora-theme"
+    },
+    {
+      "id": "123456azngz-dot__dsh-dag-fanout",
+      "name": "123456azngz-dot/dsh-dag-fanout",
+      "url": "https://github.com/123456azngz-dot/dsh-dag-fanout",
+      "category": "其他",
+      "description": "多模型协作编排插件，提供 DAG 规划、并行运行、结构化辩论与工作模式。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-19",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/123456azngz-dot__dsh-dag-fanout"
+    },
+    {
+      "id": "12lai12__dsh-bulk-session-delete",
+      "name": "12lai12/dsh-bulk-session-delete",
+      "url": "https://github.com/12lai12/dsh-bulk-session-delete",
+      "category": "其他",
+      "description": "DSH 桌面端（Windows）会话真删除：右键菜单单条直删或面板批量清理，删除即入系统回收站、一键还原；父子对话级联清除，运行中的对话受保护，界面与官方组件同风格。注：注册了未接入 DSH 路由准入的 HTTP 路由。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-19",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/12lai12__dsh-bulk-session-delete"
+    },
+    {
+      "id": "3wz__dsh-workspace-filter",
+      "name": "3wz/dsh-workspace-filter",
+      "url": "https://github.com/3wz/dsh-workspace-filter",
+      "category": "其他",
+      "description": "为 DSH 侧边栏标题栏增加工作区筛选按钮。单选或多选工作区后，在单列表、按工作区、按工作区树三种分组下只显示所选工作区的会话；可拖动排序工作区并同步到内置「按工作区」分组；侧边栏标题随筛选状态显示「全部会话」、所选工作区名称或「多选会话」。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-19",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/3wz__dsh-workspace-filter"
+    },
+    {
+      "id": "74sharlock__dsh-wechat-gateway",
+      "name": "74sharlock/dsh-wechat-gateway",
+      "url": "https://github.com/74sharlock/dsh-wechat-gateway",
+      "category": "其他",
+      "description": "把微信接入 DeepSeek Harness：扫码绑定后可在手机上发指令、收结果，还可选带人格的聊天 bot。注：注册了未接入 DSH 路由准入的 HTTP 路由。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-19",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/74sharlock__dsh-wechat-gateway"
+    },
+    {
+      "id": "ADgirmy__dsh-chatlike",
+      "name": "ADgirmy/dsh-chatlike",
+      "url": "https://github.com/ADgirmy/dsh-chatlike",
+      "category": "其他",
+      "description": "在同一会话内编辑提问和回答版本，切换、隐藏或删除版本，重新生成或续写回答，并把回答分享为图片；回答内插入图片是默认关闭的实验性设置。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-19",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/ADgirmy__dsh-chatlike"
+    },
+    {
+      "id": "ALexoyXD__dsh-free-time",
+      "name": "ALexoyXD/dsh-free-time",
+      "url": "https://github.com/ALexoyXD/dsh-free-time",
+      "category": "其他",
+      "description": "用现实时间当预算的一段自由时间：free_time 一个工具开窗口，一轮做完、会话闲下来才排下一轮（不往队列里堆提示），到点自动收。注：注册了未接入 DSH 路由准入的 HTTP 路由。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-19",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/ALexoyXD__dsh-free-time"
+    },
+    {
+      "id": "Aliarrrrr__dsh-pi-catalog-refresh",
+      "name": "Aliarrrrr/dsh-pi-catalog-refresh",
+      "url": "https://github.com/Aliarrrrr/dsh-pi-catalog-refresh",
+      "category": "其他",
+      "description": "从供应商实时模型列表刷新内置 pi-ai 已安装模型的显示名称、上下文窗口和最大输出，不新增路由。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-19",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Aliarrrrr__dsh-pi-catalog-refresh"
+    },
+    {
+      "id": "Anarrogantcat__dsh-identity-v2",
+      "name": "Anarrogantcat/dsh-identity-v2",
+      "url": "https://github.com/Anarrogantcat/dsh-identity-v2",
+      "category": "其他",
+      "description": "面向 DSH 的人格化 AI 陪伴插件：持久自我与人格、按人记忆与心情、经 ComfyUI 出图；通道是可插拔的适配层，核心不绑死通道。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-19",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Anarrogantcat__dsh-identity-v2"
+    },
+    {
+      "id": "Ansellwan__DeepSeekHarness-Session-Delete",
+      "name": "Ansellwan/DeepSeekHarness-Session-Delete",
+      "url": "https://github.com/Ansellwan/DeepSeekHarness-Session-Delete",
+      "category": "其他",
+      "description": "在侧栏会话菜单补上官方缺失的「删除会话」，侧栏底部另有「清理分组」面板，可批量清空整组会话或清空并移除分组。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-19",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Ansellwan__DeepSeekHarness-Session-Delete"
+    },
+    {
+      "id": "ArstraOBY__dsh-easy-style",
+      "name": "ArstraOBY/dsh-easy-style",
+      "url": "https://github.com/ArstraOBY/dsh-easy-style",
+      "category": "其他",
+      "description": "为 DeepSeek Harness 提供可切换的界面风格包，支持动态壁纸、分栏缩放、可读性增强，以及 Windows 桌面自动启动与窗口最大化。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-19",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/ArstraOBY__dsh-easy-style"
+    },
+    {
+      "id": "Ashe1y__ez-dsh-prompt-optimizer",
+      "name": "Ashe1y/ez-dsh-prompt-optimizer",
+      "url": "https://github.com/Ashe1y/ez-dsh-prompt-optimizer",
+      "category": "其他",
+      "description": "在 DSH 输入框旁添加星芒按钮，用当前会话模型或指定的优化模型重写提示词草稿。它可以直接查看附件图片，可选读取最近的会话上下文、在本地解析文本类文件及 PDF、Word（.docx）、Excel（.xlsx）、PowerPoint（.pptx）附件中的文字和表格，支持只优化选中的文字并停止进行中的优化；等待期间草稿发生变化时不会覆盖原稿。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-19",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Ashe1y__ez-dsh-prompt-optimizer"
+    },
+    {
+      "id": "CM-Silence__dsh-mo-anything",
+      "name": "CM-Silence/dsh-mo-anything",
+      "url": "https://github.com/CM-Silence/dsh-mo-anything",
+      "category": "其他",
+      "description": "在 DeepSeek Harness 中通过可配置的模型服务生成和编辑图像、音频与视频，并在本机抽取视频帧或转写语音。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-19",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/CM-Silence__dsh-mo-anything"
+    },
+    {
+      "id": "Cosine1313__dsh-origin-automation",
+      "name": "Cosine1313/dsh-origin-automation",
+      "url": "https://github.com/Cosine1313/dsh-origin-automation",
+      "category": "其他",
+      "description": "在 DeepSeek Harness 里通过 COM 驱动本机 Origin/OriginPro，把 Excel/CSV 数据变成符合 Nature/ACS/RSC 规范的图件（PNG/TIFF/PDF/EPS）和可继续精修的 .opju 工程，内置期刊预设、缺失值对齐、数据体检、读回式质量门禁、批量出图，并能离线核验已有图片。需要 Windows、Origin/OriginPro，以及装了 pywin32 与 numpy 的 Python 3。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-19",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Cosine1313__dsh-origin-automation"
+    },
+    {
+      "id": "DDweidong__dsh-conversation-manager",
+      "name": "DDweidong/dsh-conversation-manager",
+      "url": "https://github.com/DDweidong/dsh-conversation-manager",
+      "category": "其他",
+      "description": "将对话整理成主线与旁支，把 AI 回答添加为带可选备注的决策，创建继承所选上下文的记忆会话，并手动压缩上下文。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-19",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/DDweidong__dsh-conversation-manager"
+    },
+    {
+      "id": "DawnFz__dsh-antigravity-theme",
+      "name": "DawnFz/dsh-antigravity-theme",
+      "url": "https://github.com/DawnFz/dsh-antigravity-theme",
+      "category": "其他",
+      "description": "仿 Google Antigravity 桌面端界面的 DSH 浅/深双色主题：#FAFAFA/#131313 极简外壳、悬浮圆角画布、顶部标题栏会话标题与悬停视图标签、可隐藏 Windows 顶栏菜单、250px 侧栏下限与折叠宽度记忆、模型置左（含 34 组厂商矢量图标）与权限置右输入框、珊瑚红停止键、反重力悬浮 A 运行动效、内置离线 Inter 与 JetBrains Mono 字体、Markdown 排版优化及 12 项实时开关。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-19",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/DawnFz__dsh-antigravity-theme"
     }
   ]
 }
