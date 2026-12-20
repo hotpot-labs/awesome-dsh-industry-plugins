@@ -1,6 +1,6 @@
 {
   "$schema": "./plugins.schema.json",
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-20",
   "plugins": [
     {
       "id": "00080000__dsh-project-memory",
@@ -31621,7 +31621,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-09-04",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/Icstick__dsh-adaptive-context"
+      "dir": "plugins/Icstick__dsh-adaptive-context",
+      "removed": true
     },
     {
       "id": "Icstick__dsh-work-continuity",
@@ -57634,7 +57635,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-11-03",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/Dogwind221__dwguard-dsh-hmos"
+      "dir": "plugins/Dogwind221__dwguard-dsh-hmos",
+      "removed": true
     },
     {
       "id": "Duanyy0813__dsh-prompt-clarifier",
@@ -68680,6 +68682,116 @@
       "auditedAt": "2026-12-19",
       "source": "awesome-dsh-plugin",
       "dir": "plugins/DawnFz__dsh-antigravity-theme"
+    },
+    {
+      "id": "0disoft__dsh-breeder",
+      "name": "0disoft/dsh-breeder",
+      "url": "https://github.com/0disoft/dsh-breeder",
+      "category": "其他",
+      "description": "在相同任务上对比 AI 工作流，评估成功率、令牌用量和执行时间。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-20",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/0disoft__dsh-breeder"
+    },
+    {
+      "id": "16bh__dsh-pdf-study",
+      "name": "16bh/dsh-pdf-study",
+      "url": "https://github.com/16bh/dsh-pdf-study",
+      "category": "其他",
+      "description": "在 DeepSeek Harness 内阅读和管理本地 PDF，支持连续阅读、划线批注与就地问答。注：注册了未接入 DSH 路由准入的 HTTP 路由。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-20",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/16bh__dsh-pdf-study"
+    },
+    {
+      "id": "9931666__dsh-plugin-TreeRouteKB",
+      "name": "9931666/dsh-plugin-TreeRouteKB",
+      "url": "https://github.com/9931666/dsh-plugin-TreeRouteKB",
+      "category": "其他",
+      "description": "把数据库结构变成 AI 可逐层导航的地图：先看业务域与表的关系，再问表和表怎么连。支持 MySQL / PostgreSQL / SQLite，只读结构，不执行你的 SQL、不读数据行。注：注册了未接入 DSH 路由准入的 HTTP 路由。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-20",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/9931666__dsh-plugin-TreeRouteKB"
+    },
+    {
+      "id": "AXTUT__dsh-reading-bookmark",
+      "name": "AXTUT/dsh-reading-bookmark",
+      "url": "https://github.com/AXTUT/dsh-reading-bookmark",
+      "category": "其他",
+      "description": "阅读书签夹在每个 DSH 会话中保存多个段落位置，可加备注并用快捷键跳回。书签只保存在本机客户端。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-20",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/AXTUT__dsh-reading-bookmark"
+    },
+    {
+      "id": "Cbdlll__dsh-sessionzero",
+      "name": "Cbdlll/dsh-sessionzero",
+      "url": "https://github.com/Cbdlll/dsh-sessionzero",
+      "category": "其他",
+      "description": "在 DSH 侧栏会话菜单中加入“删除会话”操作，永久移除本地 JSONL 记录、投影缓存、工作区账本、归档与置顶标记，并级联清理子代理后代，同时保留普通 fork。注：注册了未接入 DSH 路由准入的 HTTP 路由。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-20",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Cbdlll__dsh-sessionzero"
+    },
+    {
+      "id": "CheeseAgent__dsh-whale-office",
+      "name": "CheeseAgent/dsh-whale-office",
+      "url": "https://github.com/CheeseAgent/dsh-whale-office",
+      "category": "其他",
+      "description": "把六只像素鲸鱼办公室搬到 DSH 窗口外的无边框桌宠：实时显示各会话运行、待审批和完工状态，还有小跟班、专属帽子、休闲动作和滑动玻璃门。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-20",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/CheeseAgent__dsh-whale-office"
+    },
+    {
+      "id": "CleverWing__dsh-dafeiyu-tts",
+      "name": "CleverWing/dsh-dafeiyu-tts",
+      "url": "https://github.com/CleverWing/dsh-dafeiyu-tts",
+      "category": "其他",
+      "description": "为 DSH 提供大肥鱼云端语音合成，支持按会话选择音色、自动朗读时跳过代码块、点歌翻唱和查询额度，需自备大肥鱼 TTS 付费 API Key。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-20",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/CleverWing__dsh-dafeiyu-tts"
+    },
+    {
+      "id": "DerekZhangbj__dsh-compaction-selective",
+      "name": "DerekZhangbj/dsh-compaction-selective",
+      "url": "https://github.com/DerekZhangbj/dsh-compaction-selective",
+      "category": "其他",
+      "description": "由你指定把哪几轮已结束的对话压缩成一条摘要：可从输入框面板、+ 菜单或 compact_turns 工具发起，执行前弹出确认卡。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-20",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/DerekZhangbj__dsh-compaction-selective"
+    },
+    {
+      "id": "DingLiPlus__dsh-desktop-ball",
+      "name": "DingLiPlus/dsh-desktop-ball",
+      "url": "https://github.com/DingLiPlus/dsh-desktop-ball",
+      "category": "其他",
+      "description": "Windows 桌面状态悬浮球，以可拖动的液态玻璃浮层聚合展示 DeepSeek Harness 会话状态，可吸附屏幕边缘收成随状态变色的贴边细条，悬停即可查看、打开会话或清零提醒。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-20",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/DingLiPlus__dsh-desktop-ball"
+    },
+    {
+      "id": "DingLiPlus__dsh-t3-model-picker-enhanced",
+      "name": "DingLiPlus/dsh-t3-model-picker-enhanced",
+      "url": "https://github.com/DingLiPlus/dsh-t3-model-picker-enhanced",
+      "category": "其他",
+      "description": "yusufameri/dsh-t3-model-picker 的非官方增强版：触发器上以轻量胶囊外显当前生效的推理等级（读取宿主声明而非硬编码），并在选择器底栏恢复智能体团队协作入口，渲染宿主注册的条目并打开官方详情页。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-20",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/DingLiPlus__dsh-t3-model-picker-enhanced"
     }
   ]
 }
