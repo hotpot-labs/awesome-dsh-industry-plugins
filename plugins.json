@@ -1,6 +1,6 @@
 {
   "$schema": "./plugins.schema.json",
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-21",
   "plugins": [
     {
       "id": "00080000__dsh-project-memory",
@@ -68792,6 +68792,204 @@
       "auditedAt": "2026-12-20",
       "source": "awesome-dsh-plugin",
       "dir": "plugins/DingLiPlus__dsh-t3-model-picker-enhanced"
+    },
+    {
+      "id": "0disoft__dsh-peak-guard",
+      "name": "0disoft/dsh-peak-guard",
+      "url": "https://github.com/0disoft/dsh-peak-guard",
+      "category": "其他",
+      "description": "在 DeepSeek 高峰时段提醒费率变化，可在发送前拦截官方模型调用，支持按会话单次或限时放行，并可为每个高峰时段设置共享调用上限。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-21",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/0disoft__dsh-peak-guard"
+    },
+    {
+      "id": "1581691211__dsh-glide",
+      "name": "1581691211/dsh-glide",
+      "url": "https://github.com/1581691211/dsh-glide",
+      "category": "其他",
+      "description": "受 Skydive 启发的 Windows 桌面协同插件：支持实时看屏、UIA 语义定位、透明画布标注、目标窗口高亮边框、语音实时字幕与可急停安全代操。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-21",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/1581691211__dsh-glide"
+    },
+    {
+      "id": "2389006038__dsh-mode-studio",
+      "name": "2389006038/dsh-mode-studio",
+      "url": "https://github.com/2389006038/dsh-mode-studio",
+      "category": "其他",
+      "description": "在 DSH 中创建可持久保存的 Agent 模式，并按模式逐项开关工具；关闭的工具会从该模式的工具定义与指引中移除，以节省上下文。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-21",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/2389006038__dsh-mode-studio"
+    },
+    {
+      "id": "379385796-sys__dsh-sekai-simulator",
+      "name": "379385796-sys/dsh-sekai-simulator",
+      "url": "https://github.com/379385796-sys/dsh-sekai-simulator",
+      "category": "其他",
+      "description": "在 DeepSeek Harness 中运行面向同人二创、角色扮演与原创叙事的人物与故事推演，具备独立人物认知、世界事实、故事账本、原生会话集成、创建后不可变的 Formal/Pure 模式及可选的 Billion Context 协同。v1.0.3 是针对 Windows DSH Desktop 0.3.0-rc.4 的最小兼容维护版本（0.2.2-rc.5 请使用 v1.0.2），不迁移、不改写既有故事数据；不随包提供模型 Provider 或 API 凭据。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-21",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/379385796-sys__dsh-sekai-simulator"
+    },
+    {
+      "id": "52huangyechao__ai-video-studio",
+      "name": "52huangyechao/ai-video-studio",
+      "url": "https://github.com/52huangyechao/ai-video-studio",
+      "category": "其他",
+      "description": "侧栏工作台：把视频创意拆成逐镜头分镜与可直接投喂视频模型的镜头提示词，可选生成旁白或字幕稿，并把完整创作 brief 填入新建会话的输入框交给智能体接手。提供叙事短片风格与 44 套知识讲解风格（8 个家族）；只产出分镜与提示词，不生成或渲染视频，也不发起网络请求。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-21",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/52huangyechao__ai-video-studio"
+    },
+    {
+      "id": "Aeroflot2021__dsh-gigachat-provider",
+      "name": "Aeroflot2021/dsh-gigachat-provider",
+      "url": "https://github.com/Aeroflot2021/dsh-gigachat-provider",
+      "category": "其他",
+      "description": "面向 DeepSeek Harness 的 GigaChat（Sber）模型接入：本地 OpenAI 兼容网关自动刷新 30 分钟有效期的 OAuth 令牌，让俄罗斯大模型直接出现在模型选择器里，不会因令牌过期而报错。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-21",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Aeroflot2021__dsh-gigachat-provider"
+    },
+    {
+      "id": "Aragamiz__agyfast4dsh",
+      "name": "Aragamiz/agyfast4dsh",
+      "url": "https://github.com/Aragamiz/agyfast4dsh",
+      "category": "其他",
+      "description": "把agyfast引入并适配dsh。通过合并多种编辑搜索和调用为单次本地调用，并在会话启动时一次性注入 <50 ms 的工作区快照，显著降低任务耗时、Token 折算额度与上传流量——仅基于官方扩展接口运行，不修改客户端程序，不影响上下文。注：注册了未接入 DSH 路由准入的 HTTP 路由。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-21",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Aragamiz__agyfast4dsh"
+    },
+    {
+      "id": "Archmonger__dsh-antigravity-native",
+      "name": "Archmonger/dsh-antigravity-native",
+      "url": "https://github.com/Archmonger/dsh-antigravity-native",
+      "category": "其他",
+      "description": "添加 antigravity-native 模型提供程序，通过 ACP 或 stream-json 驱动本机已安装的 Google Antigravity CLI（agy），直接复用现有登录态。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-21",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Archmonger__dsh-antigravity-native"
+    },
+    {
+      "id": "Archmonger__dsh-claude-native",
+      "name": "Archmonger/dsh-claude-native",
+      "url": "https://github.com/Archmonger/dsh-claude-native",
+      "category": "其他",
+      "description": "添加 claude-native 模型提供程序，通过官方 Agent SDK 驱动本机已安装的 Claude Code CLI，直接复用现有 Claude 登录态。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-21",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Archmonger__dsh-claude-native"
+    },
+    {
+      "id": "BlueSkyMicha__dsh-pure-chat",
+      "name": "BlueSkyMicha/dsh-pure-chat",
+      "url": "https://github.com/BlueSkyMicha/dsh-pure-chat",
+      "category": "其他",
+      "description": "为 DSH 增加不带任何工具的纯聊天 preset：侧栏可按会话设置人设与温度，并按需开启读附件或联网，还能把当前对话一键导入新的标准模式会话。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-21",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/BlueSkyMicha__dsh-pure-chat"
+    },
+    {
+      "id": "BlueSkyMicha__dsh-workspace-relocator",
+      "name": "BlueSkyMicha/dsh-workspace-relocator",
+      "url": "https://github.com/BlueSkyMicha/dsh-workspace-relocator",
+      "category": "其他",
+      "description": "DSH 工作区文件夹被改名或移动后自动重新接回：通过 .dsh-workspace.json 标记找到新位置，重新登记工作区并把旧会话挂接过去，同时在 Windows 旧路径留下目录联接，让现有会话的工作目录继续可用。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-21",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/BlueSkyMicha__dsh-workspace-relocator"
+    },
+    {
+      "id": "BylethCN__dsh-window-controls",
+      "name": "BylethCN/dsh-window-controls",
+      "url": "https://github.com/BylethCN/dsh-window-controls",
+      "category": "其他",
+      "description": "设置 DeepSeek Harness 桌面窗口的大小与位置，套用预设，并记住窗口几何以便下次启动自动恢复。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-21",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/BylethCN__dsh-window-controls"
+    },
+    {
+      "id": "Canghaixiao666__dsh-schedule-follow",
+      "name": "Canghaixiao666/dsh-schedule-follow",
+      "url": "https://github.com/Canghaixiao666/dsh-schedule-follow",
+      "category": "其他",
+      "description": "在 dsh-session-rotate 把会话换新后，把投递到已有旧会话的定时任务改投到新会话；须把 deferArchiveMinutes 设为至少 1（或关闭 archiveOnRotate），因为 DSH 0.3.0-rc.4 的立即归档会删掉指向旧会话的 active 任务；不改 new 和 new_once 目标。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-21",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Canghaixiao666__dsh-schedule-follow"
+    },
+    {
+      "id": "ChenXu0214__dsh-taskbell",
+      "name": "ChenXu0214/dsh-taskbell",
+      "url": "https://github.com/ChenXu0214/dsh-taskbell",
+      "category": "其他",
+      "description": "长任务结束或需要你处理时用可配置的 macOS 提示音提醒，提供「刚刚提示」列表和可选的静音系统通知。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-21",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/ChenXu0214__dsh-taskbell"
+    },
+    {
+      "id": "CookieJobs__dsh-git-activity",
+      "name": "CookieJobs/dsh-git-activity",
+      "url": "https://github.com/CookieJobs/dsh-git-activity",
+      "category": "其他",
+      "description": "DSH 工作区的只读本地 Git 看板：列出需要跟进的会话关联未提交文件、长期未提交改动、未推送提交与没有上游的分支；提供带证据标签的 Agent 工作账本、只读 worktree 状态，以及按提交类型分组的 Markdown 摘要。不写入仓库，也不联网。注：注册了未接入 DSH 路由准入的 HTTP 路由。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-21",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/CookieJobs__dsh-git-activity"
+    },
+    {
+      "id": "Crushlyh__dsh-plugin-task-viz",
+      "name": "Crushlyh/dsh-plugin-task-viz",
+      "url": "https://github.com/Crushlyh/dsh-plugin-task-viz",
+      "category": "其他",
+      "description": "内联焦点与实时步骤清单、混合 Git/快照 Diff、产物审阅门禁、子代理追踪与命令卡片式终端监控。注：注册了未接入 DSH 路由准入的 HTTP 路由。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-21",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Crushlyh__dsh-plugin-task-viz"
+    },
+    {
+      "id": "DDVIP__dsh-sidebar-keep",
+      "name": "DDVIP/dsh-sidebar-keep",
+      "url": "https://github.com/DDVIP/dsh-sidebar-keep",
+      "category": "其他",
+      "description": "每次页面加载时自动取消侧边栏里不在保留名单中的面板固定，把它们收进「更多」。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-21",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/DDVIP__dsh-sidebar-keep"
+    },
+    {
+      "id": "DLgit-cell__dsh-zh-brief",
+      "name": "DLgit-cell/dsh-zh-brief",
+      "url": "https://github.com/DLgit-cell/dsh-zh-brief",
+      "category": "其他",
+      "description": "在插件市场和已安装列表里，给每个插件加一句中文用途说明，英文原文保留在后面；索引随插件打包，离线可用。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-21",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/DLgit-cell__dsh-zh-brief"
     }
   ]
 }
