@@ -1,6 +1,6 @@
 {
   "$schema": "./plugins.schema.json",
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-23",
   "plugins": [
     {
       "id": "00080000__dsh-project-memory",
@@ -11647,7 +11647,8 @@
       "verdict": "whitelist",
       "auditedAt": "2026-08-24",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/drscrewdriver__dsh-input-traffic"
+      "dir": "plugins/drscrewdriver__dsh-input-traffic",
+      "removed": true
     },
     {
       "id": "drscrewdriver__dsh-session-search-toggle",
@@ -11670,7 +11671,8 @@
       "verdict": "whitelist",
       "auditedAt": "2026-08-24",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/drscrewdriver__dsh-thinking-levels"
+      "dir": "plugins/drscrewdriver__dsh-thinking-levels",
+      "removed": true
     },
     {
       "id": "dsh-market__dsh-market",
@@ -25987,7 +25989,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-08-28",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/drscrewdriver__dsh-session-guard"
+      "dir": "plugins/drscrewdriver__dsh-session-guard",
+      "removed": true
     },
     {
       "id": "elizax__dsh-http-proxy",
@@ -30806,7 +30809,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-09-02",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/drscrewdriver__dsh-llm-openai-completions"
+      "dir": "plugins/drscrewdriver__dsh-llm-openai-completions",
+      "removed": true
     },
     {
       "id": "dxsdyhm__dsh-adb-logcat",
@@ -36892,7 +36896,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-09-12",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/drscrewdriver__dsh-date-wrapper"
+      "dir": "plugins/drscrewdriver__dsh-date-wrapper",
+      "removed": true
     },
     {
       "id": "drscrewdriver__dsh-perm-gate",
@@ -36903,7 +36908,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-09-12",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/drscrewdriver__dsh-perm-gate"
+      "dir": "plugins/drscrewdriver__dsh-perm-gate",
+      "removed": true
     },
     {
       "id": "duoduoqian708__dsh-voice-talk",
@@ -39455,7 +39461,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-09-18",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/drscrewdriver__dsh-arrowkey-nav"
+      "dir": "plugins/drscrewdriver__dsh-arrowkey-nav",
+      "removed": true
     },
     {
       "id": "drscrewdriver__dsh-bash-terminal-ts",
@@ -39466,7 +39473,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-09-18",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/drscrewdriver__dsh-bash-terminal-ts"
+      "dir": "plugins/drscrewdriver__dsh-bash-terminal-ts",
+      "removed": true
     },
     {
       "id": "drscrewdriver__dsh-context-compression-improved",
@@ -39477,7 +39485,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-09-18",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/drscrewdriver__dsh-context-compression-improved"
+      "dir": "plugins/drscrewdriver__dsh-context-compression-improved",
+      "removed": true
     },
     {
       "id": "drscrewdriver__dsh-patch-edit-plus",
@@ -39488,7 +39497,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-09-18",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/drscrewdriver__dsh-patch-edit-plus"
+      "dir": "plugins/drscrewdriver__dsh-patch-edit-plus",
+      "removed": true
     },
     {
       "id": "drscrewdriver__dsh-prime-memory",
@@ -39499,7 +39509,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-09-18",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/drscrewdriver__dsh-prime-memory"
+      "dir": "plugins/drscrewdriver__dsh-prime-memory",
+      "removed": true
     },
     {
       "id": "drscrewdriver__dsh-search-index",
@@ -39510,7 +39521,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-09-18",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/drscrewdriver__dsh-search-index"
+      "dir": "plugins/drscrewdriver__dsh-search-index",
+      "removed": true
     },
     {
       "id": "drscrewdriver__dsh-session-steward",
@@ -41562,7 +41574,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-09-22",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/drscrewdriver__dsh-brief-sidebar"
+      "dir": "plugins/drscrewdriver__dsh-brief-sidebar",
+      "removed": true
     },
     {
       "id": "drscrewdriver__dsh-canvas-tsx-sidebar",
@@ -41573,7 +41586,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-09-22",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/drscrewdriver__dsh-canvas-tsx-sidebar"
+      "dir": "plugins/drscrewdriver__dsh-canvas-tsx-sidebar",
+      "removed": true
     },
     {
       "id": "fangqian616__dsh-say",
@@ -42950,7 +42964,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-09-25",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/drscrewdriver__dsh-docx-sidebar"
+      "dir": "plugins/drscrewdriver__dsh-docx-sidebar",
+      "removed": true
     },
     {
       "id": "drscrewdriver__dsh-opensheet-sidebar",
@@ -42961,7 +42976,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-09-25",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/drscrewdriver__dsh-opensheet-sidebar"
+      "dir": "plugins/drscrewdriver__dsh-opensheet-sidebar",
+      "removed": true
     },
     {
       "id": "drscrewdriver__dsh-pptx-sidebar",
@@ -42972,7 +42988,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-09-25",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/drscrewdriver__dsh-pptx-sidebar"
+      "dir": "plugins/drscrewdriver__dsh-pptx-sidebar",
+      "removed": true
     },
     {
       "id": "flandre2233__dsh-recovery-resume",
@@ -60526,7 +60543,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-11-10",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/Geng-zy__aurabot-qq-mac"
+      "dir": "plugins/Geng-zy__aurabot-qq-mac",
+      "removed": true
     },
     {
       "id": "GnaneshKunal__dsh-session-coldstore",
@@ -69234,6 +69252,226 @@
       "auditedAt": "2026-12-22",
       "source": "awesome-dsh-plugin",
       "dir": "plugins/DDNdles__dsh-autocompact"
+    },
+    {
+      "id": "1cy3ish__dsh-desktop-notify",
+      "name": "1cy3ish/dsh-desktop-notify",
+      "url": "https://github.com/1cy3ish/dsh-desktop-notify",
+      "category": "其他",
+      "description": "DeepSeek Harness 的 Windows 原生桌面通知：任务完成（带用时和回复摘要）、出错、输出达到上限、助手提问/计划确认、工具申请权限时弹出提醒。审批和提问可以直接在通知里处理——允许一次、拒绝、去回复，或点选 2–4 个选项作答，不用先切回窗口；点通知正文会拉起 DSH 并跳到对应会话。任务栏图标用黑底白字数字显示未处理会话数（未读完成回合，或等待审批/回答，子代理不计入），打开或回答后自动减少。提示音、摘要、最短通知时长、前台静默、角标与可操作通知超时均可配置；超时只交回应用内，不自动批准或拒绝。注：注册了未接入 DSH 路由准入的 HTTP 路由。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-23",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/1cy3ish__dsh-desktop-notify"
+    },
+    {
+      "id": "2221988052__dsh-launch-claude",
+      "name": "2221988052/dsh-launch-claude",
+      "url": "https://github.com/2221988052/dsh-launch-claude",
+      "category": "其他",
+      "description": "添加一个螃蟹按钮，在当前工作目录启动 Claude Code 会话，带 16px 像素对齐蟹形图标、双语元数据与运行状态显示。注：注册了未接入 DSH 路由准入的 HTTP 路由。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-23",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/2221988052__dsh-launch-claude"
+    },
+    {
+      "id": "222Cube__videokit",
+      "name": "222Cube/videokit",
+      "url": "https://github.com/222Cube/videokit",
+      "category": "其他",
+      "description": "DSH 的视频巡检插件包：dHash 关键帧、目标跟踪、OCR、50ms 音频特征，并支持按预算分配的自适应抽帧。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-23",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/222Cube__videokit"
+    },
+    {
+      "id": "3209290369__dsh-opensky",
+      "name": "3209290369/dsh-opensky",
+      "url": "https://github.com/3209290369/dsh-opensky",
+      "category": "其他",
+      "description": "适用于 DeepSeek Harness 的 Windows 桌面操作插件：查看屏幕和界面控件，按校验后的批次执行鼠标键盘操作，并支持本地固定命令与工作流录制回放。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-23",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/3209290369__dsh-opensky"
+    },
+    {
+      "id": "379858263__dsh-sticky-notes-lite",
+      "name": "379858263/dsh-sticky-notes-lite",
+      "url": "https://github.com/379858263/dsh-sticky-notes-lite",
+      "category": "其他",
+      "description": "在 DSH 左侧栏加入一面本地便签墙，支持按 Enter 快速新增、自动保留草稿、编辑、复制、可撤销的删除，以及浏览器本地存储。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-23",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/379858263__dsh-sticky-notes-lite"
+    },
+    {
+      "id": "58ossbar__dsh-edu-video",
+      "name": "58ossbar/dsh-edu-video",
+      "url": "https://github.com/58ossbar/dsh-edu-video",
+      "category": "其他",
+      "description": "向导式 DSH 短视频工作台，把文案、截图和配音制作成分镜短片、封面、SRT 字幕与发布文案；支持 Agent 出片模式、浏览器与桌面采集、成片技术验收和一键交付。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-23",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/58ossbar__dsh-edu-video"
+    },
+    {
+      "id": "AAAlpha2128__dsh-sidebar-scratchpad",
+      "name": "AAAlpha2128/dsh-sidebar-scratchpad",
+      "url": "https://github.com/AAAlpha2128/dsh-sidebar-scratchpad",
+      "category": "其他",
+      "description": "右侧栏里的轻量每会话草稿纸：随手记想法、提纲或待办，自动保存在本机，可一键复制或追加到输入框。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-23",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/AAAlpha2128__dsh-sidebar-scratchpad"
+    },
+    {
+      "id": "C1ouDreamW__dsh-mcp-fleet",
+      "name": "C1ouDreamW/dsh-mcp-fleet",
+      "url": "https://github.com/C1ouDreamW/dsh-mcp-fleet",
+      "category": "其他",
+      "description": "面向 DeepSeek Harness 0.3.x 的 MCP 服务器控制台：在设置页列出、添加、编辑、启停、重启、探活和删除 MCP 服务器，把 mcpServers JSON 解析进添加表单，编辑时保留未改动的环境变量、请求头与隐藏配置。删除只覆盖本页添加的行，bundle 层的行会被拒绝。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-23",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/C1ouDreamW__dsh-mcp-fleet"
+    },
+    {
+      "id": "CH3CH3O__dsh-lucian-uxui",
+      "name": "CH3CH3O/dsh-lucian-uxui",
+      "url": "https://github.com/CH3CH3O/dsh-lucian-uxui",
+      "category": "其他",
+      "description": "提供 Lucian UI 组件中文目录及交互预览。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-23",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/CH3CH3O__dsh-lucian-uxui"
+    },
+    {
+      "id": "Chihhor__dsh-prompt-studio",
+      "name": "Chihhor/dsh-prompt-studio",
+      "url": "https://github.com/Chihhor/dsh-prompt-studio",
+      "category": "其他",
+      "description": "在 DSH 输入框旁添加润色按钮，把草稿就地改写为带角色、目标、约束与输出格式的结构化提示词：三族九模板（系统提示词 / 用户提示词 / 迭代优化），带许可制本地版本历史、版本链并排对比、一键变量提取与逐次模型、用时、token 报告；为 dsh-prompt-polish 的维护性衍生版，新增固定默认模板、常驻撤销浮标、自由窗口几何与独立润色模型选择。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-23",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Chihhor__dsh-prompt-studio"
+    },
+    {
+      "id": "DDNdles__dsh-clean",
+      "name": "DDNdles/dsh-clean",
+      "url": "https://github.com/DDNdles/dsh-clean",
+      "category": "其他",
+      "description": "面向 DeepSeek Harness 配置、缓存与日志的本地磁盘占用分析与安全清理工具。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-23",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/DDNdles__dsh-clean"
+    },
+    {
+      "id": "DDNdles__dsh-followups",
+      "name": "DDNdles/dsh-followups",
+      "url": "https://github.com/DDNdles/dsh-followups",
+      "category": "其他",
+      "description": "在每条完成回复下方生成上下文相关的追问建议按钮。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-23",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/DDNdles__dsh-followups"
+    },
+    {
+      "id": "DDNdles__dsh-grill-me",
+      "name": "DDNdles/dsh-grill-me",
+      "url": "https://github.com/DDNdles/dsh-grill-me",
+      "category": "其他",
+      "description": "交互式 /grill-me 需求访谈工作流，通过结构化选择题在编码前逐项对齐设计决策。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-23",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/DDNdles__dsh-grill-me"
+    },
+    {
+      "id": "DDNdles__dsh-model-hub",
+      "name": "DDNdles/dsh-model-hub",
+      "url": "https://github.com/DDNdles/dsh-model-hub",
+      "category": "其他",
+      "description": "重构的模型设置中心，支持思考模式与多模态能力自动识别，并内置 11 个 Magpie 本地反代适配器。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-23",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/DDNdles__dsh-model-hub"
+    },
+    {
+      "id": "DDNdles__dsh-notify",
+      "name": "DDNdles/dsh-notify",
+      "url": "https://github.com/DDNdles/dsh-notify",
+      "category": "其他",
+      "description": "轻量桌面通知插件，在任务完成或需要审批时发送系统提醒。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-23",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/DDNdles__dsh-notify"
+    },
+    {
+      "id": "DDNdles__dsh-office-annotate",
+      "name": "DDNdles/dsh-office-annotate",
+      "url": "https://github.com/DDNdles/dsh-office-annotate",
+      "category": "其他",
+      "description": "在 Office 与 PDF 文档预览中框选区域并直接发起修改批注请求。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-23",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/DDNdles__dsh-office-annotate"
+    },
+    {
+      "id": "DDNdles__dsh-output-style",
+      "name": "DDNdles/dsh-output-style",
+      "url": "https://github.com/DDNdles/dsh-output-style",
+      "category": "其他",
+      "description": "内置六种输出风格（默认、精简、解释、学习、主动与规划建议），注入系统提示词并渲染结构化卡片。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-23",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/DDNdles__dsh-output-style"
+    },
+    {
+      "id": "DDNdles__dsh-session-import",
+      "name": "DDNdles/dsh-session-import",
+      "url": "https://github.com/DDNdles/dsh-session-import",
+      "category": "其他",
+      "description": "多端本地会话与项目导入插件，支持从 Codex、Claude Code、Cursor、Antigravity、OpenCode、Kiro、Kimi Code 等迁移记录。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-23",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/DDNdles__dsh-session-import"
+    },
+    {
+      "id": "DDNdles__dsh-share",
+      "name": "DDNdles/dsh-share",
+      "url": "https://github.com/DDNdles/dsh-share",
+      "category": "其他",
+      "description": "支持按轮次范围与自定义标题选择性导出会话记录，并提供原生会话导入。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-23",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/DDNdles__dsh-share"
+    },
+    {
+      "id": "DDNdles__dsh-side-question",
+      "name": "DDNdles/dsh-side-question",
+      "url": "https://github.com/DDNdles/dsh-side-question",
+      "category": "其他",
+      "description": "划词触发的原生右侧栏侧问插件，基于有界局部上下文快速解答追问而不打断主线。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-23",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/DDNdles__dsh-side-question"
     }
   ]
 }
