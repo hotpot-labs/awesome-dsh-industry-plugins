@@ -1,6 +1,6 @@
 {
   "$schema": "./plugins.schema.json",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "plugins": [
     {
       "id": "00080000__dsh-project-memory",
@@ -42522,7 +42522,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-09-24",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/Minglink__dsh-infinite-gen-4"
+      "dir": "plugins/Minglink__dsh-infinite-gen-4",
+      "removed": true
     },
     {
       "id": "MyPanda-Hash__CHENGXIAO",
@@ -62481,7 +62482,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-11-16",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/Chriszzx__dsh-bookshelf"
+      "dir": "plugins/Chriszzx__dsh-bookshelf",
+      "removed": true
     },
     {
       "id": "Chsw-CC__dsh-connect-doubao-plus",
@@ -66819,7 +66821,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-12-05",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/CilaWaller__opencodego-buddy"
+      "dir": "plugins/CilaWaller__opencodego-buddy",
+      "removed": true
     },
     {
       "id": "Cyberbolt__dsh-iphone-mirroring",
@@ -69472,6 +69475,237 @@
       "auditedAt": "2026-12-23",
       "source": "awesome-dsh-plugin",
       "dir": "plugins/DDNdles__dsh-side-question"
+    },
+    {
+      "id": "2308087369__dsh-egolite",
+      "name": "2308087369/dsh-egolite",
+      "url": "https://github.com/2308087369/dsh-egolite",
+      "category": "其他",
+      "description": "在 DSH 右侧边栏嵌入可交互的 Ego Lite 浏览器并提供 egolite 智能体工具，支持按工作区映射独立的 Ego 任务空间，并显示智能体受控特效。注：注册了未接入 DSH 路由准入的 HTTP 路由。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-24",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/2308087369__dsh-egolite"
+    },
+    {
+      "id": "2908910345__dsh-xlsx-native",
+      "name": "2908910345/dsh-xlsx-native",
+      "url": "https://github.com/2908910345/dsh-xlsx-native",
+      "category": "其他",
+      "description": "面向 DeepSeek Harness 的原生 Excel 工作簿工具：十三个 xlsx_* 工具可检查、读取、创建、编辑、分析、重算和视觉校验 .xlsx/.xlsm 工作簿，将其导出为 PDF，把旧版 .xls/.ods 文件转换为 .xlsx，执行批量编辑并恢复备份，同时提供版本守卫和审计日志。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-24",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/2908910345__dsh-xlsx-native"
+    },
+    {
+      "id": "316316kkk__dsh-feiyu-readout",
+      "name": "316316kkk/dsh-feiyu-readout",
+      "url": "https://github.com/316316kkk/dsh-feiyu-readout",
+      "category": "其他",
+      "description": "在 DeepSeek Harness 输入框的表情旁增加朗读开关，可用自备的本机 FeiyuVoice CosyVoice3 语音服务朗读选中的消息或输入的文字。注：注册了未接入 DSH 路由准入的 HTTP 路由。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-24",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/316316kkk__dsh-feiyu-readout"
+    },
+    {
+      "id": "3xzn__dsh-inquiry",
+      "name": "3xzn/dsh-inquiry",
+      "url": "https://github.com/3xzn/dsh-inquiry",
+      "category": "其他",
+      "description": "给 DeepSeek Harness 加一个求索模式学习预设与本地疑问库：把疑问、原话回答与根据连起来，跨会话接着自己的尝试学。注：注册了未接入 DSH 路由准入的 HTTP 路由。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-24",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/3xzn__dsh-inquiry"
+    },
+    {
+      "id": "4zhmv6zvj2-afk__essay-writer",
+      "name": "4zhmv6zvj2-afk/essay-writer",
+      "url": "https://github.com/4zhmv6zvj2-afk/essay-writer",
+      "category": "其他",
+      "description": "从作业题目到 Harvard 或 APA 格式的 Word (.docx) 论文：检索并下载真实学术文献、核对引文与页码，并支持可选的 Decision AI 核查。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-24",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/4zhmv6zvj2-afk__essay-writer"
+    },
+    {
+      "id": "7632-10-2__dsh-session-sidebar",
+      "name": "7632-10-2/dsh-session-sidebar",
+      "url": "https://github.com/7632-10-2/dsh-session-sidebar",
+      "category": "其他",
+      "description": "为会话面板添加后台任务、待办进度和交付物，并为回合导航提供可交互预览与书签。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-24",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/7632-10-2__dsh-session-sidebar"
+    },
+    {
+      "id": "AXTUT__dsh-first-run",
+      "name": "AXTUT/dsh-first-run",
+      "url": "https://github.com/AXTUT/dsh-first-run",
+      "category": "其他",
+      "description": "新手导航：按用途选插件，或先看推荐清单。区分要安装和要开启的项目，保留已装版本，可关闭上次配置时新开启的插件。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-24",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/AXTUT__dsh-first-run"
+    },
+    {
+      "id": "Alan-88454__dsh-side-chat",
+      "name": "Alan-88454/dsh-side-chat",
+      "url": "https://github.com/Alan-88454/dsh-side-chat",
+      "category": "其他",
+      "description": "面向 DSH 0.3.0+ 的 Codex 式按会话隔离侧边聊天面板，支持划词提问、问题弹框答疑与回复带回主会话（基于 heartmove/dsh-side-chat 适配维护）。注：注册了未接入 DSH 路由准入的 HTTP 路由。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-24",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Alan-88454__dsh-side-chat"
+    },
+    {
+      "id": "AndrewGPU__dsh-agy-cli-native",
+      "name": "AndrewGPU/dsh-agy-cli-native",
+      "url": "https://github.com/AndrewGPU/dsh-agy-cli-native",
+      "category": "其他",
+      "description": "通过 ACP 接入另行安装的本机 Antigravity CLI，支持按模型选择推理等级、复用会话和调用 DSH 工具。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-24",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/AndrewGPU__dsh-agy-cli-native"
+    },
+    {
+      "id": "B3DDD__dsh-conversation-recall",
+      "name": "B3DDD/dsh-conversation-recall",
+      "url": "https://github.com/B3DDD/dsh-conversation-recall",
+      "category": "其他",
+      "description": "只记得一句话时，跨在档与归档的 DSH 对话做本地模糊搜索；可选用当前模型做意图增强，并从搜索历史生成带引号的热词题签。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-24",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/B3DDD__dsh-conversation-recall"
+    },
+    {
+      "id": "B3DDD__dsh-project-workbench",
+      "name": "B3DDD/dsh-project-workbench",
+      "url": "https://github.com/B3DDD/dsh-project-workbench",
+      "category": "其他",
+      "description": "代码项目太多，全靠自己记忆会管不过来：项目工作台自动自检 DSH 对话，经你确认后登记项目并归纳档案、阶段、版本、近况与内容作品，让每个项目都有迹可循。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-24",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/B3DDD__dsh-project-workbench"
+    },
+    {
+      "id": "Big-Dao__dsh-plugin-wsl-env",
+      "name": "Big-Dao/dsh-plugin-wsl-env",
+      "url": "https://github.com/Big-Dao/dsh-plugin-wsl-env",
+      "category": "其他",
+      "description": "让 Windows 版 DeepSeek Harness 桌面端会话直接在 WSL 2 发行版内运行，提供原生 ext4 文件读写、GUI 终端、bubblewrap 沙箱隔离、denyReads 凭据隐藏与侧边栏可视化策略面板。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-24",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Big-Dao__dsh-plugin-wsl-env"
+    },
+    {
+      "id": "Camelia163__dsh-aliyun-credit",
+      "name": "Camelia163/dsh-aliyun-credit",
+      "url": "https://github.com/Camelia163/dsh-aliyun-credit",
+      "category": "其他",
+      "description": "在侧栏显示阿里云余额，整页查看代金券、每日账单与预算提醒，并统计本机会话的 token / 缓存用量、按可编辑的 models.dev 价目估算成本；只读调用 BSS，支持 CSV / XLSX 导出。注：注册了未接入 DSH 路由准入的 HTTP 路由。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-24",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Camelia163__dsh-aliyun-credit"
+    },
+    {
+      "id": "Chihhor__dsh-month-archive",
+      "name": "Chihhor/dsh-month-archive",
+      "url": "https://github.com/Chihhor/dsh-month-archive",
+      "category": "其他",
+      "description": "在 DSH 侧栏的工作区会话列表中按年月（YYYY-MM）建立归档文件夹，将会话组织为工作区、月份、会话的严格层级，按工作区记忆折叠状态，判定不出月份的会话归入未知月份兜底文件夹，并在每条会话行显示月份徽标。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-24",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Chihhor__dsh-month-archive"
+    },
+    {
+      "id": "Chriszzx__dsh-bookberth",
+      "name": "Chriszzx/dsh-bookberth",
+      "url": "https://github.com/Chriszzx/dsh-bookberth",
+      "category": "其他",
+      "description": "在 DeepSeek Harness 中管理和阅读本地 PDF、EPUB，保存阅读进度与书签，并将 EPUB 当前页带入会话讨论。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-24",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Chriszzx__dsh-bookberth"
+    },
+    {
+      "id": "CilaWaller__dsh-goal-watchdog",
+      "name": "CilaWaller/dsh-goal-watchdog",
+      "url": "https://github.com/CilaWaller/dsh-goal-watchdog",
+      "category": "其他",
+      "description": "DeepSeek Harness 设置页分区：列出带 Goal 的会话（含冷会话摘要）并按会话开启保护。受保护会话空闲且 Goal 未完成时，看门狗以最新 CAS revision 续跑，尊重 armed 状态与轮次预算；已完成、已 armed、无 Goal 或轮次耗尽的 Goal 不会续跑。事件驱动——不轮询、不生成提示词、不向 agent 暴露修改工具。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-24",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/CilaWaller__dsh-goal-watchdog"
+    },
+    {
+      "id": "CilaWaller__dsh-opencodego-buddy",
+      "name": "CilaWaller/dsh-opencodego-buddy",
+      "url": "https://github.com/CilaWaller/dsh-opencodego-buddy",
+      "category": "其他",
+      "description": "DeepSeek Harness（DSH）插件：让你的 OpenCode Go、Command Code 与 NVIDIA 可用模型列表保持最新而诚实——给每个订阅模型探活一次（一次最小对话请求），把真正能对话的写回 llm-pi-ai 路由，已在目录里的模型遇到暂时失败也会保留，也可以按计划自动刷新。一张设置卡管三条路由：逐路由刷新、模型表显示可用性与延迟及实测速度、勾选列决定哪些模型留在目录、订阅余额与账户信息、会话头（Command Code 每轮探活共用一个 CommandCode-Session-Id），用量页统计本机经各路由发出的真实对话与逐模型实测速度。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-24",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/CilaWaller__dsh-opencodego-buddy"
+    },
+    {
+      "id": "DDNdles__dsh-sidebar-chat",
+      "name": "DDNdles/dsh-sidebar-chat",
+      "url": "https://github.com/DDNdles/dsh-sidebar-chat",
+      "category": "其他",
+      "description": "原生右侧栏对话查看器，无需离开主会话即可并排打开任意对话或子智能体。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-24",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/DDNdles__dsh-sidebar-chat"
+    },
+    {
+      "id": "DDNdles__dsh-skill-manager",
+      "name": "DDNdles/dsh-skill-manager",
+      "url": "https://github.com/DDNdles/dsh-skill-manager",
+      "category": "其他",
+      "description": "Skill 与 MCP 服务器管理插件，支持按工作区独立开关、社区发现与实时连通性探测。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-24",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/DDNdles__dsh-skill-manager"
+    },
+    {
+      "id": "DDNdles__dsh-study",
+      "name": "DDNdles/dsh-study",
+      "url": "https://github.com/DDNdles/dsh-study",
+      "category": "其他",
+      "description": "通用双通道刷题、错题复盘与零模型试卷 PDF / 讲评 PPT 一键生成工作台。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-24",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/DDNdles__dsh-study"
+    },
+    {
+      "id": "DDNdles__dsh-toolsearch",
+      "name": "DDNdles/dsh-toolsearch",
+      "url": "https://github.com/DDNdles/dsh-toolsearch",
+      "category": "其他",
+      "description": "按需延迟工具检索与懒加载 Schema 插件，降低海量工具场景下的上下文开销。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-24",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/DDNdles__dsh-toolsearch"
     }
   ]
 }
