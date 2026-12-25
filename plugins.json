@@ -1,6 +1,6 @@
 {
   "$schema": "./plugins.schema.json",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-25",
   "plugins": [
     {
       "id": "00080000__dsh-project-memory",
@@ -69706,6 +69706,204 @@
       "auditedAt": "2026-12-24",
       "source": "awesome-dsh-plugin",
       "dir": "plugins/DDNdles__dsh-toolsearch"
+    },
+    {
+      "id": "05Neutral1__dsh-skill-guard",
+      "name": "05Neutral1/dsh-skill-guard",
+      "url": "https://github.com/05Neutral1/dsh-skill-guard",
+      "category": "其他",
+      "description": "对 DSH 加载的技能进行只读静态安全巡检，识别 LeaderboardCoup 投毒特征、可疑安装指令和隐藏加载器，并在技能防护面板和工具中展示结果。",
+      "verdict": "whitelist",
+      "auditedAt": "2026-12-25",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/05Neutral1__dsh-skill-guard"
+    },
+    {
+      "id": "1sadjlk__ai-auto-cropper-mcp",
+      "name": "1sadjlk/ai-auto-cropper-mcp",
+      "url": "https://github.com/1sadjlk/ai-auto-cropper-mcp",
+      "category": "其他",
+      "description": "通过免登录远程 MCP 与本地浏览器工作流，把多图平板扫描件、相册整页和扫描 PDF 自动拆分为独立全分辨率照片，照片不上传服务器。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-25",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/1sadjlk__ai-auto-cropper-mcp"
+    },
+    {
+      "id": "1sadjlk__birthday-website-maker-mcp",
+      "name": "1sadjlk/birthday-website-maker-mcp",
+      "url": "https://github.com/1sadjlk/birthday-website-maker-mcp",
+      "category": "其他",
+      "description": "通过远程 MCP 一键创建带背景音乐、拍立得照片墙和虚拟生日蛋糕的互动生日网页。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-25",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/1sadjlk__birthday-website-maker-mcp"
+    },
+    {
+      "id": "21y625__dsh-zhipu-free-task",
+      "name": "21y625/dsh-zhipu-free-task",
+      "url": "https://github.com/21y625/dsh-zhipu-free-task",
+      "category": "其他",
+      "description": "把小型、独立的文字任务交给智谱免费 GLM 模型，以减少主模型 token 消耗；支持模型回退、inputFile 和全局自动分配开关。注：注册了匿名访问的本地 HTTP 路由（auth: 'anonymous'）。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-25",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/21y625__dsh-zhipu-free-task"
+    },
+    {
+      "id": "222Cube__dsh-brain-route",
+      "name": "222Cube/dsh-brain-route",
+      "url": "https://github.com/222Cube/dsh-brain-route",
+      "category": "其他",
+      "description": "DSH 上下文预处理：本地脑区路由与旧记忆片段排序，在用户消息前插入简短快照。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-25",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/222Cube__dsh-brain-route"
+    },
+    {
+      "id": "3542967095__dsh-account-usage-hud",
+      "name": "3542967095/dsh-account-usage-hud",
+      "url": "https://github.com/3542967095/dsh-account-usage-hud",
+      "category": "其他",
+      "description": "在侧边栏显示已登录 DeepSeek 账户的余额与峰谷时段标签，并在每个对话顶部显示本对话的 token 数量、本地估算费用和明细。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-25",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/3542967095__dsh-account-usage-hud"
+    },
+    {
+      "id": "3542967095__dsh-session-delete",
+      "name": "3542967095/dsh-session-delete",
+      "url": "https://github.com/3542967095/dsh-session-delete",
+      "category": "其他",
+      "description": "为 DeepSeek Harness 增加对话回收站，支持恢复与彻底删除，并可在回收站和侧边栏多选；侧边栏可批量删除或归档对话，还可在启动时按设置自动把过期对话移入回收站。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-25",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/3542967095__dsh-session-delete"
+    },
+    {
+      "id": "777676773__dsh-kylin-installer-fix",
+      "name": "777676773/dsh-kylin-installer-fix",
+      "url": "https://github.com/777676773/dsh-kylin-installer-fix",
+      "category": "其他",
+      "description": "检查并修复银河麒麟桌面 V10（arm64）图形安装器卡在「安装中」的问题：经管理员授权，用内置的 2.0.2.2 修复包升级 kylin-installer 及其 libkysdk 依赖。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-25",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/777676773__dsh-kylin-installer-fix"
+    },
+    {
+      "id": "Acct-unknow__dsh-glass-shell",
+      "name": "Acct-unknow/dsh-glass-shell",
+      "url": "https://github.com/Acct-unknow/dsh-glass-shell",
+      "category": "其他",
+      "description": "毛玻璃换肤：侧边栏、输入卡、卡片与弹层换成磨砂玻璃，模糊、面板透明度与折射强度可调；背景可跟随主题、纯色、双色渐变或上传图片。注：注册了未接入 DSH 路由准入的 HTTP 路由。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-25",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Acct-unknow__dsh-glass-shell"
+    },
+    {
+      "id": "Arthur0724__dsh-store",
+      "name": "Arthur0724/dsh-store",
+      "url": "https://github.com/Arthur0724/dsh-store",
+      "category": "其他",
+      "description": "DeepSeek Harness 的插件商店（plugin-store）：支持插件浏览与搜索、README 预览、详情查看、后台安装进度与镜像回退。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-25",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Arthur0724__dsh-store"
+    },
+    {
+      "id": "Austrust__dsh-performance",
+      "name": "Austrust/dsh-performance",
+      "url": "https://github.com/Austrust/dsh-performance",
+      "category": "其他",
+      "description": "DSH性能优化，减少 DSH Web 0.3.0-rc.2 中会话、侧栏和终端的重复排版，并提供当前标签页的性能统计。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-25",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Austrust__dsh-performance"
+    },
+    {
+      "id": "Bright-1n__dsh-qwen-voucher",
+      "name": "Bright-1n/dsh-qwen-voucher",
+      "url": "https://github.com/Bright-1n/dsh-qwen-voucher",
+      "category": "其他",
+      "description": "在输入框下方实时显示千问代金券余额，定时调用本机 qianwen CLI，并在登录过期时自动打开浏览器续期。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-25",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Bright-1n__dsh-qwen-voucher"
+    },
+    {
+      "id": "CECILIALOVE0616__dsh-temp-janitor",
+      "name": "CECILIALOVE0616/dsh-temp-janitor",
+      "url": "https://github.com/CECILIALOVE0616/dsh-temp-janitor",
+      "category": "其他",
+      "description": "列出并清理 DSH 在系统 Temp 下残留的 dsh-workspace-changes-* 快照目录，提供设置页面板与可选右侧栏页签、启动时清理旧宿主残留，并在 Windows 上带确认保护地手动删除。注：注册了未接入 DSH 路由准入的 HTTP 路由。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-25",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/CECILIALOVE0616__dsh-temp-janitor"
+    },
+    {
+      "id": "CMD128__dsh-super-assistant",
+      "name": "CMD128/dsh-super-assistant",
+      "url": "https://github.com/CMD128/dsh-super-assistant",
+      "category": "其他",
+      "description": "在 DSH Web 主会话中跨工作区交办任务、跟踪进度、接收结果，并检索本地 Markdown 笔记。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-25",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/CMD128__dsh-super-assistant"
+    },
+    {
+      "id": "Chenqiaofou__dsh-crossover",
+      "name": "Chenqiaofou/dsh-crossover",
+      "url": "https://github.com/Chenqiaofou/dsh-crossover",
+      "category": "其他",
+      "description": "在改动文件的卡片上加一个撤销按钮：只退回这条回答改的文件，可以再恢复，之后又改过的不动。另有自定长度的自动压缩、长任务做完发通知、回答语言和长短、/cost 估算花费，并能读取为 Claude Code、Codex、Cursor 等工具写的命令、规则和技能。注：注册了未接入 DSH 路由准入的 HTTP 路由。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-25",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Chenqiaofou__dsh-crossover"
+    },
+    {
+      "id": "DDNdles__dsh-turn-rail",
+      "name": "DDNdles/dsh-turn-rail",
+      "url": "https://github.com/DDNdles/dsh-turn-rail",
+      "category": "其他",
+      "description": "原生风格按天分组的轮次导航轨，便于在长对话中快速定位与跳转。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-25",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/DDNdles__dsh-turn-rail"
+    },
+    {
+      "id": "DDNdles__dsh-usage",
+      "name": "DDNdles/dsh-usage",
+      "url": "https://github.com/DDNdles/dsh-usage",
+      "category": "其他",
+      "description": "本地优先的 Token 用量、实时上游定价及 TPS/TTFT 速率分析侧边栏。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-25",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/DDNdles__dsh-usage"
+    },
+    {
+      "id": "DJh223__dsh-github-hot",
+      "name": "DJh223/dsh-github-hot",
+      "url": "https://github.com/DJh223/dsh-github-hot",
+      "category": "其他",
+      "description": "DSH 右侧栏的 GitHub 热门面板：今日/本周/本月新增星榜与总榜，每张卡片可附 AI 生成的中文简介。注：注册了未接入 DSH 路由准入的 HTTP 路由。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-25",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/DJh223__dsh-github-hot"
     }
   ]
 }
