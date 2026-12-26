@@ -1,6 +1,6 @@
 {
   "$schema": "./plugins.schema.json",
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "plugins": [
     {
       "id": "00080000__dsh-project-memory",
@@ -69904,6 +69904,171 @@
       "auditedAt": "2026-12-25",
       "source": "awesome-dsh-plugin",
       "dir": "plugins/DJh223__dsh-github-hot"
+    },
+    {
+      "id": "1200073__dsh-thinking-language",
+      "name": "1200073/dsh-thinking-language",
+      "url": "https://github.com/1200073/dsh-thinking-language",
+      "category": "其他",
+      "description": "在输入框工具行切换模型的内部思考语言：自由、简体中文或 English。",
+      "verdict": "whitelist",
+      "auditedAt": "2026-12-26",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/1200073__dsh-thinking-language"
+    },
+    {
+      "id": "1sadjlk__productshot-ai-mcp",
+      "name": "1sadjlk/productshot-ai-mcp",
+      "url": "https://github.com/1sadjlk/productshot-ai-mcp",
+      "category": "其他",
+      "description": "通过 ProductShot AI 远程 MCP 生成白底主图、影棚场景图、模特图，并调用免费平台改图工作流。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-26",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/1sadjlk__productshot-ai-mcp"
+    },
+    {
+      "id": "3281936355__dsh-session-permadelete",
+      "name": "3281936355/dsh-session-permadelete",
+      "url": "https://github.com/3281936355/dsh-session-permadelete",
+      "category": "其他",
+      "description": "在会话行菜单中确认后永久删除本机 JSONL DSH 会话，并清理隐藏的子代理/侧聊会话、日志、投影缓存、工作区关联、归档与置顶状态、针对该会话的定时任务，以及未出现在其他会话记录中的附件。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-26",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/3281936355__dsh-session-permadelete"
+    },
+    {
+      "id": "4Nz__dsh-session-weave",
+      "name": "4Nz/dsh-session-weave",
+      "url": "https://github.com/4Nz/dsh-session-weave",
+      "category": "其他",
+      "description": "大肥鱼游过的每条会话，不再沉底失联：把历史对话、文件、Git 分支与跨 Agent 脉络织成一张本地关系网，悬停见结论、按 ⌘⇧G / Ctrl+Shift+G 或 /weave 随时织回当前上下文，完整支持 macOS / Windows / Linux，聊得越久记得越清。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-26",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/4Nz__dsh-session-weave"
+    },
+    {
+      "id": "504615302__dsh-shiguang",
+      "name": "504615302/dsh-shiguang",
+      "url": "https://github.com/504615302/dsh-shiguang",
+      "category": "其他",
+      "description": "拾光支持回车保存本地笔记，按日历或标签回顾记录，并将筛选结果导出为 Markdown。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-26",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/504615302__dsh-shiguang"
+    },
+    {
+      "id": "AXTUT__dsh-completion-check",
+      "name": "AXTUT/dsh-completion-check",
+      "url": "https://github.com/AXTUT/dsh-completion-check",
+      "category": "其他",
+      "description": "结束检查默认关闭，按会话开启后在收尾时复核任务证据，若仍有明确可做的步骤，可提示原智能体在本轮继续一次。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-26",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/AXTUT__dsh-completion-check"
+    },
+    {
+      "id": "AchatesRay__dsh-workspace-auto-sort",
+      "name": "AchatesRay/dsh-workspace-auto-sort",
+      "url": "https://github.com/AchatesRay/dsh-workspace-auto-sort",
+      "category": "其他",
+      "description": "按各工作区下的最新活跃时间自动排列侧边栏工作区顺序，并保留手动拖拽固定的工作区位置，直到其产生新的活动。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-26",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/AchatesRay__dsh-workspace-auto-sort"
+    },
+    {
+      "id": "Amazing-Fitness__DSH-AMAZING-AURORA",
+      "name": "Amazing-Fitness/DSH-AMAZING-AURORA",
+      "url": "https://github.com/Amazing-Fitness/DSH-AMAZING-AURORA",
+      "category": "其他",
+      "description": "AMAZING AURORA 是奇迹健身工作室为 DeepSeek Harness 制作的全窗动态星环主题，原版透明 Logo 在旋转星环中心呈现金色呼吸，左侧无遮挡、气泡与输入框半透明，含三颗随机流星、单幕高光邀约品牌片、可导入动画，以及由原版透明 2048px Logo 生成的插件图标。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-26",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Amazing-Fitness__DSH-AMAZING-AURORA"
+    },
+    {
+      "id": "Aragami0917__dsh-skill-butler",
+      "name": "Aragami0917/dsh-skill-butler",
+      "url": "https://github.com/Aragami0917/dsh-skill-butler",
+      "category": "其他",
+      "description": "在侧栏自动发现本地 DSH 技能，为符合条件的来源并行检查更新并同步依赖；支持校验和验证的增量下载、传输线路自适应，不保留旧版本备份。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-26",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Aragami0917__dsh-skill-butler"
+    },
+    {
+      "id": "Brickkkkkk__DeepChat",
+      "name": "Brickkkkkk/DeepChat",
+      "url": "https://github.com/Brickkkkkk/DeepChat",
+      "category": "其他",
+      "description": "在 DSH 侧栏与使用 Codex、WorkBuddy 或安卓的好友私聊、群聊并查看未读数，两台电脑也可免注册配对进行 P2P 文字聊天。注：注册了未接入 DSH 路由准入的 HTTP 路由。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-26",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Brickkkkkk__DeepChat"
+    },
+    {
+      "id": "ChatCut-Inc__agent-plugin",
+      "name": "ChatCut-Inc/agent-plugin",
+      "url": "https://github.com/ChatCut-Inc/agent-plugin",
+      "category": "其他",
+      "description": "直连本机 ChatCut Desktop MCP（`mcp__chatcut_desktop__*`），在 DeepSeek Harness 中完成可编辑多轨视频剪辑、口播精剪、字幕、MG 动效、爆款复刻、AI 素材生成与成片导出。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-26",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/ChatCut-Inc__agent-plugin"
+    },
+    {
+      "id": "CilaWaller__dsh-cuda-monitor",
+      "name": "CilaWaller/dsh-cuda-monitor",
+      "url": "https://github.com/CilaWaller/dsh-cuda-monitor",
+      "category": "其他",
+      "description": "DSH 多主机 NVIDIA 显卡监控：本机与 SSH 远程设备，逐卡利用率、显存、温度、功耗与频率曲线，侧栏监控坞、设置页、CSV 导出与 NVML 降频诊断。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-26",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/CilaWaller__dsh-cuda-monitor"
+    },
+    {
+      "id": "ColinCNC__dsh-ask-around",
+      "name": "ColinCNC/dsh-ask-around",
+      "url": "https://github.com/ColinCNC/dsh-ask-around",
+      "category": "其他",
+      "description": "在对话里问问 Codex、Claude Code 或 ANTI（Google Antigravity）的意见，只读，使用你自己的命令行登录，并可在设置页为每家选择默认型号。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-26",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/ColinCNC__dsh-ask-around"
+    },
+    {
+      "id": "Cong0707__dsh-lubric",
+      "name": "Cong0707/dsh-lubric",
+      "url": "https://github.com/Cong0707/dsh-lubric",
+      "category": "其他",
+      "description": "面向 DeepSeek Harness 的会话存储加速层：缓存已解码的会话事件，通过原生 Rust 模块读写 JSONL/SQLite 会话，并异步合并压缩 JSONL 日志，磁盘存储格式保持不变。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-26",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Cong0707__dsh-lubric"
+    },
+    {
+      "id": "Cpt-Ryo__dsh-gemlatch",
+      "name": "Cpt-Ryo/dsh-gemlatch",
+      "url": "https://github.com/Cpt-Ryo/dsh-gemlatch",
+      "category": "其他",
+      "description": "通过受管浏览器和鉴权网关把任务交给 Gemini，提供受控工作区工具、Tailscale 或可选的 Cloudflare 接入、应用内设置与健康页以及内嵌的首次配置向导。注：注册了未接入 DSH 路由准入的 HTTP 路由。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-26",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Cpt-Ryo__dsh-gemlatch"
     }
   ]
 }
