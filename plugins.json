@@ -1,6 +1,6 @@
 {
   "$schema": "./plugins.schema.json",
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "plugins": [
     {
       "id": "00080000__dsh-project-memory",
@@ -58682,7 +58682,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-11-06",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/1250589385__dsh-quick-send"
+      "dir": "plugins/1250589385__dsh-quick-send",
+      "removed": true
     },
     {
       "id": "1250589385__dsh-stall-guard",
@@ -58693,7 +58694,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-11-06",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/1250589385__dsh-stall-guard"
+      "dir": "plugins/1250589385__dsh-stall-guard",
+      "removed": true
     },
     {
       "id": "1250589385__dsh-test-autofix",
@@ -58704,7 +58706,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-11-06",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/1250589385__dsh-test-autofix"
+      "dir": "plugins/1250589385__dsh-test-autofix",
+      "removed": true
     },
     {
       "id": "1jincheng__dsh-first-paint",
@@ -60159,7 +60162,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-11-10",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/1250589385__dsh-rescue-guard"
+      "dir": "plugins/1250589385__dsh-rescue-guard",
+      "removed": true
     },
     {
       "id": "132465798978__dsh-text-highlight",
@@ -63102,7 +63106,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-11-19",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/1250589385__dsh-vendor-quick-switch"
+      "dir": "plugins/1250589385__dsh-vendor-quick-switch",
+      "removed": true
     },
     {
       "id": "1334104926__vps-proxy-doctor",
@@ -69210,7 +69215,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-12-22",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/Ch88A__hds-teacher-workbench"
+      "dir": "plugins/Ch88A__hds-teacher-workbench",
+      "removed": true
     },
     {
       "id": "DDNdles__dsh-active-top",
@@ -70069,6 +70075,149 @@
       "auditedAt": "2026-12-26",
       "source": "awesome-dsh-plugin",
       "dir": "plugins/Cpt-Ryo__dsh-gemlatch"
+    },
+    {
+      "id": "0120SAINT__dsh-face-pet",
+      "name": "0120SAINT/dsh-face-pet",
+      "url": "https://github.com/0120SAINT/dsh-face-pet",
+      "category": "其他",
+      "description": "DeepSeek Harness 界面里的雪鸮宠物海德薇：侧栏魔法纹章头像、六种自主行为、点击手势互动，以及本机 token 花费估算。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-27",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/0120SAINT__dsh-face-pet"
+    },
+    {
+      "id": "12lai12__dsh-doc-write-gate",
+      "name": "12lai12/dsh-doc-write-gate",
+      "url": "https://github.com/12lai12/dsh-doc-write-gate",
+      "category": "其他",
+      "description": "跨会话长期维护文档的写入闸：对结构性新增只拦可机械证明的坏——再现 H1 或标题越出 h2–h4、表格行未以竖线收口、同一表格块列数自相不一致、自定义 spec 白名单越界、超行数预算；正文一字不管。风格漂移与悬空路径不拦写，而是按文档累积成待清洗清单，供定期淘汰合并时照单处理；理由行不再强制。模型只能加绑不能放宽；新文档不预绑，同一文档最多问两次，拒绝即永久停问。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-27",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/12lai12__dsh-doc-write-gate"
+    },
+    {
+      "id": "554393109__dsh-capybara-pet",
+      "name": "554393109/dsh-capybara-pet",
+      "url": "https://github.com/554393109/dsh-capybara-pet",
+      "category": "其他",
+      "description": "面向 DSH 的桌面卡皮巴拉桌宠：独立透明置顶 Windows 小窗、左侧栏柚子汤屋面板与纯本地互动。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-27",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/554393109__dsh-capybara-pet"
+    },
+    {
+      "id": "Aeroscis__dsh-machine-context",
+      "name": "Aeroscis/dsh-machine-context",
+      "url": "https://github.com/Aeroscis/dsh-machine-context",
+      "category": "其他",
+      "description": "DeepSeek Harness 的机器上下文：在侧栏面板登记机器与服务，会话首步只注入机器名与服务名索引，按需通过 machine_context 工具逐字段读取；支持本机与远程 SSH 初始化/更新、全量导出/导入、DSH 实例间局域网加密共享，以及凭据引用/私钥路径/SSH 别名三种不保存明文秘密的登录凭据方式。注：注册了未接入 DSH 路由准入的 HTTP 路由。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-27",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Aeroscis__dsh-machine-context"
+    },
+    {
+      "id": "Bbbzhao__dsh-chat-export",
+      "name": "Bbbzhao/dsh-chat-export",
+      "url": "https://github.com/Bbbzhao/dsh-chat-export",
+      "category": "其他",
+      "description": "在会话中多选记录，导出为可编辑的 Word、PDF 或长图，也可以复制文本或长图，方便分享。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-27",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Bbbzhao__dsh-chat-export"
+    },
+    {
+      "id": "BlueGene89__dsh-awake-for-macos",
+      "name": "BlueGene89/dsh-awake-for-macos",
+      "url": "https://github.com/BlueGene89/dsh-awake-for-macos",
+      "category": "其他",
+      "description": "按需防止 Mac 休眠：关、一直常开或仅在有 agent / 后台任务时保持唤醒，支持任务结束宽限期与熄屏锁屏后继续运行；提供右上角太阳、可查看正在运行／最近任务并新建对话、重启或退出的 macOS 菜单栏图标，以及账号菜单中的「刷新页面 / 重启应用」全局操作。仅支持 macOS 桌面版。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-27",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/BlueGene89__dsh-awake-for-macos"
+    },
+    {
+      "id": "CHEM-Dylan__dsh-agent-chemdraw",
+      "name": "CHEM-Dylan/dsh-agent-chemdraw",
+      "url": "https://github.com/CHEM-Dylan/dsh-agent-chemdraw",
+      "category": "其他",
+      "description": "为 DeepSeek Harness 提供 Ketcher 化学画板（Windows）：绘制结构式、反应式、多肽与核酸，把 SMILES 或 HELM 送进对话，并用 RDKit 把小分子转换为可旋转的 3D 模型。注：注册了未接入 DSH 路由准入的 HTTP 路由。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-27",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/CHEM-Dylan__dsh-agent-chemdraw"
+    },
+    {
+      "id": "Cherzing__dsh-grove-theme",
+      "name": "Cherzing/dsh-grove-theme",
+      "url": "https://github.com/Cherzing/dsh-grove-theme",
+      "category": "其他",
+      "description": "为 DeepSeek Harness 添加松风、海盐、暮霞、紫藤和麦浪五套可选配色，可重新着色界面与语法高亮 token，同时保留原生浅色、深色和跟随系统外观设置。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-27",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Cherzing__dsh-grove-theme"
+    },
+    {
+      "id": "China-sanxiu__dsh-pet-fish",
+      "name": "China-sanxiu/dsh-pet-fish",
+      "url": "https://github.com/China-sanxiu/dsh-pet-fish",
+      "category": "其他",
+      "description": "非官方 DSH Pet 分支（基于 dsh-pet 0.4.9）：本地台词库、情绪与长期记忆、本地语音（VITS/Piper）、零费用模型守卫、本地模型管家、/learn 本地资料问答与按需看屏幕。聊天记录、记忆与附件需要 DSH 登录；仅本机回环的状态、配置和广播保持匿名，聊天与语音需本机令牌。代码 MIT；素材为非商业授权。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-27",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/China-sanxiu__dsh-pet-fish"
+    },
+    {
+      "id": "DNAmovie-cmd__dsh-paper-skills",
+      "name": "DNAmovie-cmd/dsh-paper-skills",
+      "url": "https://github.com/DNAmovie-cmd/dsh-paper-skills",
+      "category": "其他",
+      "description": "把 K-Dense 的 citation-management 与 paper-lookup 适配为两项 DSH 原生技能，用于引用核验、BibTeX 整理和学术文献检索。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-27",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/DNAmovie-cmd__dsh-paper-skills"
+    },
+    {
+      "id": "DanZai233__dsh-huaying",
+      "name": "DanZai233/dsh-huaying",
+      "url": "https://github.com/DanZai233/dsh-huaying",
+      "category": "其他",
+      "description": "花影为对话窗口添加落花与星光动态壁纸。你可以选择月蓝、藤紫、樱粉或青瓷，调节浓度和飘落速度，也能直接切换 DSH 的深浅主题。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-27",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/DanZai233__dsh-huaying"
+    },
+    {
+      "id": "Daoguang-Polimi__dsh-ski-pet",
+      "name": "Daoguang-Polimi/dsh-ski-pet",
+      "url": "https://github.com/Daoguang-Polimi/dsh-ski-pet",
+      "category": "其他",
+      "description": "独立运行的 DeepSeek Harness Q 版双板滑雪桌宠「雪宝小双板」，零前置依赖，内置 19 支零重影 VP9-Alpha 透明动画（含魔毯/吊椅/T型拖牵上山、急停喷雪、空中特技）与滑雪碎碎念气泡。注：注册了未接入 DSH 路由准入的 HTTP 路由。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-27",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Daoguang-Polimi__dsh-ski-pet"
+    },
+    {
+      "id": "Datus-ai__dosi-plugins",
+      "name": "Datus-ai/dosi-plugins",
+      "url": "https://github.com/Datus-ai/dosi-plugins",
+      "category": "其他",
+      "description": "Dosi 数据语义层：用 Apache Ossie 文件定义指标、语义模型和本体，并编写决策规则，由本地引擎编译成 SQL，在数仓、DuckDB 或 SQLite 上执行。侧边栏页面展示指标血缘和决策树。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-27",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Datus-ai__dosi-plugins"
     }
   ]
 }
