@@ -1,6 +1,6 @@
 {
   "$schema": "./plugins.schema.json",
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-28",
   "plugins": [
     {
       "id": "00080000__dsh-project-memory",
@@ -70218,6 +70218,72 @@
       "auditedAt": "2026-12-27",
       "source": "awesome-dsh-plugin",
       "dir": "plugins/Datus-ai__dosi-plugins"
+    },
+    {
+      "id": "604750619-arch__dsh-recent-work-sort",
+      "name": "604750619-arch/dsh-recent-work-sort",
+      "url": "https://github.com/604750619-arch/dsh-recent-work-sort",
+      "category": "其他",
+      "description": "为 macOS Apple Silicon 上的 DSH 0.4.0-rc.1 侧栏增加按会话首步时间排列的「最近工作」排序。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-28",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/604750619-arch__dsh-recent-work-sort"
+    },
+    {
+      "id": "7ryt__dsh-usage-capsule",
+      "name": "7ryt/dsh-usage-capsule",
+      "url": "https://github.com/7ryt/dsh-usage-capsule",
+      "category": "其他",
+      "description": "在聊天操作栏显示 DeepSeek 账户余额、今日与近 7 天估算消耗，以及今日活跃会话的 Token 用量与缓存命中率。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-28",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/7ryt__dsh-usage-capsule"
+    },
+    {
+      "id": "Albretsen__mcpemails-agent-plugins",
+      "name": "Albretsen/mcpemails-agent-plugins",
+      "url": "https://github.com/Albretsen/mcpemails-agent-plugins",
+      "category": "其他",
+      "description": "用 OAuth 连接托管的 MCPEmails 服务器，在对话中搜索、阅读、起草和发送你自己的 Outlook、Gmail、iCloud、QQ邮箱、网易163邮箱或其他 IMAP 邮箱里的邮件。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-28",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Albretsen__mcpemails-agent-plugins"
+    },
+    {
+      "id": "AsahiMoon__dsh-session-sidebar",
+      "name": "AsahiMoon/dsh-session-sidebar",
+      "url": "https://github.com/AsahiMoon/dsh-session-sidebar",
+      "category": "其他",
+      "description": "将 DSH 侧边栏替换为双行工具栏的会话浏览器，提供时间分组与平铺视图、工作区文件夹、状态筛选、搜索、排序、全局与工作区内置顶、进行中任务停靠栏及插件设置页。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-28",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/AsahiMoon__dsh-session-sidebar"
+    },
+    {
+      "id": "CookieJobs__dsh-on-my-desk",
+      "name": "CookieJobs/dsh-on-my-desk",
+      "url": "https://github.com/CookieJobs/dsh-on-my-desk",
+      "category": "其他",
+      "description": "给 DeepSeek Harness 的每个原生工作区一张会记得它的桌子：便签、图片、链接、成果卡、任务与共同记忆按工作区归位，并带会话卡、交接卡、右侧「本桌」助手栏和剪贴板贴图。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-28",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/CookieJobs__dsh-on-my-desk"
+    },
+    {
+      "id": "DeadInternetStudios__100x-engineer-skill",
+      "name": "DeadInternetStudios/100x-engineer-skill",
+      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "category": "其他",
+      "description": "为 DeepSeek Harness 引入 14 项 100x 工程技能，将 100x CLI 加入工具 PATH，并按 DSH 规范适配子智能体委派与模型配置指引（因 DSH 不暴露校验日志，审查校验状态显示为 unknown）。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-28",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/DeadInternetStudios__100x-engineer-skill"
     }
   ]
 }
