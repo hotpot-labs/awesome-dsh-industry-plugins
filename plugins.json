@@ -1,6 +1,6 @@
 {
   "$schema": "./plugins.schema.json",
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "plugins": [
     {
       "id": "00080000__dsh-project-memory",
@@ -65526,7 +65526,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-11-29",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/DanMo661__DSH-Zui"
+      "dir": "plugins/DanMo661__DSH-Zui",
+      "removed": true
     },
     {
       "id": "Dealport-HQ__dealport",
@@ -69986,7 +69987,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-12-26",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/AchatesRay__dsh-workspace-auto-sort"
+      "dir": "plugins/AchatesRay__dsh-workspace-auto-sort",
+      "removed": true
     },
     {
       "id": "Amazing-Fitness__DSH-AMAZING-AURORA",
@@ -70284,6 +70286,160 @@
       "auditedAt": "2026-12-28",
       "source": "awesome-dsh-plugin",
       "dir": "plugins/DeadInternetStudios__100x-engineer-skill"
+    },
+    {
+      "id": "1187406416gao-lab__dsh-gemini-proxy",
+      "name": "1187406416gao-lab/dsh-gemini-proxy",
+      "url": "https://github.com/1187406416gao-lab/dsh-gemini-proxy",
+      "category": "其他",
+      "description": "通过同步 billion-context 上游路由表，让 DSH 的 Gemini API 请求走本地 HTTP/HTTPS 代理，并提供状态查看、连通性验证与配置工具。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-29",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/1187406416gao-lab__dsh-gemini-proxy"
+    },
+    {
+      "id": "1327086518__inspiration-board",
+      "name": "1327086518/inspiration-board",
+      "url": "https://github.com/1327086518/inspiration-board",
+      "category": "其他",
+      "description": "在主对话输入框旁加入灵感模式：AI 持续输出或调用工具时，Enter 只把新想法写入结构化任务卡与灵感时间线，不打断当前生成；AI 在下一步或轮末自动接续并按最新任务调整。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-29",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/1327086518__inspiration-board"
+    },
+    {
+      "id": "2432450223__dsh-muse-media-pro",
+      "name": "2432450223/dsh-muse-media-pro",
+      "url": "https://github.com/2432450223/dsh-muse-media-pro",
+      "category": "其他",
+      "description": "Muse 媒体本地版插件：多账号管理、读取周额度、并发生成图片和视频并自动重试，内置浏览器端视频转 GIF（可调分辨率、帧率与时长），提供本地记录、CLI 和中转 API。云端版本将在测试效果和安全检查全面通过后发布。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-29",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/2432450223__dsh-muse-media-pro"
+    },
+    {
+      "id": "AchatesRay__dsh-workspace-tools",
+      "name": "AchatesRay/dsh-workspace-tools",
+      "url": "https://github.com/AchatesRay/dsh-workspace-tools",
+      "category": "其他",
+      "description": "可配置侧边栏工作区排序（系统默认、最近活动、创建时间、名称），在 Git 仓库工作区上显示标记，并提供带提交与推送操作的 Git 状态栏。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-29",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/AchatesRay__dsh-workspace-tools"
+    },
+    {
+      "id": "AlbertDope__dsh-prompt-refine",
+      "name": "AlbertDope/dsh-prompt-refine",
+      "url": "https://github.com/AlbertDope/dsh-prompt-refine",
+      "category": "其他",
+      "description": "DeepSeek Harness 网页端的输入框提示词增强。按「必写目标与验收标准、其余按需」改写草稿，先复述理解待你确认，再并排预览结果并回填。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-29",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/AlbertDope__dsh-prompt-refine"
+    },
+    {
+      "id": "Allusiro__dsh-free-model-hub",
+      "name": "Allusiro/dsh-free-model-hub",
+      "url": "https://github.com/Allusiro/dsh-free-model-hub",
+      "category": "其他",
+      "description": "在 DeepSeek Harness 内直接使用免费 AI 模型：免密免费线路、平台账号登录、5 个每日签到免费额度渠道、模型倍率与一键签到、Token 压缩，以及本地 OpenAI 兼容网关；装一个插件即可用，无需额外配置。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-29",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Allusiro__dsh-free-model-hub"
+    },
+    {
+      "id": "ArberChang__dsh-task-board",
+      "name": "ArberChang/dsh-task-board",
+      "url": "https://github.com/ArberChang/dsh-task-board",
+      "category": "其他",
+      "description": "极致的客制化，保留核心的任务待办看板。为 DeepSeek Harness 提供本地优先的日常任务看板，含拖拽看板、甘特图和按完成时间排序并支持关键词查询的永久本地归档。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-29",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/ArberChang__dsh-task-board"
+    },
+    {
+      "id": "Autner__dsh-plugin-guard",
+      "name": "Autner/dsh-plugin-guard",
+      "url": "https://github.com/Autner/dsh-plugin-guard",
+      "category": "计算机",
+      "description": "DeepSeek Harness 插件兼容守护：默认只读体检（对照当前 DSH 的 app.asar 内置模块、版本声明与 Cordis 运行态识别异常插件），经确认后写入 compatibility.json 版本豁免，支持暂停/恢复、跨版本更新与回退，以及可选的私有 GitHub plugins.md 清单同步。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-29",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Autner__dsh-plugin-guard"
+    },
+    {
+      "id": "B3DDD__ai-dev-flow",
+      "name": "B3DDD/ai-dev-flow",
+      "url": "https://github.com/B3DDD/ai-dev-flow",
+      "category": "其他",
+      "description": "四层人机回路 AI 开发流程 skill：P-1 战略、P0 定义、P1 SDD、P2 验证，判断层留人、执行层交 Agent。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-29",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/B3DDD__ai-dev-flow"
+    },
+    {
+      "id": "B3DDD__dsh-hide-useless-conversations",
+      "name": "B3DDD/dsh-hide-useless-conversations",
+      "url": "https://github.com/B3DDD/dsh-hide-useless-conversations",
+      "category": "其他",
+      "description": "在 DeepSeek Harness 中折叠或隐藏单条消息，把隐藏的消息移出后续模型上下文但保留原始日志；还能把对话历史归纳为可编辑的主题选项，便于整理主干与分支、批量收起或移出上下文。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-29",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/B3DDD__dsh-hide-useless-conversations"
+    },
+    {
+      "id": "C-Interst__dsh-simdesk",
+      "name": "C-Interst/dsh-simdesk",
+      "url": "https://github.com/C-Interst/dsh-simdesk",
+      "category": "其他",
+      "description": "SIM-DESK 仿真总台：给 DSH 的仿真进度看板 + AI 参谋——阶段门禁/预检、求解器监控、决策台、作业队列；子代理自动研判（任务卡、关键变量、发现与建议）、态势图、思维导图、研究路线图（Fluent / COMSOL / OpenFOAM）。注：注册了未接入 DSH 路由准入的 HTTP 路由。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-29",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/C-Interst__dsh-simdesk"
+    },
+    {
+      "id": "CNSeniorious000__dsh-py-codeact",
+      "name": "CNSeniorious000/dsh-py-codeact",
+      "url": "https://github.com/CNSeniorious000/dsh-py-codeact",
+      "category": "其他",
+      "description": "让智能体在持久的 IPython 会话中用 await 调用 DSH 工具，跨单元格复用变量和执行结果。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-29",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/CNSeniorious000__dsh-py-codeact"
+    },
+    {
+      "id": "Carvyo__dsh-chatgpt-accounts",
+      "name": "Carvyo/dsh-chatgpt-accounts",
+      "url": "https://github.com/Carvyo/dsh-chatgpt-accounts",
+      "category": "其他",
+      "description": "通过 Codex 在 DSH 中使用 ChatGPT 订阅，支持多账号切换、模型同步、额度查询，可单独选择生成和编辑图片的账号。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-29",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Carvyo__dsh-chatgpt-accounts"
+    },
+    {
+      "id": "DAIpotato252__dsh-dev-kickoff",
+      "name": "DAIpotato252/dsh-dev-kickoff",
+      "url": "https://github.com/DAIpotato252/dsh-dev-kickoff",
+      "category": "其他",
+      "description": "开发前置规划技能与插件，把想法整理成可验收需求、按依赖排序的计划和跨会话开工说明，经两次明确确认后交接，并提供并行冲突检查与真实命令验收证据记录。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-29",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/DAIpotato252__dsh-dev-kickoff"
     }
   ]
 }
