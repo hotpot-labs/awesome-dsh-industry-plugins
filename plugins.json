@@ -1,6 +1,6 @@
 {
   "$schema": "./plugins.schema.json",
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "plugins": [
     {
       "id": "00080000__dsh-project-memory",
@@ -65857,7 +65857,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-11-30",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/EpocheRan__ModelManager"
+      "dir": "plugins/EpocheRan__ModelManager",
+      "removed": true
     },
     {
       "id": "FEITENG-0828__dsh-standing-rules",
@@ -70440,6 +70441,127 @@
       "auditedAt": "2026-12-29",
       "source": "awesome-dsh-plugin",
       "dir": "plugins/DAIpotato252__dsh-dev-kickoff"
+    },
+    {
+      "id": "0disoft__dsh-wings-of-freedom",
+      "name": "0disoft/dsh-wings-of-freedom",
+      "url": "https://github.com/0disoft/dsh-wings-of-freedom",
+      "category": "其他",
+      "description": "在请求边界提供内核以及安全与策略网关，支持作用域限制、审计记录、事件观测、Web 控制台以及评估与研究工具。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-30",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/0disoft__dsh-wings-of-freedom"
+    },
+    {
+      "id": "0x0air__dsh-message-search",
+      "name": "0x0air/dsh-message-search",
+      "url": "https://github.com/0x0air/dsh-message-search",
+      "category": "其他",
+      "description": "在 DeepSeek Harness 的会话中搜索会话名和消息正文，点击结果即可跳转到原句。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-30",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/0x0air__dsh-message-search"
+    },
+    {
+      "id": "1310335422q-del__dsh-fishnet",
+      "name": "1310335422q-del/dsh-fishnet",
+      "url": "https://github.com/1310335422q-del/dsh-fishnet",
+      "category": "其他",
+      "description": "局域网内的 agent 设备控制面：DSH 实例互相发现与配对，提供远程执行、文件与长任务、工作区双向同步、细粒度权限与全量审计、标准 MCP 桥（Claude Code、Cursor 可接入）与输码即入的临时大厅；点对点直连，无需服务器。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-30",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/1310335422q-del__dsh-fishnet"
+    },
+    {
+      "id": "1ibo__dsh-deveco-free-model",
+      "name": "1ibo/dsh-deveco-free-model",
+      "url": "https://github.com/1ibo/dsh-deveco-free-model",
+      "category": "其他",
+      "description": "在 DeepSeek Harness 中注册 DevEco Code 模型提供方（支持 DSH 0.3.0-rc.5 与 0.4.0-rc.1），复用本机已登录 DevEco Code CLI 的免费模型，支持流式回答、思考内容、原生工具调用，并可选开启本地 OpenAI/Anthropic 兼容网关。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-30",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/1ibo__dsh-deveco-free-model"
+    },
+    {
+      "id": "2980325744__dsh-BlueArchive-Shittim-Chest",
+      "name": "2980325744/dsh-BlueArchive-Shittim-Chest",
+      "url": "https://github.com/2980325744/dsh-BlueArchive-Shittim-Chest",
+      "category": "其他",
+      "description": "碧蓝档案·什亭之匣主题，教室背景随昼夜变化，点击阿罗娜或普拉纳可触发角色动作和日语语音。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-30",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/2980325744__dsh-BlueArchive-Shittim-Chest"
+    },
+    {
+      "id": "393567162__dsh-spine",
+      "name": "393567162/dsh-spine",
+      "url": "https://github.com/393567162/dsh-spine",
+      "category": "其他",
+      "description": "面向 DSH 根会话的工作区交接账本与有界上下文装配总线，带隐私门禁、元数据审计、内置管理面板，以及按需选装的人格、记忆与项目目录拆件。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-30",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/393567162__dsh-spine"
+    },
+    {
+      "id": "508729728qq__deskmate-bridge",
+      "name": "508729728qq/deskmate-bridge",
+      "url": "https://github.com/508729728qq/deskmate-bridge",
+      "category": "其他",
+      "description": "把 DeepSeek Harness 接入桌面宠物「小棉袄」：工具活动摘要（仅工具名与时长）、宿主模型给宠物说话、宿主语音输入转文字与 Agent 问答、用量话费统计，失联自动拉起、本机未安装可自举下载安装。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-30",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/508729728qq__deskmate-bridge"
+    },
+    {
+      "id": "666lao-si-ji__dsh-lean-workbench",
+      "name": "666lao-si-ji/dsh-lean-workbench",
+      "url": "https://github.com/666lao-si-ji/dsh-lean-workbench",
+      "category": "其他",
+      "description": "在 better-sidebar 中增加省钱工作台原生页，用仅本机可访问的控制台查看和编辑已配置的模型、工具、场景与经验规则，并查看本地保险库状态。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-30",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/666lao-si-ji__dsh-lean-workbench"
+    },
+    {
+      "id": "666lao-si-ji__dsh-requirement-memory",
+      "name": "666lao-si-ji/dsh-requirement-memory",
+      "url": "https://github.com/666lao-si-ji/dsh-requirement-memory",
+      "category": "其他",
+      "description": "逐字保存用户明确要求，在 DSH 压缩上下文后自动回灌给主代理；提供 better-sidebar 原生页和按会话隔离的本地原文检索。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-30",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/666lao-si-ji__dsh-requirement-memory"
+    },
+    {
+      "id": "AmitUpadhyay878__linkedin-agent-skill-harness",
+      "name": "AmitUpadhyay878/linkedin-agent-skill-harness",
+      "url": "https://github.com/AmitUpadhyay878/linkedin-agent-skill-harness",
+      "category": "其他",
+      "description": "十一个 LinkedIn 智能体技能，用于写帖子、评论、回复和私信，给资料打分，安排一周内容，制作轮播，整理收件箱，复盘帖子，并让草稿更像真人写的。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-30",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/AmitUpadhyay878__linkedin-agent-skill-harness"
+    },
+    {
+      "id": "B3DDD__dsh-skillmap",
+      "name": "B3DDD/dsh-skillmap",
+      "url": "https://github.com/B3DDD/dsh-skillmap",
+      "category": "其他",
+      "description": "面向大规模 DeepSeek Harness skill 库的意图路由管理层：三层索引、按需加载、近义 skill 区分与触发统计驱动的动态升降级。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-30",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/B3DDD__dsh-skillmap"
     }
   ]
 }
