@@ -1,6 +1,6 @@
 {
   "$schema": "./plugins.schema.json",
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "plugins": [
     {
       "id": "00080000__dsh-project-memory",
@@ -70374,7 +70374,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-12-29",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/Autner__dsh-plugin-guard"
+      "dir": "plugins/Autner__dsh-plugin-guard",
+      "removed": true
     },
     {
       "id": "B3DDD__ai-dev-flow",
@@ -70562,6 +70563,105 @@
       "auditedAt": "2026-12-30",
       "source": "awesome-dsh-plugin",
       "dir": "plugins/B3DDD__dsh-skillmap"
+    },
+    {
+      "id": "17612587__dsh-plugin-power-button",
+      "name": "17612587/dsh-plugin-power-button",
+      "url": "https://github.com/17612587/dsh-plugin-power-button",
+      "category": "其他",
+      "description": "在 DSH 桌面端侧边栏账号行右侧加一个电源按钮，菜单只有两项：关机（彻底退出应用，托盘图标一起消失）或重新启动。注：注册了未接入 DSH 路由准入的 HTTP 路由。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-31",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/17612587__dsh-plugin-power-button"
+    },
+    {
+      "id": "2994650874-coder__dsh-preset-studio",
+      "name": "2994650874-coder/dsh-preset-studio",
+      "url": "https://github.com/2994650874-coder/dsh-preset-studio",
+      "category": "其他",
+      "description": "自定义角色说明和工具开关，在隔离的无头 DSH 中验证预设。重新加载时若标准预设或基础工具有变化，暂停注册，复验通过后自动恢复。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-31",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/2994650874-coder__dsh-preset-studio"
+    },
+    {
+      "id": "AmyIrene__dsh-session-file-recycle",
+      "name": "AmyIrene/dsh-session-file-recycle",
+      "url": "https://github.com/AmyIrene/dsh-session-file-recycle",
+      "category": "其他",
+      "description": "为 DSH 增加会话删除及可更改位置的回收站，可还原或永久处理经确认的生成文件、手动选择的相关文件及已归类目录。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-31",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/AmyIrene__dsh-session-file-recycle"
+    },
+    {
+      "id": "Arcanjo-Gabriel__dsh-plugin-open-router-providers",
+      "name": "Arcanjo-Gabriel/dsh-plugin-open-router-providers",
+      "url": "https://github.com/Arcanjo-Gabriel/dsh-plugin-open-router-providers",
+      "category": "其他",
+      "description": "按模型配置 OpenRouter 上游路由：支持 only/order 供应商规则、内容输出前的顺序回退、冷却、粘性供应商记忆、右侧栏遥测面板，以及英语、法语和欧洲葡萄牙语界面。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-31",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Arcanjo-Gabriel__dsh-plugin-open-router-providers"
+    },
+    {
+      "id": "Autner__dsh-compat-keeper",
+      "name": "Autner/dsh-compat-keeper",
+      "url": "https://github.com/Autner/dsh-compat-keeper",
+      "category": "计算机",
+      "description": "DeepSeek Harness 插件兼容管家：默认只读体检（对照当前 DSH 的 app.asar 或解包 resources/app 内置模块、版本声明与 Cordis 运行态识别异常插件），经确认后写入 compatibility.json 版本豁免，支持暂停/恢复、跨版本更新与回退、本地 .md/.json/.txt 清单导入导出，以及可选的私有 GitHub plugins.md 清单同步。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-31",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Autner__dsh-compat-keeper"
+    },
+    {
+      "id": "Bavior__dsh-view-selection",
+      "name": "Bavior/dsh-view-selection",
+      "url": "https://github.com/Bavior/dsh-view-selection",
+      "category": "其他",
+      "description": "DeepSeek Harness 侧边栏页面：浏览 VoltAgent/awesome-design-md 的全部 134 个设计风格，查看每个风格的预览图，并复制或下载对应的 DESIGN.md 文件。",
+      "verdict": "whitelist",
+      "auditedAt": "2026-12-31",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Bavior__dsh-view-selection"
+    },
+    {
+      "id": "CXk253-chenxing__dsh-chunk-download",
+      "name": "CXk253-chenxing/dsh-chunk-download",
+      "url": "https://github.com/CXk253-chenxing/dsh-chunk-download",
+      "category": "其他",
+      "description": "多协议下载插件（Go 内核 TTS Kernel + Rust 工具）：HTTP/HTTPS（HTTP/1.1/HTTP/2 自动择优）、FTP/FTPS/FTPES、SFTP、 Metalink、HLS（VOD + 直播）、DASH（按输入大小自动选择纯 Go/Rust 流式音视频合并，ffmpeg 回退）、BitTorrent（magnet/torrent、做种、tracker 订阅）、 ED2K；分片并发、断点续传、多源镜像、限速、校验、代理自动分流、批量下载；支持 yt-dlp/JS/自定义命令解析器 （内置 goja JS 沙箱）、自动解压/分类/脚本/webhook、HTTP/FTP 递归、Android 支持；工具栏进度条、完成通知、 会话标题栏胶囊、侧边栏入口与任务面板；可送进手机 Download。内核另提供独立 MCP stdio 服务。注：注册了未接入 DSH 路由准入的 HTTP 路由。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-31",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/CXk253-chenxing__dsh-chunk-download"
+    },
+    {
+      "id": "ComplicatedWinds__dsh-finishing-bell",
+      "name": "ComplicatedWinds/dsh-finishing-bell",
+      "url": "https://github.com/ComplicatedWinds/dsh-finishing-bell",
+      "category": "其他",
+      "description": "为任务完成、等待审批和工作出错提供独立的应用内提示音，支持自定义铃声、审批延迟提醒及仅后台提醒。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-31",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/ComplicatedWinds__dsh-finishing-bell"
+    },
+    {
+      "id": "CyrusAurora__dsh-subscriptions-lite",
+      "name": "CyrusAurora/dsh-subscriptions-lite",
+      "url": "https://github.com/CyrusAurora/dsh-subscriptions-lite",
+      "category": "其他",
+      "description": "把 SuperGrok、Grok Build（Cursor）和 OpenCode 订阅，以及 OpenRouter、Agnes 的免费模型接入 DeepSeek Harness，在同一个设置页管理。",
+      "verdict": "blacklist",
+      "auditedAt": "2026-12-31",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/CyrusAurora__dsh-subscriptions-lite"
     }
   ]
 }
