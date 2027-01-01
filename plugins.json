@@ -1,6 +1,6 @@
 {
   "$schema": "./plugins.schema.json",
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "plugins": [
     {
       "id": "00080000__dsh-project-memory",
@@ -15528,7 +15528,8 @@
       "verdict": "whitelist",
       "auditedAt": "2026-08-24",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/lucky8197__dsh-code-smell"
+      "dir": "plugins/lucky8197__dsh-code-smell",
+      "removed": true
     },
     {
       "id": "lucky8197__dsh-devquest",
@@ -15550,7 +15551,8 @@
       "verdict": "whitelist",
       "auditedAt": "2026-08-24",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/lucky8197__dsh-doc-guard"
+      "dir": "plugins/lucky8197__dsh-doc-guard",
+      "removed": true
     },
     {
       "id": "lucky8197__dsh-git-hygiene",
@@ -15561,7 +15563,8 @@
       "verdict": "whitelist",
       "auditedAt": "2026-08-24",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/lucky8197__dsh-git-hygiene"
+      "dir": "plugins/lucky8197__dsh-git-hygiene",
+      "removed": true
     },
     {
       "id": "lucky8197__dsh-weekly-digest",
@@ -15572,7 +15575,8 @@
       "verdict": "whitelist",
       "auditedAt": "2026-08-24",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/lucky8197__dsh-weekly-digest"
+      "dir": "plugins/lucky8197__dsh-weekly-digest",
+      "removed": true
     },
     {
       "id": "lujianjun19__dsh-llm-github-copilot",
@@ -42645,7 +42649,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-09-24",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/TetraSsky__dsh-offpeak"
+      "dir": "plugins/TetraSsky__dsh-offpeak",
+      "removed": true
     },
     {
       "id": "ThinkofRain1213__deepseek-harness-wallet-patched",
@@ -44356,7 +44361,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-10-08",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/TetraSsky__dsh-hold"
+      "dir": "plugins/TetraSsky__dsh-hold",
+      "removed": true
     },
     {
       "id": "functy23__dsh-mcp-studio",
@@ -64441,7 +64447,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-11-24",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/Chygyo__dsh-comcode-quota"
+      "dir": "plugins/Chygyo__dsh-comcode-quota",
+      "removed": true
     },
     {
       "id": "DrizzleGig__dsh-novel-kit",
@@ -70397,7 +70404,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-12-29",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/B3DDD__dsh-hide-useless-conversations"
+      "dir": "plugins/B3DDD__dsh-hide-useless-conversations",
+      "removed": true
     },
     {
       "id": "C-Interst__dsh-simdesk",
@@ -70662,6 +70670,193 @@
       "auditedAt": "2026-12-31",
       "source": "awesome-dsh-plugin",
       "dir": "plugins/CyrusAurora__dsh-subscriptions-lite"
+    },
+    {
+      "id": "0degaard__dsh-balance-history",
+      "name": "0degaard/dsh-balance-history",
+      "url": "https://github.com/0degaard/dsh-balance-history",
+      "category": "其他",
+      "description": "简洁明了的 DeepSeek Harness 余额与会话消费小窗：在输入框下方显示账户余额，点开后按金额着色展示每条用户提示词的 Token 用量与估算金额。",
+      "verdict": "blacklist",
+      "auditedAt": "2027-01-01",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/0degaard__dsh-balance-history"
+    },
+    {
+      "id": "0xtangping__dsh-enterprise-hub",
+      "name": "0xtangping/dsh-enterprise-hub",
+      "url": "https://github.com/0xtangping/dsh-enterprise-hub",
+      "category": "其他",
+      "description": "面向 DeepSeek Harness Web 的企业级多租户工作台插件：提供飞书/Lark OAuth 登录、YAML 驱动的部门 RBAC、覆盖需求全生命周期的技能包与分角色提示词、共享只读与个人独立双工作区、每用户 Docker 沙箱、AES-256-GCM 个人凭据隔离、白名单受控 MCP、/.well-known/skills 技能分发与 POST /api/v1/chat 对外接口。部分 HTTP 路由显式设为匿名，绕过 DSH 路由准入。聊天接口另行校验 Bearer 令牌。",
+      "verdict": "blacklist",
+      "auditedAt": "2027-01-01",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/0xtangping__dsh-enterprise-hub"
+    },
+    {
+      "id": "228443632__dsh-session-focus",
+      "name": "228443632/dsh-session-focus",
+      "url": "https://github.com/228443632/dsh-session-focus",
+      "category": "其他",
+      "description": "在 DSH 侧栏高亮运行中的会话及其父级、祖父级工作区，为选中会话添加流动光边，并支持一键定位当前会话。",
+      "verdict": "blacklist",
+      "auditedAt": "2027-01-01",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/228443632__dsh-session-focus"
+    },
+    {
+      "id": "2994650874-coder__dsh-session-selection-export",
+      "name": "2994650874-coder/dsh-session-selection-export",
+      "url": "https://github.com/2994650874-coder/dsh-session-selection-export",
+      "category": "其他",
+      "description": "从会话标题栏菜单按轮次或类别勾选消息、已记录的思考内容、工具结果和附件，在本地导出为 Markdown 或 HTML。",
+      "verdict": "blacklist",
+      "auditedAt": "2027-01-01",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/2994650874-coder__dsh-session-selection-export"
+    },
+    {
+      "id": "321539484-cmyk__recruit-console",
+      "name": "321539484-cmyk/recruit-console",
+      "url": "https://github.com/321539484-cmyk/recruit-console",
+      "category": "其他",
+      "description": "招聘自动化侧边栏控制台，提供打招呼闸门、岗位标准与 CHECK 1-3 简历判定。",
+      "verdict": "blacklist",
+      "auditedAt": "2027-01-01",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/321539484-cmyk__recruit-console"
+    },
+    {
+      "id": "3360474914__dsh-net-doctor-ai",
+      "name": "3360474914/dsh-net-doctor-ai",
+      "url": "https://github.com/3360474914/dsh-net-doctor-ai",
+      "category": "计算机",
+      "description": "只给 AI 用的网络诊断：跟 AI 说“帮我看看 xxx 为什么打不开”，它会调用 net_doctor 判断断在哪一步（DNS、TCP、TLS、HTTP 或代理）并给出下一步建议。不新增界面按钮；仅在 AI 调用时按正常对话消耗 token。",
+      "verdict": "blacklist",
+      "auditedAt": "2027-01-01",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/3360474914__dsh-net-doctor-ai"
+    },
+    {
+      "id": "3360474914__dsh-net-doctor-ui",
+      "name": "3360474914/dsh-net-doctor-ui",
+      "url": "https://github.com/3360474914/dsh-net-doctor-ui",
+      "category": "其他",
+      "description": "打不开网页？在对话页底部的“网络诊断”输入框填上网址，点“开始诊断”，马上告诉你卡在哪一步：域名、端口、加密、网站还是代理，并说清该怎么办。本地运行、不经过大模型，不消耗 token。",
+      "verdict": "blacklist",
+      "auditedAt": "2027-01-01",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/3360474914__dsh-net-doctor-ui"
+    },
+    {
+      "id": "3671654063__dsh-deepseekfish",
+      "name": "3671654063/dsh-deepseekfish",
+      "url": "https://github.com/3671654063/dsh-deepseekfish",
+      "category": "其他",
+      "description": "DeepSeek 鱼缸：在空白新会话页养一群鲸鱼，支持自定义鱼图、游动姿态、背景、数量与大小、鼠标避让、喂食彩蛋，并附 fish setting 设置页。注：注册了未接入 DSH 路由准入的 HTTP 路由。",
+      "verdict": "blacklist",
+      "auditedAt": "2027-01-01",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/3671654063__dsh-deepseekfish"
+    },
+    {
+      "id": "6f88hc5bt7-cell__dsh-update-all-plugins",
+      "name": "6f88hc5bt7-cell/dsh-update-all-plugins",
+      "url": "https://github.com/6f88hc5bt7-cell/dsh-update-all-plugins",
+      "category": "其他",
+      "description": "检查所有已安装的第三方 DSH 插件是否有兼容当前 DSH 的新版本，并从插件页、智能体工具或斜杠命令逐个更新。",
+      "verdict": "blacklist",
+      "auditedAt": "2027-01-01",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/6f88hc5bt7-cell__dsh-update-all-plugins"
+    },
+    {
+      "id": "6qimingzl__dsh-process-voyager",
+      "name": "6qimingzl/dsh-process-voyager",
+      "url": "https://github.com/6qimingzl/dsh-process-voyager",
+      "category": "其他",
+      "description": "在 DeepSeek Harness 侧栏跟进长任务：查看阶段、分支与操作依据，并从概括回到原始操作核对。",
+      "verdict": "blacklist",
+      "auditedAt": "2027-01-01",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/6qimingzl__dsh-process-voyager"
+    },
+    {
+      "id": "AlcodFBIOPEN__dsh-whale-persona-panel",
+      "name": "AlcodFBIOPEN/dsh-whale-persona-panel",
+      "url": "https://github.com/AlcodFBIOPEN/dsh-whale-persona-panel",
+      "category": "其他",
+      "description": "独立人物面板：人物卡、长期记忆、数字生活、会话头像与插件更新关注。",
+      "verdict": "blacklist",
+      "auditedAt": "2027-01-01",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/AlcodFBIOPEN__dsh-whale-persona-panel"
+    },
+    {
+      "id": "AnthonyMura__dsh-nk-font-probe",
+      "name": "AnthonyMura/dsh-nk-font-probe",
+      "url": "https://github.com/AnthonyMura/dsh-nk-font-probe",
+      "category": "其他",
+      "description": "调整网页界面的中日韩文字、拉丁文字和代码字体，以及字重、字距、行高、段距和首行缩进。字号仍在官方外观设置中调整。",
+      "verdict": "blacklist",
+      "auditedAt": "2027-01-01",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/AnthonyMura__dsh-nk-font-probe"
+    },
+    {
+      "id": "AnthonyMura__dsh-nk-sound",
+      "name": "AnthonyMura/dsh-nk-sound",
+      "url": "https://github.com/AnthonyMura/dsh-nk-sound",
+      "category": "其他",
+      "description": "每轮对话结束时播放提示音。内置六种合成音效，默认使用门铃声，也可使用 WAV、OGG、MP3 文件或音频链接。基于 yuunisan/dsh-plugin-sound 开发。",
+      "verdict": "blacklist",
+      "auditedAt": "2027-01-01",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/AnthonyMura__dsh-nk-sound"
+    },
+    {
+      "id": "AnthonyMura__dsh-nk-system-monitor",
+      "name": "AnthonyMura/dsh-nk-system-monitor",
+      "url": "https://github.com/AnthonyMura/dsh-nk-system-monitor",
+      "category": "其他",
+      "description": "在侧栏、系统监视器标签页和输入框旁显示实时资源用量，提供 system_stats 工具，可查看内存、CPU 和各显卡的显存、温度、利用率及功耗。旧版 DSH 不保证对该插件的 HTTP 路由执行登录准入检查。",
+      "verdict": "blacklist",
+      "auditedAt": "2027-01-01",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/AnthonyMura__dsh-nk-system-monitor"
+    },
+    {
+      "id": "AnthonyMura__dsh-nk-terminal-chat",
+      "name": "AnthonyMura/dsh-nk-terminal-chat",
+      "url": "https://github.com/AnthonyMura/dsh-nk-terminal-chat",
+      "category": "其他",
+      "description": "为网页聊天界面提供终端风格主题，包含回复气泡卡片、动态渐变光环和终端语义配色，支持浅色模式。",
+      "verdict": "blacklist",
+      "auditedAt": "2027-01-01",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/AnthonyMura__dsh-nk-terminal-chat"
+    },
+    {
+      "id": "B3DDD__less-context-buttons",
+      "name": "B3DDD/less-context-buttons",
+      "url": "https://github.com/B3DDD/less-context-buttons",
+      "category": "其他",
+      "description": "在 DeepSeek Harness 中折叠或隐藏单条消息，把隐藏的消息移出后续模型上下文但保留原始日志；还能把对话历史归纳为可编辑的主题选项，便于整理主干与分支、批量收起或移出上下文。",
+      "verdict": "blacklist",
+      "auditedAt": "2027-01-01",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/B3DDD__less-context-buttons"
+    },
+    {
+      "id": "Chen447-creator__dsh-study-workbench",
+      "name": "Chen447-creator/dsh-study-workbench",
+      "url": "https://github.com/Chen447-creator/dsh-study-workbench",
+      "category": "其他",
+      "description": "在 DeepSeek Harness 内提供语文古诗文默写与论据库、函数与几何画板、拍照转 Liii STEM，以及英语单词和笔记默写的学习工作台。",
+      "verdict": "blacklist",
+      "auditedAt": "2027-01-01",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Chen447-creator__dsh-study-workbench"
     }
   ]
 }
