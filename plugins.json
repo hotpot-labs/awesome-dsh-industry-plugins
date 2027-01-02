@@ -1,6 +1,6 @@
 {
   "$schema": "./plugins.schema.json",
-  "updatedAt": "2027-01-01",
+  "updatedAt": "2027-01-02",
   "plugins": [
     {
       "id": "00080000__dsh-project-memory",
@@ -55232,7 +55232,8 @@
       "verdict": "blacklist",
       "auditedAt": "2026-10-29",
       "source": "awesome-dsh-plugin",
-      "dir": "plugins/Making-acid__dsh-plugin-comfyui"
+      "dir": "plugins/Making-acid__dsh-plugin-comfyui",
+      "removed": true
     },
     {
       "id": "Making-acid__dsh-synthv-studio",
@@ -70857,6 +70858,149 @@
       "auditedAt": "2027-01-01",
       "source": "awesome-dsh-plugin",
       "dir": "plugins/Chen447-creator__dsh-study-workbench"
+    },
+    {
+      "id": "124504984__dsh-bili-radio",
+      "name": "124504984/dsh-bili-radio",
+      "url": "https://github.com/124504984/dsh-bili-radio",
+      "category": "其他",
+      "description": "在 DeepSeek Harness 内嵌免费音频电台：音乐、小说、相声、小品，支持播放队列、收藏与底部常驻播放条。部分 HTTP 路由在 DSH 层显式设为匿名。",
+      "verdict": "blacklist",
+      "auditedAt": "2027-01-02",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/124504984__dsh-bili-radio"
+    },
+    {
+      "id": "386413839__dsh-newyear-2027",
+      "name": "386413839/dsh-newyear-2027",
+      "url": "https://github.com/386413839/dsh-newyear-2027",
+      "category": "其他",
+      "description": "DSH 2027 元旦静态省电主题：初升朝阳、春联、烟花、小蓝鱼与三盏可改名字的红灯笼；平时不跑动画循环，烟花点一下才放。",
+      "verdict": "blacklist",
+      "auditedAt": "2027-01-02",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/386413839__dsh-newyear-2027"
+    },
+    {
+      "id": "42ans__dsh-plugin-ipsenav-browser",
+      "name": "42ans/dsh-plugin-ipsenav-browser",
+      "url": "https://github.com/42ans/dsh-plugin-ipsenav-browser",
+      "category": "其他",
+      "description": "从 DSH 操作真实浏览器，查看网页、填写表单、截图和录制视频。独立的浏览器配置可以跨会话保留登录状态。",
+      "verdict": "blacklist",
+      "auditedAt": "2027-01-02",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/42ans__dsh-plugin-ipsenav-browser"
+    },
+    {
+      "id": "439436269-ctrl__dsh-obsidian-todos",
+      "name": "439436269-ctrl/dsh-obsidian-todos",
+      "url": "https://github.com/439436269-ctrl/dsh-obsidian-todos",
+      "category": "其他",
+      "description": "DeepSeek Harness 左侧栏的只读 Obsidian 待办页：把 vaultRoot 设为 Obsidian 知识库的绝对路径后，按重要 / 紧急四象限展示 50-待办/待办事项 下的活跃任务，并显示状态、计划完成、关联对象与下一步。",
+      "verdict": "blacklist",
+      "auditedAt": "2027-01-02",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/439436269-ctrl__dsh-obsidian-todos"
+    },
+    {
+      "id": "9fenyu__wb2api",
+      "name": "9fenyu/wb2api",
+      "url": "https://github.com/9fenyu/wb2api",
+      "category": "其他",
+      "description": "在 DeepSeek Harness 中启动或复用随包的本地 wb2api 反代桥（需要 Python 3.10+），按桥实际公布的模型注册提供方路由 wb2api，并提供 wb2api_login、wb2api_status、wb2api_models 三个工具。",
+      "verdict": "blacklist",
+      "auditedAt": "2027-01-02",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/9fenyu__wb2api"
+    },
+    {
+      "id": "APImonO__dsh-local-kb",
+      "name": "APImonO/dsh-local-kb",
+      "url": "https://github.com/APImonO/dsh-local-kb",
+      "category": "其他",
+      "description": "本地优先的 DeepSeek Harness 知识库：为 Markdown、PDF、DOCX、HTML 和 CSV 文档建立进程内 ONNX 向量索引，在新用户消息时注入带来源的相关片段，并提供 kb_search、kb_ingest、kb_status、kb_docs 工具，运行时不依赖外部服务。",
+      "verdict": "blacklist",
+      "auditedAt": "2027-01-02",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/APImonO__dsh-local-kb"
+    },
+    {
+      "id": "APImonO__dsh-sandbox-router",
+      "name": "APImonO/dsh-sandbox-router",
+      "url": "https://github.com/APImonO/dsh-sandbox-router",
+      "category": "计算机",
+      "description": "为 Windows 上的 DeepSeek Harness 提供可选的多后端执行沙箱：在不替换模型现有工具的前提下把命令路由到 WSL2、Docker、SSH 或本机，支持按会话切换、后端探测、超时和按 UTF-8 字节限制的输出。",
+      "verdict": "blacklist",
+      "auditedAt": "2027-01-02",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/APImonO__dsh-sandbox-router"
+    },
+    {
+      "id": "BearOnSofa__dsh-user-preferences",
+      "name": "BearOnSofa/dsh-user-preferences",
+      "url": "https://github.com/BearOnSofa/dsh-user-preferences",
+      "category": "其他",
+      "description": "为手动新建和定时任务新建的对话设置工作区默认值，并按 Agent 预设分配 Markdown 提示词段落。",
+      "verdict": "blacklist",
+      "auditedAt": "2027-01-02",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/BearOnSofa__dsh-user-preferences"
+    },
+    {
+      "id": "Boredlittlenan__dsh-story-studio-public",
+      "name": "Boredlittlenan/dsh-story-studio-public",
+      "url": "https://github.com/Boredlittlenan/dsh-story-studio-public",
+      "category": "其他",
+      "description": "DSH 故事工作室，支持多角色对话、酒馆角色卡与世界书导入、角色记忆、关系图、剧情分支及分角色配音。",
+      "verdict": "blacklist",
+      "auditedAt": "2027-01-02",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Boredlittlenan__dsh-story-studio-public"
+    },
+    {
+      "id": "Boundless-Walker__dsh-token-statistics",
+      "name": "Boundless-Walker/dsh-token-statistics",
+      "url": "https://github.com/Boundless-Walker/dsh-token-statistics",
+      "category": "其他",
+      "description": "在 DSH NEXT 中查看当前登录的 DeepSeek 开放平台账号的官方 API 用量，展示 Token 总量、花费、平均成本与每日趋势，并支持按时间、模型、API Key 和 Token 类型筛选。",
+      "verdict": "blacklist",
+      "auditedAt": "2027-01-02",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Boundless-Walker__dsh-token-statistics"
+    },
+    {
+      "id": "CFITCorporation__dsh-action-action",
+      "name": "CFITCorporation/dsh-action-action",
+      "url": "https://github.com/CFITCorporation/dsh-action-action",
+      "category": "其他",
+      "description": "在输入框旁选一个动作随消息注入给模型，模型可用工具回敬动作，每个动作都有一段动画浮层。旧版 DSH 可能不会对这些 HTTP 路由执行登录准入检查。",
+      "verdict": "blacklist",
+      "auditedAt": "2027-01-02",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/CFITCorporation__dsh-action-action"
+    },
+    {
+      "id": "CHENJIAMIAN__dsh-last-model-switch",
+      "name": "CHENJIAMIAN/dsh-last-model-switch",
+      "url": "https://github.com/CHENJIAMIAN/dsh-last-model-switch",
+      "category": "其他",
+      "description": "在输入框工具行加一个按钮：点一下切回当前会话上一个使用的模型，在最近两个模型之间来回切换，并恢复各自上次的思考档位。",
+      "verdict": "blacklist",
+      "auditedAt": "2027-01-02",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/CHENJIAMIAN__dsh-last-model-switch"
+    },
+    {
+      "id": "Chenjiangwen__dsh-dot-stage-skin",
+      "name": "Chenjiangwen/dsh-dot-stage-skin",
+      "url": "https://github.com/Chenjiangwen/dsh-dot-stage-skin",
+      "category": "其他",
+      "description": "为 DSH Web GUI 提供的全窗口点阵纸墨皮肤，包含海洋、长空、天象三种场景、场景转场与独立网页。",
+      "verdict": "blacklist",
+      "auditedAt": "2027-01-02",
+      "source": "awesome-dsh-plugin",
+      "dir": "plugins/Chenjiangwen__dsh-dot-stage-skin"
     }
   ]
 }
